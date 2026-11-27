@@ -1,0 +1,2 @@
+0-demo lengths 48 87 | single-vs-batched max|d| 4.86e-05 | fast-vs-general max|d| 0.00e+00 | argmax agree single/batched 1.000 fast/general 1.000
+6-demo lengths 230 269 | single-vs-batched max|d| 3.15e-05 | fast-vs-general max|d| 0.00e+00 | argmax agree single/batched 1.000 fast/general 1.000

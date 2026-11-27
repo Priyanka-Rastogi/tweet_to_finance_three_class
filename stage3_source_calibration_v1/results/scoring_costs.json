@@ -1,0 +1,29 @@
+{
+ "fit": {
+  "seconds": 170.06958413124084,
+  "forward_examples": 12000,
+  "tokens": 2429568,
+  "cache_hits": 0,
+  "n_examples": 1500,
+  "n_prompts": 8
+ },
+ "dev": {
+  "seconds": 102.06221079826355,
+  "forward_examples": 7200,
+  "tokens": 1454008,
+  "cache_hits": 0,
+  "n_examples": 900,
+  "n_prompts": 8
+ },
+ "torch_peak_mem_gb": 5.872271872,
+ "source_holdout_v2": {
+  "seconds": 102.82844305038452,
+  "forward_examples": 7200,
+  "tokens": 1458152,
+  "cache_hits": 0,
+  "n_examples": 900,
+  "n_prompts": 8
+ },
+ "apply_seconds_all_prompts_all_datasets": 0.0037338733673095703,
+ "torch_peak_mem_gb_holdout_run": 5.873058304
+}

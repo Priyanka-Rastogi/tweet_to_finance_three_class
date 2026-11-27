@@ -1,0 +1,5 @@
+amendment: 1
+applies_to: configs/replication.yaml
+moderator:
+  near_balanced: "0.20 <= m_p <= 0.4667"
+  neutral_heavy: "m_p > 0.4667   (descriptive only: same family-level estimator, no verdict)"

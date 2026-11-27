@@ -1,0 +1,140 @@
+# Stage-2 verification
+
+All checks pass: **True** (136 checks)
+
+- [x] all original stage-1 artifacts unchanged (sha256 vs start-of-stage record) 
+- [x] stage-2 config and protocol unchanged since freeze 
+- [x] frozen manifest hash == recorded 
+- [x] calibration constants are the frozen ones 
+- [x] every condition mapped to exactly one prompt bias 
+- [x] identical (instruction, demos) share one bias; different prompts have separate entries 
+- [x] P00: q == mean of softmax(content-free log-likelihoods); finite; sums to 1 
+- [x] P00: content-free inputs are the frozen list 
+- [x] P01: q == mean of softmax(content-free log-likelihoods); finite; sums to 1 
+- [x] P01: content-free inputs are the frozen list 
+- [x] P02: q == mean of softmax(content-free log-likelihoods); finite; sums to 1 
+- [x] P02: content-free inputs are the frozen list 
+- [x] P03: q == mean of softmax(content-free log-likelihoods); finite; sums to 1 
+- [x] P03: content-free inputs are the frozen list 
+- [x] P04: q == mean of softmax(content-free log-likelihoods); finite; sums to 1 
+- [x] P04: content-free inputs are the frozen list 
+- [x] P05: q == mean of softmax(content-free log-likelihoods); finite; sums to 1 
+- [x] P05: content-free inputs are the frozen list 
+- [x] P06: q == mean of softmax(content-free log-likelihoods); finite; sums to 1 
+- [x] P06: content-free inputs are the frozen list 
+- [x] P07: q == mean of softmax(content-free log-likelihoods); finite; sums to 1 
+- [x] P07: content-free inputs are the frozen list 
+- [x] D_seed0/source_test: ids unique, complete, identical to evaluation membership 
+- [x] D_seed0/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] D_seed0/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] D_seed0/target: ids unique, complete, identical to evaluation membership 
+- [x] D_seed0/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] D_seed0/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] E_seed0/source_test: ids unique, complete, identical to evaluation membership 
+- [x] E_seed0/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] E_seed0/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] E_seed0/target: ids unique, complete, identical to evaluation membership 
+- [x] E_seed0/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] E_seed0/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] C_seed0/source_test: ids unique, complete, identical to evaluation membership 
+- [x] C_seed0/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] C_seed0/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] C_seed0/target: ids unique, complete, identical to evaluation membership 
+- [x] C_seed0/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] C_seed0/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] D_seed1/source_test: ids unique, complete, identical to evaluation membership 
+- [x] D_seed1/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] D_seed1/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] D_seed1/target: ids unique, complete, identical to evaluation membership 
+- [x] D_seed1/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] D_seed1/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] E_seed1/source_test: ids unique, complete, identical to evaluation membership 
+- [x] E_seed1/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] E_seed1/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] E_seed1/target: ids unique, complete, identical to evaluation membership 
+- [x] E_seed1/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] E_seed1/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] C_seed1/source_test: ids unique, complete, identical to evaluation membership 
+- [x] C_seed1/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] C_seed1/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] C_seed1/target: ids unique, complete, identical to evaluation membership 
+- [x] C_seed1/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] C_seed1/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] D_seed2/source_test: ids unique, complete, identical to evaluation membership 
+- [x] D_seed2/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] D_seed2/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] D_seed2/target: ids unique, complete, identical to evaluation membership 
+- [x] D_seed2/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] D_seed2/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] E_seed2/source_test: ids unique, complete, identical to evaluation membership 
+- [x] E_seed2/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] E_seed2/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] E_seed2/target: ids unique, complete, identical to evaluation membership 
+- [x] E_seed2/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] E_seed2/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] C_seed2/source_test: ids unique, complete, identical to evaluation membership 
+- [x] C_seed2/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] C_seed2/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] C_seed2/target: ids unique, complete, identical to evaluation membership 
+- [x] C_seed2/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] C_seed2/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] A/source_test: ids unique, complete, identical to evaluation membership 
+- [x] A/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] A/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] A/target: ids unique, complete, identical to evaluation membership 
+- [x] A/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] A/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] B/source_test: ids unique, complete, identical to evaluation membership 
+- [x] B/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] B/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] B/target: ids unique, complete, identical to evaluation membership 
+- [x] B/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax 
+- [x] B/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties) 
+- [x] source-test support is 300/300/300 
+- [x] D_seed0__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] D_seed0__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] D_seed0__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] D_seed0__target/calibrated: reported confusion matrix == recomputed 
+- [x] E_seed0__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] E_seed0__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] E_seed0__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] E_seed0__target/calibrated: reported confusion matrix == recomputed 
+- [x] C_seed0__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] C_seed0__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] C_seed0__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] C_seed0__target/calibrated: reported confusion matrix == recomputed 
+- [x] D_seed1__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] D_seed1__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] D_seed1__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] D_seed1__target/calibrated: reported confusion matrix == recomputed 
+- [x] E_seed1__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] E_seed1__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] E_seed1__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] E_seed1__target/calibrated: reported confusion matrix == recomputed 
+- [x] C_seed1__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] C_seed1__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] C_seed1__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] C_seed1__target/calibrated: reported confusion matrix == recomputed 
+- [x] D_seed2__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] D_seed2__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] D_seed2__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] D_seed2__target/calibrated: reported confusion matrix == recomputed 
+- [x] E_seed2__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] E_seed2__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] E_seed2__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] E_seed2__target/calibrated: reported confusion matrix == recomputed 
+- [x] C_seed2__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] C_seed2__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] C_seed2__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] C_seed2__target/calibrated: reported confusion matrix == recomputed 
+- [x] A__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] A__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] A__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] A__target/calibrated: reported confusion matrix == recomputed 
+- [x] B__source_test/uncalibrated: reported confusion matrix == recomputed 
+- [x] B__source_test/calibrated: reported confusion matrix == recomputed 
+- [x] B__target/uncalibrated: reported confusion matrix == recomputed 
+- [x] B__target/calibrated: reported confusion matrix == recomputed 
+- [x] reported accuracy/macro-F1 equal independent recomputation (|diff|<1e-12) 
+- [x] reuse audit present for all 8 unique prompts x 2 datasets 
+- [x] audit: no uncalibrated prediction flips vs stage 1 and max |Δlog-prob| <= 5e-5 (stage-1 tolerance) 

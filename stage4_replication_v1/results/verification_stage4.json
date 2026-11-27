@@ -1,0 +1,1696 @@
+{
+ "all_pass": false,
+ "n_checks": 338,
+ "checks": [
+  {
+   "check": "all stage-1, stage-2 and stage-3 artifacts unchanged (sha256 vs record at start of stage 4)",
+   "pass": false,
+   "detail": "['docs/RESEARCH_PROGRESS_REPORT.md', 'results/main/summary.md']"
+  },
+  {
+   "check": "frozen protocol/config and both amendment files unchanged since freeze",
+   "pass": true,
+   "detail": "4"
+  },
+  {
+   "check": "prompt manifest equals its frozen hash",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "36 prompts, hashes recomputed independently, all distinct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "12 families: unique normalised instruction, none equal to stage-1 I00-I07",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "each family has v0/v3/v6 with 0/3/6 pool demonstrations, balanced, fixed class-interleaved order, identical instruction",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "fitted_calibrators.json equals its recorded freeze hash",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.5e-10"
+  },
+  {
+   "check": "F00_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 4.6e-10"
+  },
+  {
+   "check": "F00_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C1)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 9.5e-12"
+  },
+  {
+   "check": "F00_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 1.0e-10"
+  },
+  {
+   "check": "F00_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 5.1e-10"
+  },
+  {
+   "check": "F00_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 2.9e-11"
+  },
+  {
+   "check": "F00_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F00_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.1e-09"
+  },
+  {
+   "check": "F01_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 1.7e-10"
+  },
+  {
+   "check": "F01_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.7e-11"
+  },
+  {
+   "check": "F01_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 5.6e-10"
+  },
+  {
+   "check": "F01_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 4.6e-10"
+  },
+  {
+   "check": "F01_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 3.5e-12"
+  },
+  {
+   "check": "F01_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F01_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 2.4e-10"
+  },
+  {
+   "check": "F02_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 7.1e-11"
+  },
+  {
+   "check": "F02_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.8e-10"
+  },
+  {
+   "check": "F02_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 1.1e-11"
+  },
+  {
+   "check": "F02_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C1)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 6.0e-11"
+  },
+  {
+   "check": "F02_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 7.1e-12"
+  },
+  {
+   "check": "F02_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F02_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.3e-12"
+  },
+  {
+   "check": "F03_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 4.4e-10"
+  },
+  {
+   "check": "F03_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 2.5e-11"
+  },
+  {
+   "check": "F03_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 7.9e-10"
+  },
+  {
+   "check": "F03_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.1e-09"
+  },
+  {
+   "check": "F03_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 1.6e-10"
+  },
+  {
+   "check": "F03_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F03_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 2.5e-14"
+  },
+  {
+   "check": "F04_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 1.4e-08"
+  },
+  {
+   "check": "F04_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C1)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 3.6e-14"
+  },
+  {
+   "check": "F04_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 5.0e-10"
+  },
+  {
+   "check": "F04_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 4.0e-12"
+  },
+  {
+   "check": "F04_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 2.3e-09"
+  },
+  {
+   "check": "F04_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C1)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F04_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 2.8e-10"
+  },
+  {
+   "check": "F05_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 5.0e-10"
+  },
+  {
+   "check": "F05_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 5.7e-11"
+  },
+  {
+   "check": "F05_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 4.4e-12"
+  },
+  {
+   "check": "F05_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 9.9e-13"
+  },
+  {
+   "check": "F05_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 2.9e-09"
+  },
+  {
+   "check": "F05_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F05_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 2.4e-11"
+  },
+  {
+   "check": "F06_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 4.3e-11"
+  },
+  {
+   "check": "F06_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 7.1e-13"
+  },
+  {
+   "check": "F06_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 3.5e-09"
+  },
+  {
+   "check": "F06_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.7e-13"
+  },
+  {
+   "check": "F06_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 6.5e-10"
+  },
+  {
+   "check": "F06_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F06_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 8.1e-14"
+  },
+  {
+   "check": "F07_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 2.1e-09"
+  },
+  {
+   "check": "F07_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.1e-10"
+  },
+  {
+   "check": "F07_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 2.8e-09"
+  },
+  {
+   "check": "F07_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.5e-11"
+  },
+  {
+   "check": "F07_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 2.3e-10"
+  },
+  {
+   "check": "F07_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F07_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 6.1e-11"
+  },
+  {
+   "check": "F08_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 8.1e-10"
+  },
+  {
+   "check": "F08_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 9.8e-12"
+  },
+  {
+   "check": "F08_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 2.0e-09"
+  },
+  {
+   "check": "F08_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 7.2e-12"
+  },
+  {
+   "check": "F08_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 3.7e-11"
+  },
+  {
+   "check": "F08_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F08_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 6.5e-11"
+  },
+  {
+   "check": "F09_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 4.4e-10"
+  },
+  {
+   "check": "F09_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 7.2e-14"
+  },
+  {
+   "check": "F09_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 1.4e-09"
+  },
+  {
+   "check": "F09_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.8e-11"
+  },
+  {
+   "check": "F09_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 1.5e-08"
+  },
+  {
+   "check": "F09_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F09_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 1.4e-12"
+  },
+  {
+   "check": "F10_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 1.5e-09"
+  },
+  {
+   "check": "F10_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 3.9e-12"
+  },
+  {
+   "check": "F10_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 1.3e-09"
+  },
+  {
+   "check": "F10_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 7.8e-10"
+  },
+  {
+   "check": "F10_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 2.4e-10"
+  },
+  {
+   "check": "F10_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F10_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 3.9e-14"
+  },
+  {
+   "check": "F11_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 1.3e-09"
+  },
+  {
+   "check": "F11_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v0/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v0/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v0/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 5.3e-13"
+  },
+  {
+   "check": "F11_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 3.6e-12"
+  },
+  {
+   "check": "F11_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v3/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v3/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v3/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged",
+   "pass": true,
+   "detail": "resid 2.0e-13"
+  },
+  {
+   "check": "F11_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity",
+   "pass": true,
+   "detail": "pg 6.6e-10"
+  },
+  {
+   "check": "F11_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v6/holdout: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v6/source_test: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v6/target: ids unique, complete, same membership as data file, no gold column",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "F11_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "prompt manifest frozen before any score file existed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "fit/dev scores written before the calibrators froze; holdout/source_test/target scores after",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "smoke and full runs use separate cache/results directories",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "reported accuracy/macro-F1/confusion equal independent recomputation for 432 prompt x dataset x variant cells (|diff|<1e-12)",
+   "pass": true,
+   "detail": "0"
+  },
+  {
+   "check": "observed H1-H5 statistics recomputed independently (own Spearman and family means) equal the reported values (|diff|<1e-9)",
+   "pass": true,
+   "detail": "{'H1': 0.2366, 'H2': 0.0724, 'H3': 0.4771, 'H4': -0.384, 'H5': 0.0925}"
+  },
+  {
+   "check": "verdicts re-derived from the reported intervals with the frozen rules equal the reported verdicts",
+   "pass": true,
+   "detail": "{'H1': 'SUPPORTED', 'H2': 'NOT SUPPORTED', 'H3': 'SUPPORTED', 'H4': 'SUPPORTED', 'H5': 'NO-HARM SUPPORTED'}"
+  },
+  {
+   "check": "bootstrap intervals contain their point estimates (sanity; the bootstrap itself is not independently re-run)",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

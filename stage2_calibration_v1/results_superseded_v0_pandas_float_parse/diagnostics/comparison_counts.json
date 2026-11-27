@@ -1,0 +1,114 @@
+{
+  "A->B__source_test": {
+    "identical_prompt": false,
+    "n_changed_predictions": 271,
+    "improved": 118,
+    "harmed": 97,
+    "wrong_to_other_wrong": 56,
+    "net": 21
+  },
+  "A->B__target": {
+    "identical_prompt": false,
+    "n_changed_predictions": 526,
+    "improved": 132,
+    "harmed": 12,
+    "wrong_to_other_wrong": 382,
+    "net": 120
+  },
+  "B->D_seed0__source_test": {
+    "identical_prompt": false,
+    "n_changed_predictions": 269,
+    "improved": 99,
+    "harmed": 125,
+    "wrong_to_other_wrong": 45,
+    "net": -26
+  },
+  "B->D_seed0__target": {
+    "identical_prompt": false,
+    "n_changed_predictions": 769,
+    "improved": 520,
+    "harmed": 144,
+    "wrong_to_other_wrong": 105,
+    "net": 376
+  },
+  "B->E_seed0__source_test": {
+    "identical_prompt": false,
+    "n_changed_predictions": 222,
+    "improved": 85,
+    "harmed": 94,
+    "wrong_to_other_wrong": 43,
+    "net": -9
+  },
+  "B->E_seed0__target": {
+    "identical_prompt": false,
+    "n_changed_predictions": 750,
+    "improved": 480,
+    "harmed": 151,
+    "wrong_to_other_wrong": 119,
+    "net": 329
+  },
+  "B->E_seed2__source_test": {
+    "identical_prompt": false,
+    "n_changed_predictions": 226,
+    "improved": 85,
+    "harmed": 108,
+    "wrong_to_other_wrong": 33,
+    "net": -23
+  },
+  "B->E_seed2__target": {
+    "identical_prompt": false,
+    "n_changed_predictions": 960,
+    "improved": 668,
+    "harmed": 210,
+    "wrong_to_other_wrong": 82,
+    "net": 458
+  },
+  "B->D_seed1__source_test": {
+    "identical_prompt": true,
+    "n_changed_predictions": 0,
+    "improved": 0,
+    "harmed": 0,
+    "wrong_to_other_wrong": 0,
+    "net": 0
+  },
+  "B->D_seed1__target": {
+    "identical_prompt": true,
+    "n_changed_predictions": 0,
+    "improved": 0,
+    "harmed": 0,
+    "wrong_to_other_wrong": 0,
+    "net": 0
+  },
+  "B->D_seed2__source_test": {
+    "identical_prompt": true,
+    "n_changed_predictions": 0,
+    "improved": 0,
+    "harmed": 0,
+    "wrong_to_other_wrong": 0,
+    "net": 0
+  },
+  "B->D_seed2__target": {
+    "identical_prompt": true,
+    "n_changed_predictions": 0,
+    "improved": 0,
+    "harmed": 0,
+    "wrong_to_other_wrong": 0,
+    "net": 0
+  },
+  "B->E_seed1__source_test": {
+    "identical_prompt": true,
+    "n_changed_predictions": 0,
+    "improved": 0,
+    "harmed": 0,
+    "wrong_to_other_wrong": 0,
+    "net": 0
+  },
+  "B->E_seed1__target": {
+    "identical_prompt": true,
+    "n_changed_predictions": 0,
+    "improved": 0,
+    "harmed": 0,
+    "wrong_to_other_wrong": 0,
+    "net": 0
+  }
+}

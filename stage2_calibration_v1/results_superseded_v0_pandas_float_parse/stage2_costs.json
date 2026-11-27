@@ -1,0 +1,32 @@
+{
+  "calibration_overhead": {
+    "seconds": 0.7151279449462891,
+    "forward_examples": 24,
+    "tokens": 4226,
+    "prompts": 8,
+    "content_free_inputs_per_prompt": 3
+  },
+  "posthoc_adjustment_seconds": 0.19393515586853027,
+  "reuse_audit_rescoring": {
+    "seconds": 360.25790190696716,
+    "forward_examples": 25272,
+    "tokens": 5126986,
+    "cache_hits": 0
+  },
+  "torch_peak_mem_gb": 5.91098624,
+  "unique_prompts": 8,
+  "conditions": 11,
+  "prompt_map": {
+    "D_seed0": "P00",
+    "E_seed0": "P01",
+    "C_seed0": "P02",
+    "D_seed1": "P03",
+    "E_seed1": "P03",
+    "C_seed1": "P04",
+    "D_seed2": "P03",
+    "E_seed2": "P05",
+    "C_seed2": "P06",
+    "A": "P07",
+    "B": "P03"
+  }
+}

@@ -1,0 +1,109 @@
+# Stage-3 verification
+
+All checks pass: **True** (105 checks)
+
+- [x] all stage-1 and stage-2 artifacts unchanged (sha256 vs record at start of stage 3) 
+- [x] frozen protocol/config/amendment/draft files unchanged since freeze 
+- [x] fitted_calibrators.json matches its recorded freeze hash 
+- [x] new splits: exact size and class balance 
+- [x] new splits: zero id/normalised-text overlap with every prior subset and between each other 
+- [x] manifest maps all 11 conditions to prompt hashes recomputed from the stage-1 manifest; 8 distinct 
+- [x] P00 C1: sum(b)=0 and soft mean prediction on calib_fit equals 1/3 within 1e-6 (independent), consistent with recorded flag resid 3.12e-12
+- [x] P00 C2: independent projected gradient <= 1e-6 iff recorded converged; objective <= identity; no tested perturbation improves it pg 6.8e-10
+- [x] P00: dev macro-F1 and gated choice recomputed independently equal saved (C1) 
+- [x] P00/source_holdout_v2: ids unique, complete, same membership as the data file, no gold column 
+- [x] P00/source_holdout_v2: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P00/source_holdout_v2: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P00/source_test: ids unique, complete, same membership as the data file, no gold column 
+- [x] P00/source_test: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P00/source_test: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P00/target: ids unique, complete, same membership as the data file, no gold column 
+- [x] P00/target: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P00/target: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P01 C1: sum(b)=0 and soft mean prediction on calib_fit equals 1/3 within 1e-6 (independent), consistent with recorded flag resid 2.74e-11
+- [x] P01 C2: independent projected gradient <= 1e-6 iff recorded converged; objective <= identity; no tested perturbation improves it pg 2.5e-09
+- [x] P01: dev macro-F1 and gated choice recomputed independently equal saved (C1) 
+- [x] P01/source_holdout_v2: ids unique, complete, same membership as the data file, no gold column 
+- [x] P01/source_holdout_v2: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P01/source_holdout_v2: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P01/source_test: ids unique, complete, same membership as the data file, no gold column 
+- [x] P01/source_test: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P01/source_test: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P01/target: ids unique, complete, same membership as the data file, no gold column 
+- [x] P01/target: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P01/target: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P02 C1: sum(b)=0 and soft mean prediction on calib_fit equals 1/3 within 1e-6 (independent), consistent with recorded flag resid 6.34e-13
+- [x] P02 C2: independent projected gradient <= 1e-6 iff recorded converged; objective <= identity; no tested perturbation improves it pg 2.7e-09
+- [x] P02: dev macro-F1 and gated choice recomputed independently equal saved (C1) 
+- [x] P02/source_holdout_v2: ids unique, complete, same membership as the data file, no gold column 
+- [x] P02/source_holdout_v2: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P02/source_holdout_v2: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P02/source_test: ids unique, complete, same membership as the data file, no gold column 
+- [x] P02/source_test: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P02/source_test: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P02/target: ids unique, complete, same membership as the data file, no gold column 
+- [x] P02/target: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P02/target: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P03 C1: sum(b)=0 and soft mean prediction on calib_fit equals 1/3 within 1e-6 (independent), consistent with recorded flag resid 5.57e-13
+- [x] P03 C2: independent projected gradient <= 1e-6 iff recorded converged; objective <= identity; no tested perturbation improves it pg 7.9e-09
+- [x] P03: dev macro-F1 and gated choice recomputed independently equal saved (C0) 
+- [x] P03/source_holdout_v2: ids unique, complete, same membership as the data file, no gold column 
+- [x] P03/source_holdout_v2: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P03/source_holdout_v2: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P03/source_test: ids unique, complete, same membership as the data file, no gold column 
+- [x] P03/source_test: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P03/source_test: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P03/target: ids unique, complete, same membership as the data file, no gold column 
+- [x] P03/target: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P03/target: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P04 C1: sum(b)=0 and soft mean prediction on calib_fit equals 1/3 within 1e-6 (independent), consistent with recorded flag resid 4.38e-11
+- [x] P04 C2: independent projected gradient <= 1e-6 iff recorded converged; objective <= identity; no tested perturbation improves it pg 7.8e-10
+- [x] P04: dev macro-F1 and gated choice recomputed independently equal saved (C1) 
+- [x] P04/source_holdout_v2: ids unique, complete, same membership as the data file, no gold column 
+- [x] P04/source_holdout_v2: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P04/source_holdout_v2: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P04/source_test: ids unique, complete, same membership as the data file, no gold column 
+- [x] P04/source_test: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P04/source_test: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P04/target: ids unique, complete, same membership as the data file, no gold column 
+- [x] P04/target: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P04/target: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P05 C1: sum(b)=0 and soft mean prediction on calib_fit equals 1/3 within 1e-6 (independent), consistent with recorded flag resid 3.31e-11
+- [x] P05 C2: independent projected gradient <= 1e-6 iff recorded converged; objective <= identity; no tested perturbation improves it pg 2.2e-09
+- [x] P05: dev macro-F1 and gated choice recomputed independently equal saved (C0) 
+- [x] P05/source_holdout_v2: ids unique, complete, same membership as the data file, no gold column 
+- [x] P05/source_holdout_v2: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P05/source_holdout_v2: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P05/source_test: ids unique, complete, same membership as the data file, no gold column 
+- [x] P05/source_test: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P05/source_test: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P05/target: ids unique, complete, same membership as the data file, no gold column 
+- [x] P05/target: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P05/target: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P06 C1: sum(b)=0 and soft mean prediction on calib_fit equals 1/3 within 1e-6 (independent), consistent with recorded flag resid 2.44e-10
+- [x] P06 C2: independent projected gradient <= 1e-6 iff recorded converged; objective <= identity; no tested perturbation improves it pg 1.8e-09
+- [x] P06: dev macro-F1 and gated choice recomputed independently equal saved (C1) 
+- [x] P06/source_holdout_v2: ids unique, complete, same membership as the data file, no gold column 
+- [x] P06/source_holdout_v2: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P06/source_holdout_v2: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P06/source_test: ids unique, complete, same membership as the data file, no gold column 
+- [x] P06/source_test: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P06/source_test: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P06/target: ids unique, complete, same membership as the data file, no gold column 
+- [x] P06/target: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P06/target: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P07 C1: sum(b)=0 and soft mean prediction on calib_fit equals 1/3 within 1e-6 (independent), consistent with recorded flag resid 1.53e-11
+- [x] P07 C2: independent projected gradient <= 1e-6 iff recorded converged; objective <= identity; no tested perturbation improves it pg 2.0e-08
+- [x] P07: dev macro-F1 and gated choice recomputed independently equal saved (C1) 
+- [x] P07/source_holdout_v2: ids unique, complete, same membership as the data file, no gold column 
+- [x] P07/source_holdout_v2: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P07/source_holdout_v2: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P07/source_test: ids unique, complete, same membership as the data file, no gold column 
+- [x] P07/source_test: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P07/source_test: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] P07/target: ids unique, complete, same membership as the data file, no gold column 
+- [x] P07/target: saved scores textually identical to the scoring source (stage-1 predictions or holdout scores) 
+- [x] P07/target: all four prediction columns recomputed independently from saved scores and frozen parameters 
+- [x] holdout scores written after the calibrators were frozen; fit/dev scores written before 
+- [x] smoke and full runs use different cache/results directories 
+- [x] reported accuracy/macro-F1/confusion equal independent recomputation for 96 prompt x dataset x variant cells (|diff|<1e-12) 

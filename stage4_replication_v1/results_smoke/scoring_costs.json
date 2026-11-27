@@ -1,0 +1,19 @@
+{
+ "fit": {
+  "seconds": 8.811069250106812,
+  "forward_examples": 540,
+  "tokens": 111666,
+  "cache_hits": 0,
+  "n_examples": 90,
+  "n_prompts": 6
+ },
+ "dev": {
+  "seconds": 8.43112587928772,
+  "forward_examples": 540,
+  "tokens": 110790,
+  "cache_hits": 0,
+  "n_examples": 90,
+  "n_prompts": 6
+ },
+ "torch_peak_mem_gb": 4.918006784
+}

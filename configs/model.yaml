@@ -1,0 +1,21 @@
+model: Qwen/Qwen2.5-0.5B-Instruct
+revision: 7ae557604adf67be50417f59c2c2f167def9a775
+dtype: float32            # fp32 weights/activations; TF32 matmuls disabled for score fidelity
+scoring_version: v1-sum-answer-token-logprob
+# Predefined decision rule: score(label) = SUM of log P(answer token_i | prefix, answer tokens < i) over the label's
+# answer tokens only (the closing <|im_end|> is NOT scored). Prediction = argmax; exact float64 ties -> lowest label
+# index (negative < neutral < positive).
+labels: [negative, neutral, positive]
+preprocessing:
+  # one policy for every condition; full texts stay untouched in the CSVs
+  newline_to_space: true
+  max_query_tokens: 128     # query text truncated to its first 128 Qwen tokens
+  max_demo_tokens: 64       # each demonstration text truncated to its first 64 tokens
+  max_instruction_tokens: 160
+  template: |
+    system = <instruction>
+    user   = [for each demo: "Text: {t}\nSentiment: {label}\n\n"] + "Text: {q}\nSentiment:"
+    assistant (generation prompt) -> label scored here
+batching:
+  max_tokens_per_batch: 40000
+  max_batch_size: 128

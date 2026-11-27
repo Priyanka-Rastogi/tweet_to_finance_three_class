@@ -1,0 +1,342 @@
+# Stage-4 verification
+
+All checks pass: **False** (338 checks). The cluster bootstrap is stochastic and is not re-run here; everything deterministic is recomputed independently.
+
+- [ ] all stage-1, stage-2 and stage-3 artifacts unchanged (sha256 vs record at start of stage 4) ['docs/RESEARCH_PROGRESS_REPORT.md', 'results/main/summary.md']
+- [x] frozen protocol/config and both amendment files unchanged since freeze 
+- [x] prompt manifest equals its frozen hash 
+- [x] 36 prompts, hashes recomputed independently, all distinct 
+- [x] 12 families: unique normalised instruction, none equal to stage-1 I00-I07 
+- [x] each family has v0/v3/v6 with 0/3/6 pool demonstrations, balanced, fixed class-interleaved order, identical instruction 
+- [x] fitted_calibrators.json equals its recorded freeze hash 
+- [x] F00_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F00_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F00_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C1) 
+- [x] F00_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F00_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F00_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F00_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F00_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F00_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F00_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F00_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F00_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F00_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F00_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F00_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F00_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F00_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F00_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F00_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F00_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F00_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F00_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F00_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F00_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F00_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F00_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F00_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F01_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F01_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F01_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F01_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F01_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F01_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F01_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F01_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F01_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F01_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F01_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F01_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F01_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F01_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F01_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F01_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F01_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F01_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F01_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F01_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F01_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F01_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F01_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F01_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F01_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F01_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F01_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F02_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F02_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F02_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F02_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F02_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F02_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F02_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F02_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F02_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F02_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F02_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F02_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C1) 
+- [x] F02_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F02_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F02_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F02_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F02_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F02_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F02_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F02_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F02_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F02_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F02_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F02_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F02_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F02_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F02_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F03_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F03_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F03_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F03_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F03_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F03_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F03_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F03_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F03_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F03_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F03_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F03_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F03_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F03_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F03_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F03_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F03_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F03_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F03_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F03_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F03_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F03_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F03_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F03_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F03_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F03_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F03_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F04_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F04_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F04_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C1) 
+- [x] F04_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F04_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F04_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F04_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F04_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F04_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F04_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F04_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F04_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F04_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F04_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F04_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F04_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F04_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F04_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F04_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F04_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F04_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C1) 
+- [x] F04_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F04_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F04_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F04_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F04_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F04_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F05_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F05_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F05_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F05_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F05_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F05_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F05_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F05_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F05_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F05_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F05_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F05_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F05_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F05_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F05_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F05_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F05_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F05_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F05_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F05_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F05_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F05_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F05_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F05_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F05_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F05_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F05_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F06_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F06_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F06_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F06_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F06_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F06_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F06_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F06_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F06_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F06_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F06_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F06_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F06_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F06_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F06_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F06_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F06_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F06_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F06_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F06_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F06_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F06_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F06_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F06_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F06_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F06_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F06_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F07_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F07_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F07_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F07_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F07_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F07_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F07_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F07_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F07_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F07_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F07_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F07_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F07_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F07_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F07_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F07_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F07_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F07_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F07_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F07_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F07_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F07_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F07_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F07_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F07_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F07_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F07_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F08_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F08_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F08_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F08_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F08_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F08_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F08_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F08_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F08_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F08_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F08_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F08_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F08_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F08_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F08_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F08_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F08_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F08_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F08_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F08_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F08_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F08_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F08_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F08_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F08_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F08_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F08_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F09_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F09_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F09_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F09_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F09_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F09_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F09_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F09_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F09_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F09_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F09_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F09_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F09_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F09_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F09_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F09_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F09_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F09_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F09_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F09_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F09_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F09_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F09_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F09_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F09_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F09_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F09_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F10_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F10_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F10_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F10_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F10_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F10_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F10_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F10_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F10_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F10_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F10_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F10_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F10_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F10_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F10_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F10_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F10_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F10_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F10_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F10_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F10_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F10_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F10_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F10_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F10_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F10_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F10_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F11_v0 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F11_v0 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F11_v0: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F11_v0/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F11_v0/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F11_v0/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F11_v0/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F11_v0/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F11_v0/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F11_v3 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F11_v3 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F11_v3: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F11_v3/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F11_v3/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F11_v3/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F11_v3/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F11_v3/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F11_v3/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F11_v6 C1: sum(b)=0, fit-set soft mean = 1/3 within 1e-6 iff recorded converged 
+- [x] F11_v6 C2: projected gradient <= 1e-6 iff recorded converged; objective <= identity 
+- [x] F11_v6: moderator (uncalibrated dev neutral share) and gated choice recomputed independently (C2) 
+- [x] F11_v6/holdout: ids unique, complete, same membership as data file, no gold column 
+- [x] F11_v6/holdout: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F11_v6/source_test: ids unique, complete, same membership as data file, no gold column 
+- [x] F11_v6/source_test: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] F11_v6/target: ids unique, complete, same membership as data file, no gold column 
+- [x] F11_v6/target: saved scores equal scoring output; C0/C1/C2/gated recomputed independently from saved scores and frozen parameters 
+- [x] prompt manifest frozen before any score file existed 
+- [x] fit/dev scores written before the calibrators froze; holdout/source_test/target scores after 
+- [x] smoke and full runs use separate cache/results directories 
+- [x] reported accuracy/macro-F1/confusion equal independent recomputation for 432 prompt x dataset x variant cells (|diff|<1e-12) 
+- [x] observed H1-H5 statistics recomputed independently (own Spearman and family means) equal the reported values (|diff|<1e-9) 
+- [x] verdicts re-derived from the reported intervals with the frozen rules equal the reported verdicts 
+- [x] bootstrap intervals contain their point estimates (sanity; the bootstrap itself is not independently re-run) 

@@ -1,0 +1,18 @@
+# DRAFT -- not frozen. Becomes configs/calibration_stage3.yaml (sha256 recorded in logs/config_freeze.sha256) only after the user approves the protocol.
+version: srccal-v1
+prompts: stage-1 frozen manifest, the 8 unique prompts (A, B, C_seed0-2, D_seed0, E_seed0, E_seed2); no new prompt of any kind
+new_source_splits:                       # official tweet_eval TRAIN only; disjoint (id and normalised-text hash) from every existing CSV and from each other
+  seed: 42
+  calib_fit:   {n_per_class: 500, use: "fit calibrators"}
+  calib_dev:   {n_per_class: 300, use: "source-only gate and calibrator selection"}
+  source_holdout_v2: {n_per_class: 300, use: "fresh, never-scored source evaluation"}
+calibrators:                             # exactly these; no variant may be added after any result is seen
+  C0_none: {}
+  C1_prior_match: {target_prior: uniform, solver: lbfgs, tol: 1.0e-10, max_iter: 1000, init: zeros, gauge: "sum(b)=0"}
+  C2_vector_scale: {lambda: 1.0e-3, solver: lbfgs, tol: 1.0e-10, max_iter: 1000, init: {a: 1, b: 0}, a_param: "a = exp(u)"}
+reference_from_stage2: {contextual_calibration: "reported unchanged from stage 2, not re-run"}
+gate: {metric: macro_f1, noninferiority_margin: 0.01, data: calib_dev}
+selection_rule: [calib_dev macro-F1 desc, calib_dev accuracy desc, calibrator order C0 < C1 < C2]
+bootstrap: {n: 2000, seed: 1234, nested_refit_n: 500}
+smoke: {n_per_class: 30}
+forbidden_inputs: [target text, target labels, target errors, target class proportions, source_test labels for fitting]

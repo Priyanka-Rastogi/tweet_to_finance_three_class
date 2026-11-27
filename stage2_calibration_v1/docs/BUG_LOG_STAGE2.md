@@ -1,0 +1,10 @@
+# Stage 2 bug log
+
+| # | Type | Evidence | Root cause | Fix | Verification | Affected results |
+|---|---|---|---|---|---|---|
+| 1 | BUG (fidelity) | Independent verifier failed 22/136 checks: "saved scores identical to stage-1 scores". B-target: 71 of 2259 rows differed by up to 8.9e-16 from the stage-1 text. | `run_calibration.py` read stage-1 prediction CSVs with pandas' default fast float parser, which can be 1 ulp off; the re-written `lp_*` columns therefore no longer equalled stage 1 bit-for-bit. | `load_orig()` reads with `float_precision="round_trip"`; first-run outputs moved to `results_superseded_v0_pandas_float_parse/` with `SUPERSEDED.md`; runner re-run from the stage-2 cache. | New regression test `test_regression_stage1_scores_read_bitwise_exact` (also asserts the default parser still differs); verifier now 136/136; old vs new: 0 prediction differences in 22 files, max calibrated-score difference 8.9e-16. | Predictions unaffected; no calibrated metric had been read before the fix. |
+| 2 | PROC | "ALL PASS 91" after the rerun although it should be 136. | Analysis crashed (diagnostics lived in the moved directory), so `summary_stage2.json` did not exist and the verifier skipped its 45 report-vs-recomputed checks. | Re-ran diagnostics (deterministic, seeded), analysis, then verifier. | Verifier 136/136 including the 47 report/audit checks. | None. A pass with skipped checks was not accepted. |
+| 3 | PROC | Rerun cost fields showed 0 forward passes. | Rerun used the stage-2 score cache. | Report takes calibration-overhead and audit costs from the first run (where scoring happened) and states this. | Costs section of `summary_stage2.md`. | Reporting only. |
+| 4 | PROC | Harmless pandas "regex has match groups" warnings in `diagnose.py`. | Capturing groups in keyword regexes. | None needed. | Counts unaffected. | None. |
+
+Non-bugs: calibration lowering performance is a result, not a defect (the saved-score-based calibrated predictions were independently recomputed and match 22/22 files); q is neutral-heavy because the content-free inputs score as neutral for these prompts (measured, see report).

@@ -1,0 +1,41 @@
+# FROZEN before any new split is built or any new scoring is run (sha256 in logs/config_freeze.sha256). Nothing below is tuned after results appear.
+version: srccal-v1
+frozen_inputs:
+  stage1_manifest_sha256: 53397fc6ca6204b9f710f3955e689e793f9abd2c5d25a5404993510d98b80673
+  stage1_manifest: results/main/frozen_prompt_manifest.json
+splits:                                  # official tweet_eval TRAIN only (after the stage-1 de-duplication rule), disjoint by id AND normalised-text hash
+  seed_entropy: [42, 3]                  # numpy SeedSequence -> independent of stage-1's default_rng(42) stream
+  order: [calib_fit, calib_dev, source_holdout_v2]
+  per_class: {calib_fit: 500, calib_dev: 300, source_holdout_v2: 300}
+  must_be_disjoint_from: [source_pool, source_refine, source_select, source_test, target_financial_phrasebank]
+score_input: "z_i = log_softmax over the 3 answer strings of s_i (s_i = stage-1 summed answer-token log-likelihoods); parameter-free; no learned preprocessing exists"
+prior_uniform: [0.3333333333333333, 0.3333333333333333, 0.3333333333333333]
+solver: {name: scipy.optimize.minimize, method: L-BFGS-B, maxiter: 2000, ftol: 1.0e-15, gtol: 1.0e-10, maxcor: 10}
+c1_prior_match:
+  parametrisation: "b = (b0, b1, -(b0+b1)) i.e. sum(b)=0"
+  objective: "F(b) = mean_i logsumexp(z_i + b) - sum_y pi_y b_y"        # no regularisation
+  init: zeros
+  converged_if: "solver success AND max_y |mean_i softmax(z_i + b)_y - pi_y| <= 1e-6"
+c2_vector_scale:
+  objective: "L(a,b) = (1/n) sum_i -log softmax(a*z_i + b)[y_i] + lambda * (||a - 1||^2 + ||b||^2)"   # natural log; data term is a MEAN over n; penalty is a plain sum of squares, NOT divided by n
+  lambda: 1.0e-3                          # fixed; never tuned
+  regularisation_target: "identity map a = 1, b = 0"
+  constraints: {a: [0.01, 100.0], b: unconstrained}
+  init: {a: 1.0, b: 0.0}
+  converged_if: "solver success AND projected-gradient max-norm <= 1.0e-6"
+  flag_if: "any a_k at a bound (reported, still a valid KKT point)"
+failure_handling: "a calibrator that does not satisfy converged_if is FAILED for that prompt: reported as FAILED, excluded from gated choice (C0 is used), no retry, no alternative settings"
+source_gate:                             # development data only; reference = C0 (uncalibrated) of the SAME prompt
+  data: calib_dev
+  metric: macro_f1
+  delta_adopt: 0.01                      # a learned calibrator is ADOPTED only if dev_macroF1(c) - dev_macroF1(C0) >= 0.01 (absolute macro-F1 units; equality adopts; compared with tolerance 1e-12). Burden-of-proof threshold, not a significance test.
+  choice: "among {C0} plus adopted calibrators: highest dev macro-F1; ties (|diff|<1e-12) -> higher dev accuracy; remaining ties -> order C0 < C1 < C2. Fallback when nothing is adopted: C0."
+holdout_noninferiority_delta: 0.01       # evaluation reading only (Q1): holdout macroF1(c) - holdout macroF1(C0) >= -0.01. Not used for any selection.
+bootstrap:
+  conditional: {R: 2000, seed: 1234, resamples: "evaluation examples only (multinomial weights, unstratified); calibrators and gated choice fixed as fitted"}
+  nested: {R: 500, seed: 4321}
+  nested_a_refit_only: "resample calib_fit stratified within class (500/class); refit C1 and C2 with the frozen solver; resample evaluation examples; NO dev resampling; gated choice fixed as in the real run"
+  nested_b_full_pipeline: "as nested_a, plus resample calib_dev (unstratified), recompute dev macro-F1 for C0 and the refit C1/C2, REPEAT the gated choice, evaluate the chosen calibrator"
+smoke: {per_class: 30, splits: [calib_fit, calib_dev], notes: "source-only; no holdout, no source_test, no target"}
+forbidden_inputs: [target text, target labels, target errors, target class proportions, source_test labels for fitting or selection, source_holdout_v2 for fitting or selection]
+reporting_units: {primary: "8 unique prompts", condition_level: "11 conditions mapped by prompt hash", caution: "distinct prompts are not independent evidence (shared instructions and demonstrations)"}

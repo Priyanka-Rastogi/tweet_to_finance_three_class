@@ -1,0 +1,6 @@
+holdout {"seconds": 454.4209566116333, "forward_examples": 32400, "tokens": 6462684, "cache_hits": 0, "n_examples": 900, "n_prompts": 36}
+source_test {"seconds": 442.5826807022095, "forward_examples": 32400, "tokens": 6302232, "cache_hits": 0, "n_examples": 900, "n_prompts": 36}
+target {"seconds": 1156.4554843902588, "forward_examples": 81324, "tokens": 16421715, "cache_hits": 0, "n_examples": 2259, "n_prompts": 36}
+
+applied files: 108
+exit 0

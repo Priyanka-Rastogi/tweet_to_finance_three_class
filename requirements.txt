@@ -1,0 +1,7 @@
+# Isolated venv created with: python3 -m venv --system-site-packages .venv  (re-uses the system NVIDIA torch build)
+# pip install -r requirements.txt   ; exact resolved versions are in requirements.lock.txt
+transformers==4.46.3
+huggingface_hub<1.0
+# provided by the system image (see requirements.lock.txt): torch 2.7.0a0 (NVIDIA 25.03), numpy, pandas, scikit-learn, PyYAML, pytest
+# NOTE: the `datasets` library is deliberately NOT used (system pins dill==0.3.9, which conflicts with datasets 3.x);
+# data are read from the dataset repos' parquet files / original archive via huggingface_hub, at pinned revisions.

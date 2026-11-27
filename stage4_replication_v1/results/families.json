@@ -1,0 +1,77 @@
+{
+ "families": [
+  {
+   "family": "F00",
+   "attempt": 2,
+   "instruction_text": "Compose a brief explanation or statement explaining why you would label each example as either negative, neutral, or positive. For example: \"Analyze the context and intent behind the text, considering factors such as tone, content, and relationship to others, before deciding on the appropriate label."
+  },
+  {
+   "family": "F01",
+   "attempt": 8,
+   "instruction_text": "Sentence 1: Analyze the text to determine the overall tone and emotions expressed. Sentence 2: Choose the most appropriate label from the options provided based on the analysis, using \"negative,\" \"neutral,\" or \"positive.\" Sentence 3: Provide a brief explanation for your choice."
+  },
+  {
+   "family": "F02",
+   "attempt": 14,
+   "instruction_text": "Write a clear instruction telling the language model how to label the sentiment of a short text as either negative, neutral, or positive."
+  },
+  {
+   "family": "F03",
+   "attempt": 16,
+   "instruction_text": "Enter the text you want to analyze and specify if you would like a neutral analysis, positive analysis, or negative analysis."
+  },
+  {
+   "family": "F04",
+   "attempt": 17,
+   "instruction_text": "Compose a sentence indicating the sentiment of the given text (\"neutral,\" \"negative,\" or \"positive\"): \"Ronda Rousey looking to break several records at UFC 193 - With Rousey now facing Holly Holm in November, she has ..."
+  },
+  {
+   "family": "F05",
+   "attempt": 20,
+   "instruction_text": "Label Sentiment Analysis Instruction: Provide a classification for the sentiment expressed in the short text based on predefined positive/negative/neutral labels. This instruction clearly delineates the process of determining the sentiment of a given text snippet within the specified categories - positive, negative, or neutral. By providing such an instruction, the system can swiftly deliver the correct sentiment analysis result for any input provided."
+  },
+  {
+   "family": "F06",
+   "attempt": 21,
+   "instruction_text": "Compose a sentence that expresses your opinion on the text's sentiment. Neutral if there is no clear emotion expressed within the first few words. Positive if the text contains a strong positive statement or phrase. Negative if the text conveys a strongly negative message, such as criticism or negativity."
+  },
+  {
+   "family": "F07",
+   "attempt": 27,
+   "instruction_text": "Compose a sentence indicating the sentiment of the short text based on its content, using appropriate phrases to convey the user's request for an instruction to label the sentiment of the short text as either negative, neutral, or positive."
+  },
+  {
+   "family": "F08",
+   "attempt": 31,
+   "instruction_text": "For texts that are likely to be negative, provide a brief explanation why the sentiment is likely negative. For texts that may be neutral but could reasonably be interpreted negatively, give reasons why this interpretation might apply. Finally, indicate where the text should ideally fall on the polarity spectrum between neutral and positive."
+  },
+  {
+   "family": "F09",
+   "attempt": 42,
+   "instruction_text": "Label a short text based on its sentiment. Use a single sentence that describes the sentiment level of the text, such as \"positive,\" \"neutral,\" or \"negative."
+  },
+  {
+   "family": "F10",
+   "attempt": 48,
+   "instruction_text": "For a new short text labeled as negative, provide a brief explanation explaining why the label was chosen. For a new short text labeled as neutral, state that no further analysis is needed. For a new short text labeled as positive, inform the user about the nature of the label and offer additional context if available."
+  },
+  {
+   "family": "F11",
+   "attempt": 55,
+   "instruction_text": "Compose a sentence using the following structure: \"Create an instruction that describes how to label the sentiment of a new short text as either negative, neutral, or positive.\" For example: \"Use the instruction below to label the sentiment of the text as positive.\" Example Instruction: \"Compose a sentence that explains how to label the sentiment of a new short text as positive."
+  }
+ ],
+ "n_attempts": 56,
+ "n_rejected": 44,
+ "rejection_reasons": {
+  "format": 2,
+  "missing_label_name": 27,
+  "truncated_or_unfinished": 5,
+  "length": 10
+ },
+ "generation": {
+  "calls": 56,
+  "seconds": 22.599050045013428,
+  "new_tokens": 2307
+ }
+}

@@ -1,0 +1,3 @@
+fit {"seconds": 170.06958413124084, "forward_examples": 12000, "tokens": 2429568, "cache_hits": 0, "n_examples": 1500, "n_prompts": 8}
+dev {"seconds": 102.06221079826355, "forward_examples": 7200, "tokens": 1454008, "cache_hits": 0, "n_examples": 900, "n_prompts": 8}
+exit 0

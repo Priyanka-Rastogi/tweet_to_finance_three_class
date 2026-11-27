@@ -1,0 +1,11 @@
+0 D_random selected cfg55 I07 size 3 selF1 0.598 tokens 4351020 actual_fwd 17700
+0 E_diverse selected cfg58 I07 size 3 selF1 0.616 tokens 4296120 actual_fwd 17700
+1 D_random selected cfg00 I04 size 0 selF1 0.598 tokens 4250220 actual_fwd 17700
+1 E_diverse selected cfg00 I04 size 0 selF1 0.598 tokens 4242720 actual_fwd 15300
+2 D_random selected cfg00 I04 size 0 selF1 0.598 tokens 4391520 actual_fwd 17700
+2 E_diverse selected cfg57 I07 size 3 selF1 0.605 tokens 4254420 actual_fwd 12900
+FROZEN manifest sha256 53397fc6ca6204b9f710f3955e689e793f9abd2c5d25a5404993510d98b80673
+
+real	29m6.113s
+user	36m53.750s
+sys	3m39.529s

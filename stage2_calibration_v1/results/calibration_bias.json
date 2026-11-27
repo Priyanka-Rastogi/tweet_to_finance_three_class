@@ -1,0 +1,539 @@
+{
+  "version": "calib-v1",
+  "epsilon": 1e-08,
+  "strength": 1.0,
+  "prompts": {
+    "P00": {
+      "conditions": [
+        "D_seed0"
+      ],
+      "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+      "demo_ids": [
+        "tw_train_32316",
+        "tw_train_30493",
+        "tw_train_24854"
+      ],
+      "content_free_inputs": [
+        "N/A",
+        "[MASK]",
+        ""
+      ],
+      "content_free_log_likelihoods": [
+        [
+          -2.843088150024414,
+          -0.0867881327867508,
+          -4.360439300537109
+        ],
+        [
+          -2.2404565811157227,
+          -0.24690335988998413,
+          -2.462071418762207
+        ],
+        [
+          -1.299863576889038,
+          -0.8509557843208313,
+          -1.241351842880249
+        ]
+      ],
+      "content_free_probabilities": [
+        [
+          0.05895953933323651,
+          0.9281111059695595,
+          0.012929354697203913
+        ],
+        [
+          0.10937571214430278,
+          0.8029898525283719,
+          0.08763443532732529
+        ],
+        [
+          0.27572077632525965,
+          0.43194422288271883,
+          0.29233500079202157
+        ]
+      ],
+      "q": [
+        0.14801867593426632,
+        0.7210150604602168,
+        0.1309662636055169
+      ],
+      "q_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "prefix_token_lengths": [
+        182,
+        182,
+        180
+      ],
+      "calibration_key": "d63bce29886bbe44266d79e67871440f3c8a5ed1cc729e043c1245326ade0c62"
+    },
+    "P01": {
+      "conditions": [
+        "E_seed0"
+      ],
+      "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+      "demo_ids": [
+        "tw_train_13817",
+        "tw_train_37095",
+        "tw_train_28764"
+      ],
+      "content_free_inputs": [
+        "N/A",
+        "[MASK]",
+        ""
+      ],
+      "content_free_log_likelihoods": [
+        [
+          -2.3870315551757812,
+          -0.13867560029029846,
+          -3.573801040649414
+        ],
+        [
+          -2.6432950496673584,
+          -0.16452385485172272,
+          -2.8182523250579834
+        ],
+        [
+          -1.5687878131866455,
+          -0.8519946932792664,
+          -1.029008150100708
+        ]
+      ],
+      "content_free_probabilities": [
+        [
+          0.09278713602866236,
+          0.8788937063229504,
+          0.028319157648387317
+        ],
+        [
+          0.07264225313776158,
+          0.866375092056803,
+          0.06098265480543532
+        ],
+        [
+          0.20993036782342261,
+          0.4299070462666258,
+          0.3601625859099516
+        ]
+      ],
+      "q": [
+        0.12511991899661554,
+        0.7250586148821263,
+        0.14982146612125807
+      ],
+      "q_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "prefix_token_lengths": [
+        170,
+        170,
+        168
+      ],
+      "calibration_key": "510ffd37e0ea7fd62675bc14252665aaaec272a963bdcd603011c7caecd0745d"
+    },
+    "P02": {
+      "conditions": [
+        "C_seed0"
+      ],
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demo_ids": [
+        "tw_train_42638",
+        "tw_train_32657",
+        "tw_train_18478",
+        "tw_train_24900",
+        "tw_train_37095",
+        "tw_train_40039"
+      ],
+      "content_free_inputs": [
+        "N/A",
+        "[MASK]",
+        ""
+      ],
+      "content_free_log_likelihoods": [
+        [
+          -2.787261724472046,
+          -0.09763305634260178,
+          -3.97434401512146
+        ],
+        [
+          -2.4792590141296387,
+          -0.22707325220108032,
+          -2.2171168327331543
+        ],
+        [
+          -1.7394914627075195,
+          -1.6607465744018555,
+          -0.46024805307388306
+        ]
+      ],
+      "content_free_probabilities": [
+        [
+          0.062377907780855724,
+          0.9185899569570181,
+          0.019032135262126312
+        ],
+        [
+          0.08468685673894226,
+          0.8052446765580776,
+          0.1100684667029802
+        ],
+        [
+          0.1761851316529911,
+          0.190619675447537,
+          0.633195192899472
+        ]
+      ],
+      "q": [
+        0.1077499653909297,
+        0.6381514363208775,
+        0.25409859828819287
+      ],
+      "q_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "prefix_token_lengths": [
+        234,
+        234,
+        232
+      ],
+      "calibration_key": "e872b93c9a4bcf1c325e18ab1588234b6e9ade3bfd5c19f1804fd2bd1e758aac"
+    },
+    "P03": {
+      "conditions": [
+        "D_seed1",
+        "E_seed1",
+        "D_seed2",
+        "B"
+      ],
+      "instruction_text": "Sentence 1: Analyze the text and determine if it expresses any particular emotion or sentiment. Sentence 2: Identify whether there is an explicit statement that directly corresponds to the desired label (positive, negative, or neutral). Sentence 3: Once you have identified the appropriate label, provide the final result as a single word indicating the overall sentiment of the text.",
+      "demo_ids": [],
+      "content_free_inputs": [
+        "N/A",
+        "[MASK]",
+        ""
+      ],
+      "content_free_log_likelihoods": [
+        [
+          -2.659533739089966,
+          -0.8384202122688293,
+          -3.2754929065704346
+        ],
+        [
+          -1.975412130355835,
+          -0.5599762797355652,
+          -2.017860174179077
+        ],
+        [
+          -3.049838066101074,
+          -2.0743608474731445,
+          -3.0965871810913086
+        ]
+      ],
+      "content_free_probabilities": [
+        [
+          0.12955285347899162,
+          0.8004727252142382,
+          0.06997442130677016
+        ],
+        [
+          0.16456242635772908,
+          0.6777143187535996,
+          0.15772325488867142
+        ],
+        [
+          0.21707232632592088,
+          0.5757697364588478,
+          0.20715793721523126
+        ]
+      ],
+      "q": [
+        0.17039586872088053,
+        0.6846522601422285,
+        0.14495187113689093
+      ],
+      "q_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "prefix_token_lengths": [
+        94,
+        94,
+        92
+      ],
+      "calibration_key": "7645e0da953e0f589a46ce7eeb67e2998bd56aabc57b29d94bb6a60089855634"
+    },
+    "P04": {
+      "conditions": [
+        "C_seed1"
+      ],
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demo_ids": [
+        "tw_train_04368",
+        "tw_train_35151",
+        "tw_train_15525",
+        "tw_train_01860",
+        "tw_train_38284",
+        "tw_train_38634"
+      ],
+      "content_free_inputs": [
+        "N/A",
+        "[MASK]",
+        ""
+      ],
+      "content_free_log_likelihoods": [
+        [
+          -2.694007396697998,
+          -0.10852014273405075,
+          -3.5587801933288574
+        ],
+        [
+          -2.255657434463501,
+          -0.33757999539375305,
+          -1.7496798038482666
+        ],
+        [
+          -2.1456124782562256,
+          -1.8976666927337646,
+          -0.31298428773880005
+        ]
+      ],
+      "content_free_probabilities": [
+        [
+          0.06806934681627247,
+          0.9032634364720522,
+          0.028667216711675422
+        ],
+        [
+          0.10563606888269822,
+          0.7191552889091586,
+          0.17520864220814317
+        ],
+        [
+          0.11721017500163362,
+          0.15019200010849945,
+          0.7325978248898669
+        ]
+      ],
+      "q": [
+        0.0969718635668681,
+        0.5908702418299034,
+        0.31215789460322846
+      ],
+      "q_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "prefix_token_lengths": [
+        258,
+        258,
+        256
+      ],
+      "calibration_key": "b033c2f2a46f884a6b33725a9b0e4bb2461d8af203bc1b12b3432f42b50461b8"
+    },
+    "P05": {
+      "conditions": [
+        "E_seed2"
+      ],
+      "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+      "demo_ids": [
+        "tw_train_19986",
+        "tw_train_37095",
+        "tw_train_07785"
+      ],
+      "content_free_inputs": [
+        "N/A",
+        "[MASK]",
+        ""
+      ],
+      "content_free_log_likelihoods": [
+        [
+          -3.2833304405212402,
+          -0.0633481964468956,
+          -4.571509838104248
+        ],
+        [
+          -2.962376117706299,
+          -0.12784616649150848,
+          -3.0157361030578613
+        ],
+        [
+          -1.989886999130249,
+          -0.8004376888275146,
+          -0.9097859859466553
+        ]
+      ],
+      "content_free_probabilities": [
+        [
+          0.038017829180651046,
+          0.9514979028908893,
+          0.010484267928459665
+        ],
+        [
+          0.05271360205142828,
+          0.8973118647154411,
+          0.04997453323313054
+        ],
+        [
+          0.13830783153496878,
+          0.45437878324800646,
+          0.40731338521702476
+        ]
+      ],
+      "q": [
+        0.07634642092234938,
+        0.7677295169514456,
+        0.155924062126205
+      ],
+      "q_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "prefix_token_lengths": [
+        186,
+        186,
+        184
+      ],
+      "calibration_key": "11cc6740b50ed6195d8c95f11d71979dc4df641c0861afcda89bdb282d8e8aa7"
+    },
+    "P06": {
+      "conditions": [
+        "C_seed2"
+      ],
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demo_ids": [
+        "tw_train_29523",
+        "tw_train_11169",
+        "tw_train_35154",
+        "tw_train_10030",
+        "tw_train_27901",
+        "tw_train_19878"
+      ],
+      "content_free_inputs": [
+        "N/A",
+        "[MASK]",
+        ""
+      ],
+      "content_free_log_likelihoods": [
+        [
+          -3.3080456256866455,
+          -0.05435304343700409,
+          -4.875298976898193
+        ],
+        [
+          -2.444439649581909,
+          -0.17482440173625946,
+          -2.813063383102417
+        ],
+        [
+          -2.129910945892334,
+          -1.945701003074646,
+          -0.30676594376564026
+        ]
+      ],
+      "content_free_probabilities": [
+        [
+          0.03690804164372869,
+          0.9553922988584796,
+          0.007699659497791643
+        ],
+        [
+          0.08797115054606053,
+          0.8511804696810128,
+          0.060848379772926724
+        ],
+        [
+          0.11913884937929672,
+          0.14323685049095858,
+          0.7376243001297448
+        ]
+      ],
+      "q": [
+        0.08133934718969531,
+        0.649936539676817,
+        0.2687241131334877
+      ],
+      "q_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "prefix_token_lengths": [
+        251,
+        251,
+        249
+      ],
+      "calibration_key": "fd59d34e939e22d4c169bf95a073a858465e9c30486ff70c4ebb395133419c7a"
+    },
+    "P07": {
+      "conditions": [
+        "A"
+      ],
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demo_ids": [],
+      "content_free_inputs": [
+        "N/A",
+        "[MASK]",
+        ""
+      ],
+      "content_free_log_likelihoods": [
+        [
+          -2.0911598205566406,
+          -0.3167571723461151,
+          -2.194225311279297
+        ],
+        [
+          -1.297650933265686,
+          -1.6756855249404907,
+          -0.7324501276016235
+        ],
+        [
+          -1.4147075414657593,
+          -1.4679988622665405,
+          -0.7944244146347046
+        ]
+      ],
+      "content_free_probabilities": [
+        [
+          0.1282244351921126,
+          0.7561084185347027,
+          0.11566714627318476
+        ],
+        [
+          0.29027509437631116,
+          0.19889846790019095,
+          0.5108264377234979
+        ],
+        [
+          0.26263551279431574,
+          0.24900571978916883,
+          0.4883587674165155
+        ]
+      ],
+      "q": [
+        0.22704501412091316,
+        0.4013375354080208,
+        0.37161745047106604
+      ],
+      "q_labels": [
+        "negative",
+        "neutral",
+        "positive"
+      ],
+      "prefix_token_lengths": [
+        39,
+        39,
+        37
+      ],
+      "calibration_key": "cb0a811f954dfd3fde957312ba4143b6a0f978e107cb49c9c1da391d81d2377e"
+    }
+  }
+}

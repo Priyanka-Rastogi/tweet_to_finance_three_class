@@ -1,0 +1,686 @@
+{
+ "all_pass": false,
+ "n_checks": 136,
+ "checks": [
+  {
+   "check": "all original stage-1 artifacts unchanged (sha256 vs start-of-stage record)",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "stage-2 config and protocol unchanged since freeze",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "frozen manifest hash == recorded",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "calibration constants are the frozen ones",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "every condition mapped to exactly one prompt bias",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "identical (instruction, demos) share one bias; different prompts have separate entries",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P00: q == mean of softmax(content-free log-likelihoods); finite; sums to 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P00: content-free inputs are the frozen list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P01: q == mean of softmax(content-free log-likelihoods); finite; sums to 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P01: content-free inputs are the frozen list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P02: q == mean of softmax(content-free log-likelihoods); finite; sums to 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P02: content-free inputs are the frozen list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P03: q == mean of softmax(content-free log-likelihoods); finite; sums to 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P03: content-free inputs are the frozen list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P04: q == mean of softmax(content-free log-likelihoods); finite; sums to 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P04: content-free inputs are the frozen list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P05: q == mean of softmax(content-free log-likelihoods); finite; sums to 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P05: content-free inputs are the frozen list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P06: q == mean of softmax(content-free log-likelihoods); finite; sums to 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P06: content-free inputs are the frozen list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P07: q == mean of softmax(content-free log-likelihoods); finite; sums to 1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "P07: content-free inputs are the frozen list",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "D_seed0/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "D_seed0/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "E_seed0/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "E_seed0/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "C_seed0/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "C_seed0/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "D_seed1/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "D_seed1/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "E_seed1/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "E_seed1/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "C_seed1/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "C_seed1/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "D_seed2/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "D_seed2/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "E_seed2/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "E_seed2/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "C_seed2/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "C_seed2/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "A/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "A/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "A/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "A/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B/source_test: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "900"
+  },
+  {
+   "check": "B/source_test: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "B/source_test: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B/target: ids unique, complete, identical to evaluation membership",
+   "pass": true,
+   "detail": "2259"
+  },
+  {
+   "check": "B/target: saved scores identical to stage-1 scores; uncalibrated pred == stage-1 pred == argmax",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "check": "B/target: calibrated pred == argmax(lp - log max(q,1e-8)) recomputed independently (lowest-index ties)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "source-test support is 300/300/300",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B__source_test/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B__source_test/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B__target/uncalibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B__target/calibrated: reported confusion matrix == recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "reported accuracy/macro-F1 equal independent recomputation (|diff|<1e-12)",
+   "pass": true,
+   "detail": "1.1102230246251565e-16"
+  },
+  {
+   "check": "reuse audit present for all 8 unique prompts x 2 datasets",
+   "pass": true,
+   "detail": "16"
+  },
+  {
+   "check": "audit: no uncalibrated prediction flips vs stage 1 and max |\u0394log-prob| <= 5e-5 (stage-1 tolerance)",
+   "pass": true,
+   "detail": "8.881784197001252e-16"
+  }
+ ]
+}

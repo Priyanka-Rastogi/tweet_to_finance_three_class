@@ -1,0 +1,1 @@
+estimate: fit+dev 36 prompts x 2400 = 86,400 forwards, smoke-measured ~61 fwd/s on the heavier prompts -> ~16-22 min; evaluation sets 36 x 4059 = 146k forwards -> ~25-35 min

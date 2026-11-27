@@ -1,0 +1,11 @@
+huggingface_hub==0.36.2
+numpy==1.26.4
+pytest==8.1.1
+PyYAML==6.0.2
+safetensors==0.5.3
+scikit-learn==1.6.1
+scipy==1.15.2
+tokenizers==0.20.3
+transformers==4.46.3
+torch==2.7.0a0+7c8ec84dab.nv25.03
+pandas==2.2.3

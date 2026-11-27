@@ -1,0 +1,11 @@
+[
+  {
+    "round": 1,
+    "new_candidates": 2,
+    "prev_best": "I04",
+    "new_best": "I04",
+    "refine_macro_f1_gain": 0.0,
+    "decision": "stop",
+    "reason": "gain 0.0000 < min_improvement"
+  }
+]

@@ -1,0 +1,254 @@
+{
+  "D_seed0__source_test": {
+    "forward_examples": 900,
+    "cache_hits": 0,
+    "tokens": 182537,
+    "forward_seconds": 12.55364179611206,
+    "batches": 8,
+    "nominal_examples": 900,
+    "nominal_tokens": 182537,
+    "wall_seconds": 13.143906593322754,
+    "n": 900
+  },
+  "D_seed0__target": {
+    "forward_examples": 2259,
+    "cache_hits": 0,
+    "tokens": 474921,
+    "forward_seconds": 31.813605308532715,
+    "batches": 18,
+    "nominal_examples": 2259,
+    "nominal_tokens": 474921,
+    "wall_seconds": 33.25900173187256,
+    "n": 2259
+  },
+  "E_seed0__source_test": {
+    "forward_examples": 900,
+    "cache_hits": 0,
+    "tokens": 171737,
+    "forward_seconds": 11.456938743591309,
+    "batches": 8,
+    "nominal_examples": 900,
+    "nominal_tokens": 171737,
+    "wall_seconds": 12.162352323532104,
+    "n": 900
+  },
+  "E_seed0__target": {
+    "forward_examples": 2259,
+    "cache_hits": 0,
+    "tokens": 447813,
+    "forward_seconds": 29.89794898033142,
+    "batches": 18,
+    "nominal_examples": 2259,
+    "nominal_tokens": 447813,
+    "wall_seconds": 31.33995747566223,
+    "n": 2259
+  },
+  "C_seed0__source_test": {
+    "forward_examples": 900,
+    "cache_hits": 0,
+    "tokens": 229337,
+    "forward_seconds": 15.365151166915894,
+    "batches": 8,
+    "nominal_examples": 900,
+    "nominal_tokens": 229337,
+    "wall_seconds": 16.114928007125854,
+    "n": 900
+  },
+  "C_seed0__target": {
+    "forward_examples": 2259,
+    "cache_hits": 0,
+    "tokens": 592389,
+    "forward_seconds": 39.78148889541626,
+    "batches": 18,
+    "nominal_examples": 2259,
+    "nominal_tokens": 592389,
+    "wall_seconds": 41.69051909446716,
+    "n": 2259
+  },
+  "D_seed1__source_test": {
+    "forward_examples": 900,
+    "cache_hits": 0,
+    "tokens": 103337,
+    "forward_seconds": 6.956361532211304,
+    "batches": 8,
+    "nominal_examples": 900,
+    "nominal_tokens": 103337,
+    "wall_seconds": 7.328666687011719,
+    "n": 900
+  },
+  "D_seed1__target": {
+    "forward_examples": 2259,
+    "cache_hits": 0,
+    "tokens": 276129,
+    "forward_seconds": 18.56330156326294,
+    "batches": 18,
+    "nominal_examples": 2259,
+    "nominal_tokens": 276129,
+    "wall_seconds": 19.510256052017212,
+    "n": 2259
+  },
+  "E_seed1__source_test": {
+    "forward_examples": 0,
+    "cache_hits": 900,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 900,
+    "nominal_tokens": 103337,
+    "wall_seconds": 0.35690999031066895,
+    "n": 900
+  },
+  "E_seed1__target": {
+    "forward_examples": 0,
+    "cache_hits": 2259,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 2259,
+    "nominal_tokens": 276129,
+    "wall_seconds": 0.9259555339813232,
+    "n": 2259
+  },
+  "C_seed1__source_test": {
+    "forward_examples": 900,
+    "cache_hits": 0,
+    "tokens": 250937,
+    "forward_seconds": 16.88985323905945,
+    "batches": 8,
+    "nominal_examples": 900,
+    "nominal_tokens": 250937,
+    "wall_seconds": 17.620936155319214,
+    "n": 900
+  },
+  "C_seed1__target": {
+    "forward_examples": 2259,
+    "cache_hits": 0,
+    "tokens": 646605,
+    "forward_seconds": 43.57073760032654,
+    "batches": 18,
+    "nominal_examples": 2259,
+    "nominal_tokens": 646605,
+    "wall_seconds": 45.45961570739746,
+    "n": 2259
+  },
+  "D_seed2__source_test": {
+    "forward_examples": 0,
+    "cache_hits": 900,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 900,
+    "nominal_tokens": 103337,
+    "wall_seconds": 0.35585594177246094,
+    "n": 900
+  },
+  "D_seed2__target": {
+    "forward_examples": 0,
+    "cache_hits": 2259,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 2259,
+    "nominal_tokens": 276129,
+    "wall_seconds": 0.9262087345123291,
+    "n": 2259
+  },
+  "E_seed2__source_test": {
+    "forward_examples": 900,
+    "cache_hits": 0,
+    "tokens": 186137,
+    "forward_seconds": 12.446783304214478,
+    "batches": 8,
+    "nominal_examples": 900,
+    "nominal_tokens": 186137,
+    "wall_seconds": 13.043280363082886,
+    "n": 900
+  },
+  "E_seed2__target": {
+    "forward_examples": 2259,
+    "cache_hits": 0,
+    "tokens": 483957,
+    "forward_seconds": 32.37442684173584,
+    "batches": 18,
+    "nominal_examples": 2259,
+    "nominal_tokens": 483957,
+    "wall_seconds": 33.91048550605774,
+    "n": 2259
+  },
+  "C_seed2__source_test": {
+    "forward_examples": 900,
+    "cache_hits": 0,
+    "tokens": 244637,
+    "forward_seconds": 16.49558687210083,
+    "batches": 8,
+    "nominal_examples": 900,
+    "nominal_tokens": 244637,
+    "wall_seconds": 17.287014722824097,
+    "n": 900
+  },
+  "C_seed2__target": {
+    "forward_examples": 2259,
+    "cache_hits": 0,
+    "tokens": 630792,
+    "forward_seconds": 43.692102670669556,
+    "batches": 18,
+    "nominal_examples": 2259,
+    "nominal_tokens": 630792,
+    "wall_seconds": 45.71440315246582,
+    "n": 2259
+  },
+  "A__source_test": {
+    "forward_examples": 900,
+    "cache_hits": 0,
+    "tokens": 53837,
+    "forward_seconds": 3.754183530807495,
+    "batches": 8,
+    "nominal_examples": 900,
+    "nominal_tokens": 53837,
+    "wall_seconds": 3.9600541591644287,
+    "n": 900
+  },
+  "A__target": {
+    "forward_examples": 2259,
+    "cache_hits": 0,
+    "tokens": 151884,
+    "forward_seconds": 10.56930136680603,
+    "batches": 18,
+    "nominal_examples": 2259,
+    "nominal_tokens": 151884,
+    "wall_seconds": 11.126345872879028,
+    "n": 2259
+  },
+  "B__source_test": {
+    "forward_examples": 0,
+    "cache_hits": 900,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 900,
+    "nominal_tokens": 103337,
+    "wall_seconds": 0.3565793037414551,
+    "n": 900
+  },
+  "B__target": {
+    "forward_examples": 0,
+    "cache_hits": 2259,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 2259,
+    "nominal_tokens": 276129,
+    "wall_seconds": 0.9366428852081299,
+    "n": 2259
+  },
+  "torch_peak_mem_gb": 5.91098624,
+  "model": {
+    "trainable_params": 0,
+    "total_params": 494032768,
+    "answer_token_lengths": {
+      "negative": 1,
+      "neutral": 1,
+      "positive": 1
+    }
+  }
+}

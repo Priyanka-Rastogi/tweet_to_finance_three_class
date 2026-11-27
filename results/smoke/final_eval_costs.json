@@ -1,0 +1,254 @@
+{
+  "D_seed0__source_test": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 9099,
+    "forward_seconds": 0.996166467666626,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 9099,
+    "wall_seconds": 1.035116195678711,
+    "n": 30
+  },
+  "D_seed0__target": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 9760,
+    "forward_seconds": 0.7320499420166016,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 9760,
+    "wall_seconds": 0.7630717754364014,
+    "n": 30
+  },
+  "E_seed0__source_test": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 3459,
+    "forward_seconds": 0.30285120010375977,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 3459,
+    "wall_seconds": 0.31654810905456543,
+    "n": 30
+  },
+  "E_seed0__target": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 4120,
+    "forward_seconds": 0.3417809009552002,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 4120,
+    "wall_seconds": 0.35607147216796875,
+    "n": 30
+  },
+  "C_seed0__source_test": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 7659,
+    "forward_seconds": 0.5978035926818848,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 7659,
+    "wall_seconds": 0.6223981380462646,
+    "n": 30
+  },
+  "C_seed0__target": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 8320,
+    "forward_seconds": 0.6349000930786133,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 8320,
+    "wall_seconds": 0.6603024005889893,
+    "n": 30
+  },
+  "D_seed1__source_test": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 9669,
+    "forward_seconds": 0.7261290550231934,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 9669,
+    "wall_seconds": 0.7547693252563477,
+    "n": 30
+  },
+  "D_seed1__target": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 10330,
+    "forward_seconds": 0.7782299518585205,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 10330,
+    "wall_seconds": 0.8079490661621094,
+    "n": 30
+  },
+  "E_seed1__source_test": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 9189,
+    "forward_seconds": 0.7063455581665039,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 9189,
+    "wall_seconds": 0.7345638275146484,
+    "n": 30
+  },
+  "E_seed1__target": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 9850,
+    "forward_seconds": 0.7479062080383301,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 9850,
+    "wall_seconds": 0.7769002914428711,
+    "n": 30
+  },
+  "C_seed1__source_test": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 8379,
+    "forward_seconds": 0.635063648223877,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 8379,
+    "wall_seconds": 0.6593644618988037,
+    "n": 30
+  },
+  "C_seed1__target": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 9040,
+    "forward_seconds": 0.6964101791381836,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 9040,
+    "wall_seconds": 0.7217690944671631,
+    "n": 30
+  },
+  "D_seed2__source_test": {
+    "forward_examples": 0,
+    "cache_hits": 30,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 30,
+    "nominal_tokens": 3459,
+    "wall_seconds": 0.013144254684448242,
+    "n": 30
+  },
+  "D_seed2__target": {
+    "forward_examples": 0,
+    "cache_hits": 30,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 30,
+    "nominal_tokens": 4120,
+    "wall_seconds": 0.013601541519165039,
+    "n": 30
+  },
+  "E_seed2__source_test": {
+    "forward_examples": 0,
+    "cache_hits": 30,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 30,
+    "nominal_tokens": 3459,
+    "wall_seconds": 0.011859893798828125,
+    "n": 30
+  },
+  "E_seed2__target": {
+    "forward_examples": 0,
+    "cache_hits": 30,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 30,
+    "nominal_tokens": 4120,
+    "wall_seconds": 0.013323783874511719,
+    "n": 30
+  },
+  "C_seed2__source_test": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 8169,
+    "forward_seconds": 0.6298384666442871,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 8169,
+    "wall_seconds": 0.6536641120910645,
+    "n": 30
+  },
+  "C_seed2__target": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 8830,
+    "forward_seconds": 0.6804032325744629,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 8830,
+    "wall_seconds": 0.7061655521392822,
+    "n": 30
+  },
+  "A__source_test": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 1809,
+    "forward_seconds": 0.19590544700622559,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 1809,
+    "wall_seconds": 0.20393610000610352,
+    "n": 30
+  },
+  "A__target": {
+    "forward_examples": 30,
+    "cache_hits": 0,
+    "tokens": 2470,
+    "forward_seconds": 0.23750615119934082,
+    "batches": 1,
+    "nominal_examples": 30,
+    "nominal_tokens": 2470,
+    "wall_seconds": 0.24703598022460938,
+    "n": 30
+  },
+  "B__source_test": {
+    "forward_examples": 0,
+    "cache_hits": 30,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 30,
+    "nominal_tokens": 3459,
+    "wall_seconds": 0.012186288833618164,
+    "n": 30
+  },
+  "B__target": {
+    "forward_examples": 0,
+    "cache_hits": 30,
+    "tokens": 0,
+    "forward_seconds": 0.0,
+    "batches": 0,
+    "nominal_examples": 30,
+    "nominal_tokens": 4120,
+    "wall_seconds": 0.013498783111572266,
+    "n": 30
+  },
+  "torch_peak_mem_gb": 3.115464704,
+  "model": {
+    "trainable_params": 0,
+    "total_params": 494032768,
+    "answer_token_lengths": {
+      "negative": 1,
+      "neutral": 1,
+      "positive": 1
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+ "fit": {
+  "seconds": 753.1070539951324,
+  "forward_examples": 54000,
+  "tokens": 10768056,
+  "cache_hits": 0,
+  "n_examples": 1500,
+  "n_prompts": 36
+ },
+ "dev": {
+  "seconds": 453.2230224609375,
+  "forward_examples": 32400,
+  "tokens": 6444036,
+  "cache_hits": 0,
+  "n_examples": 900,
+  "n_prompts": 36
+ },
+ "torch_peak_mem_gb": 5.934794752,
+ "holdout": {
+  "seconds": 454.4209566116333,
+  "forward_examples": 32400,
+  "tokens": 6462684,
+  "cache_hits": 0,
+  "n_examples": 900,
+  "n_prompts": 36
+ },
+ "source_test": {
+  "seconds": 442.5826807022095,
+  "forward_examples": 32400,
+  "tokens": 6302232,
+  "cache_hits": 0,
+  "n_examples": 900,
+  "n_prompts": 36
+ },
+ "target": {
+  "seconds": 1156.4554843902588,
+  "forward_examples": 81324,
+  "tokens": 16421715,
+  "cache_hits": 0,
+  "n_examples": 2259,
+  "n_prompts": 36
+ },
+ "apply_seconds_all": 0.016489267349243164
+}

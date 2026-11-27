@@ -1,0 +1,36 @@
+{
+  "source_test": {
+    "counts": [
+      300,
+      300,
+      300
+    ],
+    "constant_predictors_with_max_support": {
+      "negative": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666
+      },
+      "neutral": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666
+      },
+      "positive": {
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666
+      }
+    }
+  },
+  "target": {
+    "counts": [
+      303,
+      1386,
+      570
+    ],
+    "constant_predictors_with_max_support": {
+      "neutral": {
+        "accuracy": 0.6135458167330677,
+        "macro_f1": 0.25349794238683127
+      }
+    }
+  }
+}

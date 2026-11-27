@@ -1,0 +1,114 @@
+{
+  "P00__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 4.440892098500626e-16,
+    "mean_abs_diff_logprob": 4.004512770766016e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P00__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 3.965162679204121e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P01__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 3.84543220311718e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P01__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 3.934190045207781e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P02__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 4.701221086805201e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P02__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 5.1351731263294847e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P03__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 4.256690164958941e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P03__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 5.133010161393376e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P04__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 4.8318072151356776e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P04__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 5.563176212366403e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P05__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 4.530326731039875e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P05__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 4.123148709803632e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P06__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 5.0923128882387316e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P06__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 5.0952798617978355e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P07__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 4.704200634997735e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P07__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 8.881784197001252e-16,
+    "mean_abs_diff_logprob": 4.4858484927880406e-17,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  }
+}

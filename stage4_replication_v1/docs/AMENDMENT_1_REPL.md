@@ -1,0 +1,8 @@
+# Amendment 1 to the frozen replication protocol (repl-v1) — stratum definition only
+
+Date: 2026-10-31, **before** any full-data scoring, fitting, or any scoring of an evaluation set. The frozen files are unchanged (their hashes still verify); this is a separate hashed record.
+
+**Evidence.** The source-only smoke test (families F00–F01, 30/class of calib_fit/calib_dev; no evaluation data, no target, no effect size computed) showed that the moderator m_p (uncalibrated dev hard neutral share) ranges from 0.000 to 0.856 across six prompts: several prompts **over**-predict neutral (m = 0.58, 0.72, 0.86 against a gold share of 0.333).
+**Defect.** The frozen "near-balanced" stratum was defined as m ≥ 0.20 with no upper bound, so a prompt with m = 0.86 would be classed "near-balanced". That contradicts the stratum's own name and makes H2 ("no material effect when near-balanced") mis-specified: such prompts are *over*-predicting neutral, the opposite deviation from the starved case.
+**Change.** near_balanced := 0.20 ≤ m ≤ 0.4667 (the band mirrored around the gold share 1/3: deficit ≤ 0.133 or excess ≤ 0.133). A new stratum **neutral_heavy := m > 0.4667** is reported **descriptively with the same family-level estimator and no verdict** (no new hypothesis, no success rule). starved (m ≤ 0.10), the middle band (0.10 < m < 0.20), H1, H3, H4, H5, all thresholds, the calibrators and every other rule are unchanged; H3 still uses d_p = 1/3 − m_p over all prompts.
+**Implication.** It can only move prompts out of the H2 stratum into the descriptive one; it cannot create a favourable verdict for H1/H3/H4/H5. Fixed before any evaluation score exists. Regression test: `test_neutral_heavy_prompts_excluded_from_balanced_stratum`.

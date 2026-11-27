@@ -1,0 +1,351 @@
+{
+ "checks": [
+  {
+   "check": "frozen manifest hash matches recorded hash",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "all demonstration ids are source-pool ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "demos disjoint from test/target ids",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "D_seed0/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "D_seed0/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed0/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "E_seed0/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "E_seed0/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed0/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "C_seed0/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "C_seed0/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed0/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "D_seed1/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "D_seed1/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed1/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "E_seed1/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "E_seed1/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed1/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "C_seed1/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "C_seed1/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed1/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "D_seed2/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "D_seed2/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "D_seed2/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "E_seed2/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "E_seed2/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "E_seed2/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "C_seed2/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "C_seed2/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "C_seed2/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "A/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "A/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "A/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B/source_test: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "B/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B/source_test: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B/target: ids unique, complete, none extra",
+   "pass": true,
+   "detail": "30 vs 30"
+  },
+  {
+   "check": "B/target: saved pred == argmax(saved log-probs) with lowest-index tie rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "B/target: recomputed metrics/confusion/support equal saved",
+   "pass": true,
+   "detail": ""
+  }
+ ],
+ "max_abs_metric_diff": 2.220446049250313e-16,
+ "all_pass": true
+}

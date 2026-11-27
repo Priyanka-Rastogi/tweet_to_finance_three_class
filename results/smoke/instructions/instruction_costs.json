@@ -1,0 +1,21 @@
+{
+  "initial_generation": {
+    "calls": 16,
+    "seconds": 7.096534729003906,
+    "new_tokens": 677
+  },
+  "total_generation": {
+    "calls": 24,
+    "seconds": 11.659708976745605,
+    "new_tokens": 1145
+  },
+  "scoring_stats": {
+    "forward_examples": 600,
+    "cache_hits": 0,
+    "tokens": 56570,
+    "forward_seconds": 4.778766393661499,
+    "batches": 20,
+    "nominal_examples": 600,
+    "nominal_tokens": 56570
+  }
+}

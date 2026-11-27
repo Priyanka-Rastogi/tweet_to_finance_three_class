@@ -1,0 +1,58 @@
+{
+  "P00__source_test": {
+    "n": 30,
+    "max_abs_diff_logprob": 9.179115295410156e-06,
+    "mean_abs_diff_logprob": 1.6490618393039114e-07,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P01__source_test": {
+    "n": 30,
+    "max_abs_diff_logprob": 1.3113021850585938e-05,
+    "mean_abs_diff_logprob": 2.933873070943961e-07,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P02__source_test": {
+    "n": 30,
+    "max_abs_diff_logprob": 2.4318695068359375e-05,
+    "mean_abs_diff_logprob": 3.5497877338103477e-07,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P03__source_test": {
+    "n": 30,
+    "max_abs_diff_logprob": 2.2649765014648438e-05,
+    "mean_abs_diff_logprob": 3.4173329673984095e-07,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P04__source_test": {
+    "n": 30,
+    "max_abs_diff_logprob": 2.193450927734375e-05,
+    "mean_abs_diff_logprob": 3.076261945118764e-07,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P05__source_test": {
+    "n": 30,
+    "max_abs_diff_logprob": 1.1086463928222656e-05,
+    "mean_abs_diff_logprob": 2.4967723427113707e-07,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P06__source_test": {
+    "n": 30,
+    "max_abs_diff_logprob": 1.9073486328125e-06,
+    "mean_abs_diff_logprob": 2.2351741822362726e-08,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P07__source_test": {
+    "n": 30,
+    "max_abs_diff_logprob": 4.76837158203125e-06,
+    "mean_abs_diff_logprob": 1.1656019427039388e-07,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  }
+}

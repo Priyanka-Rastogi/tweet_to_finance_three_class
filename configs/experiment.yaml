@@ -1,0 +1,26 @@
+# FROZEN BEFORE ANY SELECTION/TEST RUN -- see docs/PROTOCOL.md
+seeds: [0, 1, 2]
+cache: main                     # smoke tests use cache "smoke" and results/smoke
+results_dir: results/main
+instructions:
+  proposer: same frozen Qwen/Qwen2.5-0.5B-Instruct (no other model is used)
+  proposal_seed: 42
+  n_initial_max: 5              # additional domain-neutral candidates beyond the baseline
+  max_attempts: 24              # sampled generations tried to obtain up to n_initial_max valid unique candidates
+  refine_rounds_max: 2
+  revisions_per_round: 2
+  total_max: 10                 # including baseline
+  min_improvement: 0.005        # refine macro-F1 gain needed to continue to the next round
+  n_proposal_examples_per_class: 3
+  n_error_examples_per_cell: 4
+  gen: {temperature: 0.8, top_p: 0.95, max_new_tokens: 90}
+  banned_words: [finance, financial, stock, stocks, market, markets, investor, investors, investment, company, companies,
+                 earnings, profit, profits, revenue, sales, shares, economy, economic, business, bank, trading]
+demos:
+  sizes: [3, 6]
+  sets_per_size: 6
+  order: fixed class-interleaved (negative, neutral, positive[, negative, neutral, positive])
+  tfidf: {ngram_range: [1, 2], min_df: 2, sublinear_tf: true, svd_dim: 50, kmeans_k: 12}
+search:
+  max_configs_per_seed_per_optimizer: 60     # includes the zero-demo B fallback and any reused candidates
+bootstrap: {n: 2000, seed: 1234}

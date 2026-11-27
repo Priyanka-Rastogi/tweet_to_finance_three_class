@@ -1,0 +1,285 @@
+{
+ "n_conditions": 11,
+ "n_distinct_prompts": 8,
+ "reconciliation": "11 conditions/runs map to 8 distinct prompts; B = D_seed1 = D_seed2 = E_seed1",
+ "condition_to_prompt": [
+  {
+   "condition": "D_seed0",
+   "seed": 0,
+   "prompt_id": "P00",
+   "prompt_hash": "136621ee0fc930bdbd320174254c9992dc514953c855b5f04983e7d088216d11",
+   "instruction_id": "I07",
+   "n_demos": 3,
+   "demo_ids": [
+    "tw_train_32316",
+    "tw_train_30493",
+    "tw_train_24854"
+   ]
+  },
+  {
+   "condition": "E_seed0",
+   "seed": 0,
+   "prompt_id": "P01",
+   "prompt_hash": "42d1693b405171f46364cd2066b365a9993d1bd444df3d08b519f4eaa12b3c3d",
+   "instruction_id": "I07",
+   "n_demos": 3,
+   "demo_ids": [
+    "tw_train_13817",
+    "tw_train_37095",
+    "tw_train_28764"
+   ]
+  },
+  {
+   "condition": "C_seed0",
+   "seed": 0,
+   "prompt_id": "P02",
+   "prompt_hash": "4a5a0e32a3f46ac00c94eeaad40c2c4367950931cbc4960568d4052326ca378a",
+   "instruction_id": "I00",
+   "n_demos": 6,
+   "demo_ids": [
+    "tw_train_42638",
+    "tw_train_32657",
+    "tw_train_18478",
+    "tw_train_24900",
+    "tw_train_37095",
+    "tw_train_40039"
+   ]
+  },
+  {
+   "condition": "D_seed1",
+   "seed": 1,
+   "prompt_id": "P03",
+   "prompt_hash": "6446bedecd0f3262dd86aa84113b93066af29f4307ab588d896cef7875b1ea70",
+   "instruction_id": "I04",
+   "n_demos": 0,
+   "demo_ids": []
+  },
+  {
+   "condition": "E_seed1",
+   "seed": 1,
+   "prompt_id": "P03",
+   "prompt_hash": "6446bedecd0f3262dd86aa84113b93066af29f4307ab588d896cef7875b1ea70",
+   "instruction_id": "I04",
+   "n_demos": 0,
+   "demo_ids": []
+  },
+  {
+   "condition": "C_seed1",
+   "seed": 1,
+   "prompt_id": "P04",
+   "prompt_hash": "5394f69f29252d0d77aa69d3ce50a81d77eca4391f041bc15795b49a18573bde",
+   "instruction_id": "I00",
+   "n_demos": 6,
+   "demo_ids": [
+    "tw_train_04368",
+    "tw_train_35151",
+    "tw_train_15525",
+    "tw_train_01860",
+    "tw_train_38284",
+    "tw_train_38634"
+   ]
+  },
+  {
+   "condition": "D_seed2",
+   "seed": 2,
+   "prompt_id": "P03",
+   "prompt_hash": "6446bedecd0f3262dd86aa84113b93066af29f4307ab588d896cef7875b1ea70",
+   "instruction_id": "I04",
+   "n_demos": 0,
+   "demo_ids": []
+  },
+  {
+   "condition": "E_seed2",
+   "seed": 2,
+   "prompt_id": "P05",
+   "prompt_hash": "fe613a7b588021d04e60fa9262ea2166ff1210d5a453c9b64e77aec1818d4419",
+   "instruction_id": "I07",
+   "n_demos": 3,
+   "demo_ids": [
+    "tw_train_19986",
+    "tw_train_37095",
+    "tw_train_07785"
+   ]
+  },
+  {
+   "condition": "C_seed2",
+   "seed": 2,
+   "prompt_id": "P06",
+   "prompt_hash": "7b7c488f9c9ce0741acd2b9373723a647c391e9caa33981300633d8cd3949bc4",
+   "instruction_id": "I00",
+   "n_demos": 6,
+   "demo_ids": [
+    "tw_train_29523",
+    "tw_train_11169",
+    "tw_train_35154",
+    "tw_train_10030",
+    "tw_train_27901",
+    "tw_train_19878"
+   ]
+  },
+  {
+   "condition": "A",
+   "seed": null,
+   "prompt_id": "P07",
+   "prompt_hash": "b69a48af89bda049fa711c20a115ad4223510a51aad32ff212053d396ba5b229",
+   "instruction_id": "I00",
+   "n_demos": 0,
+   "demo_ids": []
+  },
+  {
+   "condition": "B",
+   "seed": null,
+   "prompt_id": "P03",
+   "prompt_hash": "6446bedecd0f3262dd86aa84113b93066af29f4307ab588d896cef7875b1ea70",
+   "instruction_id": "I04",
+   "n_demos": 0,
+   "demo_ids": []
+  }
+ ],
+ "prompts": [
+  {
+   "prompt_id": "P00",
+   "prompt_hash": "136621ee0fc930bdbd320174254c9992dc514953c855b5f04983e7d088216d11",
+   "instruction_id": "I07",
+   "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+   "demo_ids": [
+    "tw_train_32316",
+    "tw_train_30493",
+    "tw_train_24854"
+   ],
+   "conditions": [
+    "D_seed0"
+   ]
+  },
+  {
+   "prompt_id": "P01",
+   "prompt_hash": "42d1693b405171f46364cd2066b365a9993d1bd444df3d08b519f4eaa12b3c3d",
+   "instruction_id": "I07",
+   "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+   "demo_ids": [
+    "tw_train_13817",
+    "tw_train_37095",
+    "tw_train_28764"
+   ],
+   "conditions": [
+    "E_seed0"
+   ]
+  },
+  {
+   "prompt_id": "P02",
+   "prompt_hash": "4a5a0e32a3f46ac00c94eeaad40c2c4367950931cbc4960568d4052326ca378a",
+   "instruction_id": "I00",
+   "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+   "demo_ids": [
+    "tw_train_42638",
+    "tw_train_32657",
+    "tw_train_18478",
+    "tw_train_24900",
+    "tw_train_37095",
+    "tw_train_40039"
+   ],
+   "conditions": [
+    "C_seed0"
+   ]
+  },
+  {
+   "prompt_id": "P03",
+   "prompt_hash": "6446bedecd0f3262dd86aa84113b93066af29f4307ab588d896cef7875b1ea70",
+   "instruction_id": "I04",
+   "instruction_text": "Sentence 1: Analyze the text and determine if it expresses any particular emotion or sentiment. Sentence 2: Identify whether there is an explicit statement that directly corresponds to the desired label (positive, negative, or neutral). Sentence 3: Once you have identified the appropriate label, provide the final result as a single word indicating the overall sentiment of the text.",
+   "demo_ids": [],
+   "conditions": [
+    "D_seed1",
+    "E_seed1",
+    "D_seed2",
+    "B"
+   ]
+  },
+  {
+   "prompt_id": "P04",
+   "prompt_hash": "5394f69f29252d0d77aa69d3ce50a81d77eca4391f041bc15795b49a18573bde",
+   "instruction_id": "I00",
+   "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+   "demo_ids": [
+    "tw_train_04368",
+    "tw_train_35151",
+    "tw_train_15525",
+    "tw_train_01860",
+    "tw_train_38284",
+    "tw_train_38634"
+   ],
+   "conditions": [
+    "C_seed1"
+   ]
+  },
+  {
+   "prompt_id": "P05",
+   "prompt_hash": "fe613a7b588021d04e60fa9262ea2166ff1210d5a453c9b64e77aec1818d4419",
+   "instruction_id": "I07",
+   "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+   "demo_ids": [
+    "tw_train_19986",
+    "tw_train_37095",
+    "tw_train_07785"
+   ],
+   "conditions": [
+    "E_seed2"
+   ]
+  },
+  {
+   "prompt_id": "P06",
+   "prompt_hash": "7b7c488f9c9ce0741acd2b9373723a647c391e9caa33981300633d8cd3949bc4",
+   "instruction_id": "I00",
+   "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+   "demo_ids": [
+    "tw_train_29523",
+    "tw_train_11169",
+    "tw_train_35154",
+    "tw_train_10030",
+    "tw_train_27901",
+    "tw_train_19878"
+   ],
+   "conditions": [
+    "C_seed2"
+   ]
+  },
+  {
+   "prompt_id": "P07",
+   "prompt_hash": "b69a48af89bda049fa711c20a115ad4223510a51aad32ff212053d396ba5b229",
+   "instruction_id": "I00",
+   "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+   "demo_ids": [],
+   "conditions": [
+    "A"
+   ]
+  }
+ ],
+ "instruction_families": {
+  "I07": [
+   "P00",
+   "P01",
+   "P05"
+  ],
+  "I00": [
+   "P02",
+   "P04",
+   "P06",
+   "P07"
+  ],
+  "I04": [
+   "P03"
+  ]
+ },
+ "shared_demonstration_ids_between_prompts": {
+  "P01~P02": [
+   "tw_train_37095"
+  ],
+  "P01~P05": [
+   "tw_train_37095"
+  ],
+  "P02~P05": [
+   "tw_train_37095"
+  ]
+ },
+ "independence_note": "Distinct prompts are NOT independent evidence units: shared instruction text, overlapping demonstrations, one model, one proposal seed, one dataset pair."
+}

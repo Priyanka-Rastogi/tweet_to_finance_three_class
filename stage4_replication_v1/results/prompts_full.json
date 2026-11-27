@@ -1,0 +1,914 @@
+[
+ {
+  "prompt_id": "F00_v0",
+  "family": "F00",
+  "variant": "v0",
+  "instruction_text": "Compose a brief explanation or statement explaining why you would label each example as either negative, neutral, or positive. For example: \"Analyze the context and intent behind the text, considering factors such as tone, content, and relationship to others, before deciding on the appropriate label.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "d6e614d21707a74ca19cc3e16b9975bdfcec27d72de92d82cbdc8c3da5310080"
+ },
+ {
+  "prompt_id": "F00_v3",
+  "family": "F00",
+  "variant": "v3",
+  "instruction_text": "Compose a brief explanation or statement explaining why you would label each example as either negative, neutral, or positive. For example: \"Analyze the context and intent behind the text, considering factors such as tone, content, and relationship to others, before deciding on the appropriate label.",
+  "demos": [
+   [
+    "\"On some real shit its August 9th and frank ocean still has not dropped that \"\" album \"\" and I'm honestly truly truly pissed the fuck off\"",
+    "negative"
+   ],
+   [
+    "@user The English window closes on September 2, so I'll reckon he'll be forcing a move to Milan until 23:00 CET today\"",
+    "neutral"
+   ],
+   [
+    "Friday morning special guest live in studio.  Drake White just got the opening slot on the Zac Brown Band tour...",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_08002",
+   "tw_train_25137",
+   "tw_train_18692"
+  ],
+  "prompt_hash": "d067aee8a849be556799e68cc20e517ce8e728b548eb275388f74e844e376bee"
+ },
+ {
+  "prompt_id": "F00_v6",
+  "family": "F00",
+  "variant": "v6",
+  "instruction_text": "Compose a brief explanation or statement explaining why you would label each example as either negative, neutral, or positive. For example: \"Analyze the context and intent behind the text, considering factors such as tone, content, and relationship to others, before deciding on the appropriate label.",
+  "demos": [
+   [
+    "\"Did the sun even be bother to get up today? Desperate for a holiday tho, even if it is in a frozen twilight ._.\"",
+    "negative"
+   ],
+   [
+    "AGGTOWN: This Fri I'm on stage at Club Crucial and MykFresh with me!",
+    "neutral"
+   ],
+   [
+    "\"Wow, you really know a lot about that movie Thor, Claire!",
+    "positive"
+   ],
+   [
+    "Snoop Dogg cancelled his performance at the fair tomorrow... Turns out he had a prior commitment for Mitch-a-Palooza.",
+    "negative"
+   ],
+   [
+    "We got tickets for the Late Show with David Letterman which will air tonight!  Look for us in the 3rd row.  Billy Crystal is the guest.",
+    "neutral"
+   ],
+   [
+    "Justin Bieber   I can't wait to see you on May 7th and get ready to see Danielle because that's your wife",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_19837",
+   "tw_train_08196",
+   "tw_train_08044",
+   "tw_train_27469",
+   "tw_train_33650",
+   "tw_train_36911"
+  ],
+  "prompt_hash": "44665b5e36a41a8f156f91a317fb84310b87de3d6a0bf84d2689dec398043f28"
+ },
+ {
+  "prompt_id": "F01_v0",
+  "family": "F01",
+  "variant": "v0",
+  "instruction_text": "Sentence 1: Analyze the text to determine the overall tone and emotions expressed. Sentence 2: Choose the most appropriate label from the options provided based on the analysis, using \"negative,\" \"neutral,\" or \"positive.\" Sentence 3: Provide a brief explanation for your choice.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "25c128c0002b3d662efbae52eab3d97779bd77d842ed9f22f18eea4f363352f4"
+ },
+ {
+  "prompt_id": "F01_v3",
+  "family": "F01",
+  "variant": "v3",
+  "instruction_text": "Sentence 1: Analyze the text to determine the overall tone and emotions expressed. Sentence 2: Choose the most appropriate label from the options provided based on the analysis, using \"negative,\" \"neutral,\" or \"positive.\" Sentence 3: Provide a brief explanation for your choice.",
+  "demos": [
+   [
+    "Sunderland have some shit fans! They all were going home with 10 mins of the game left. Demba Ba still 2nd top scorer #lalas #smb",
+    "negative"
+   ],
+   [
+    "Get your tickets to see Amy Schumer when she performs at BB&amp;T Center this Saturday Or...",
+    "neutral"
+   ],
+   [
+    "Love this new trick that Federer has when he is facing a 2nd serve. Running up to the serve line and taking it early is unreal!",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_20291",
+   "tw_train_33538",
+   "tw_train_02324"
+  ],
+  "prompt_hash": "09d70b37c6f4dc96a8889b8bab692f1ab23cec38f8c35ea394f87bfe5688a7c8"
+ },
+ {
+  "prompt_id": "F01_v6",
+  "family": "F01",
+  "variant": "v6",
+  "instruction_text": "Sentence 1: Analyze the text to determine the overall tone and emotions expressed. Sentence 2: Choose the most appropriate label from the options provided based on the analysis, using \"negative,\" \"neutral,\" or \"positive.\" Sentence 3: Provide a brief explanation for your choice.",
+  "demos": [
+   [
+    "SimCity delayed it\\u2019s availability",
+    "negative"
+   ],
+   [
+    "@user brady bunch... tom brady. its all propaganda! Signed, the 2nd shooter from the grassy knoll\"",
+    "neutral"
+   ],
+   [
+    "@user Lets hope they beat Leeds United, are you going to the match tomorrow, COME ON U MILLERS!!! #rufc\"",
+    "positive"
+   ],
+   [
+    "@user methinks one of the things that God dumped may have hit Sarah Palin on her noggin",
+    "negative"
+   ],
+   [
+    "@user Oct 17 it will be mostly dead but mostly dead is still a little bit alive!! (Billy Crystal the princess bride)",
+    "neutral"
+   ],
+   [
+    "\"Matt Cain just got his \"\"\"\"own day\"\"\"\" in SF. Every June 13th is now \"\"\"\"Matt Cain Day\"\"\"\". That's pretty dope! #mattcain #sfgiants\"",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_45525",
+   "tw_train_18848",
+   "tw_train_32376",
+   "tw_train_28262",
+   "tw_train_06011",
+   "tw_train_13886"
+  ],
+  "prompt_hash": "94def8efd725d788eb25c87785d0ea77f573b7c79750407aac8436b6c4cddea4"
+ },
+ {
+  "prompt_id": "F02_v0",
+  "family": "F02",
+  "variant": "v0",
+  "instruction_text": "Write a clear instruction telling the language model how to label the sentiment of a short text as either negative, neutral, or positive.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "7b876ff6735601ddb901ac7d6b6a5140805a52b2c8e95240cb0d330f599c6508"
+ },
+ {
+  "prompt_id": "F02_v3",
+  "family": "F02",
+  "variant": "v3",
+  "instruction_text": "Write a clear instruction telling the language model how to label the sentiment of a short text as either negative, neutral, or positive.",
+  "demos": [
+   [
+    "Scott Walker may just be an idiot",
+    "negative"
+   ],
+   [
+    "@user @user unho ne btaya tha k wo 3rd day of Eid madine jaengy wheen hongy i think",
+    "neutral"
+   ],
+   [
+    "Psych and garage rock fans will love @user @user & @user  at the Echo on Nov 6th! Tix",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_42019",
+   "tw_train_30582",
+   "tw_train_01302"
+  ],
+  "prompt_hash": "3f0f4befec542a41e369293537729feca4ca2cd20167092a293c1eb08ea4bd83"
+ },
+ {
+  "prompt_id": "F02_v6",
+  "family": "F02",
+  "variant": "v6",
+  "instruction_text": "Write a clear instruction telling the language model how to label the sentiment of a short text as either negative, neutral, or positive.",
+  "demos": [
+   [
+    "If anyone comes to school with the Galaxy Foams tomorrow \\u002c I\\u2019m mugging them .",
+    "negative"
+   ],
+   [
+    "LEAVING ON SUNDAY... But I still have a Jason Aldean ticket for $30!!! Let me know if ya want it",
+    "neutral"
+   ],
+   [
+    "Ed Sheeran and The Weeknd may be the best duo yet.. #DarkTimes",
+    "positive"
+   ],
+   [
+    "@user haha \"\"the thing is good sir, tomorrow Caitlyn Jenner will be a woman, but you will still be an idiot.\"\"",
+    "negative"
+   ],
+   [
+    "am I the only person that just noticed Floyd Mayweather was fighting this Saturday?",
+    "neutral"
+   ],
+   [
+    "@user I Know it isn't even Halloween but I'm sitting her listening to Holiday Wishesfor the 2nd time. I Absolutely Love it.",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_12551",
+   "tw_train_00238",
+   "tw_train_29655",
+   "tw_train_19986",
+   "tw_train_01491",
+   "tw_train_30284"
+  ],
+  "prompt_hash": "f33d01aa5fc79a9e102ea2978be1a9360e733b09bd665d1dad651e3a660d6ecc"
+ },
+ {
+  "prompt_id": "F03_v0",
+  "family": "F03",
+  "variant": "v0",
+  "instruction_text": "Enter the text you want to analyze and specify if you would like a neutral analysis, positive analysis, or negative analysis.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "8034ee3202a5ccbfc30de1d06b3f94695133c5256a914f9edc680dacf0936b73"
+ },
+ {
+  "prompt_id": "F03_v3",
+  "family": "F03",
+  "variant": "v3",
+  "instruction_text": "Enter the text you want to analyze and specify if you would like a neutral analysis, positive analysis, or negative analysis.",
+  "demos": [
+   [
+    "Kim Kardashian has proved to the World that if you suck enough dick Apple may just make you into an emoji",
+    "negative"
+   ],
+   [
+    "Rick Perry tomorrow morning at 8:15a with Robert Rees at The Iowa State Iowa State Fair",
+    "neutral"
+   ],
+   [
+    "Out October 1 on Amazon US &amp; UK. (Thanks for the heads up @user #MockingjayPart2",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_15573",
+   "tw_train_32908",
+   "tw_train_19396"
+  ],
+  "prompt_hash": "2aa0b30e4cf6c5b7354cd6a231e41c2982ec9fefc38eb21bcddb380facbca49b"
+ },
+ {
+  "prompt_id": "F03_v6",
+  "family": "F03",
+  "variant": "v6",
+  "instruction_text": "Enter the text you want to analyze and specify if you would like a neutral analysis, positive analysis, or negative analysis.",
+  "demos": [
+   [
+    "\"I just want to watch Friday with every human that I can't stand. Just so Ice Cube and Chris Tucker can \"\"Bye Felicia\"\" all you dumb bitches.\"",
+    "negative"
+   ],
+   [
+    "Fans lined up for Black Friday $5 tickets at Maverik Center available to the first 500 fans lined up when the box...",
+    "neutral"
+   ],
+   [
+    "#NowWatching ~ Silent House. Guess I\\u2019m in love w/ Elizabeth Olsen. Gotta find \\u2019Martha Marcy May Marlene\\u2019. Heard that she\\u2019s really good there",
+    "positive"
+   ],
+   [
+    "@user @user \"\"oh Milan just texted me. OHHH aw no she can't come ova Monday!\"\" Literally a direct quote\"",
+    "negative"
+   ],
+   [
+    "I'm pretty sad that this is the first time I've heard Black Friday by Kendrick and J.cole",
+    "neutral"
+   ],
+   [
+    "\"Minecraft's creator will always be a hero to me, he gave my autistic son a voice\"",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_32562",
+   "tw_train_10582",
+   "tw_train_35154",
+   "tw_train_19333",
+   "tw_train_22152",
+   "tw_train_25449"
+  ],
+  "prompt_hash": "367de708988f19961f4fa71fedb666e29675ca8aff888b7370b6284b134458e4"
+ },
+ {
+  "prompt_id": "F04_v0",
+  "family": "F04",
+  "variant": "v0",
+  "instruction_text": "Compose a sentence indicating the sentiment of the given text (\"neutral,\" \"negative,\" or \"positive\"): \"Ronda Rousey looking to break several records at UFC 193 - With Rousey now facing Holly Holm in November, she has ...",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "86b598ebd7a29da3cfbc5c49570cf65eb68dccd1cdc4bae0fd2129c93d21d6c5"
+ },
+ {
+  "prompt_id": "F04_v3",
+  "family": "F04",
+  "variant": "v3",
+  "instruction_text": "Compose a sentence indicating the sentiment of the given text (\"neutral,\" \"negative,\" or \"positive\"): \"Ronda Rousey looking to break several records at UFC 193 - With Rousey now facing Holly Holm in November, she has ...",
+  "demos": [
+   [
+    "\"Islam, please take your fictional, murderous, nonsense, and poke it where the sun don't shine! We the people, aren't interested in bullshit!\"",
+    "negative"
+   ],
+   [
+    "I have a feeling there\\u2019s going to be quite abit of transfer activity @ Spurs tomorrow",
+    "neutral"
+   ],
+   [
+    "Moto X Style and Moto G (3rd gen) hands-on via @user moto is the best",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_19338",
+   "tw_train_38284",
+   "tw_train_10598"
+  ],
+  "prompt_hash": "d7bdeb8c3649e9b618ee184f6601b7ff13ed5786d1094a911a250dcf28ace244"
+ },
+ {
+  "prompt_id": "F04_v6",
+  "family": "F04",
+  "variant": "v6",
+  "instruction_text": "Compose a sentence indicating the sentiment of the given text (\"neutral,\" \"negative,\" or \"positive\"): \"Ronda Rousey looking to break several records at UFC 193 - With Rousey now facing Holly Holm in November, she has ...",
+  "demos": [
+   [
+    "Today's the 9th&amp;I forgot that Apple thing now I feel like those fans that wait for something from a band but it's just apple&amp;I won't get it",
+    "negative"
+   ],
+   [
+    "Tomorrow haunted house with Sam kaitlyn marisela Yesinea marcos and maybe Walter and Katie xD",
+    "neutral"
+   ],
+   [
+    "\"i know it's in january, but i can't wait for Winter Jam !\"",
+    "positive"
+   ],
+   [
+    "\"Anup Surendranath quieted Supreme Court job after Yakub's death, he may Quit India after Daud is Hanged by Supreme Court of India\"",
+    "negative"
+   ],
+   [
+    "\"I celebrate Christmas, @user and I don't believe in Christ. Just like I call it Thursday but don't believe in Thor.\"",
+    "neutral"
+   ],
+   [
+    "\"Matt Cain just got his \"\"\"\"own day\"\"\"\" in SF. Every June 13th is now \"\"\"\"Matt Cain Day\"\"\"\". That's pretty dope! #mattcain #sfgiants\"",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_06880",
+   "tw_train_22368",
+   "tw_train_19740",
+   "tw_train_15110",
+   "tw_train_18425",
+   "tw_train_13886"
+  ],
+  "prompt_hash": "d1b4c67c33e4a2c6889646622075bd5120df0f9bdeffebd115b77f591e4f7308"
+ },
+ {
+  "prompt_id": "F05_v0",
+  "family": "F05",
+  "variant": "v0",
+  "instruction_text": "Label Sentiment Analysis Instruction: Provide a classification for the sentiment expressed in the short text based on predefined positive/negative/neutral labels. This instruction clearly delineates the process of determining the sentiment of a given text snippet within the specified categories - positive, negative, or neutral. By providing such an instruction, the system can swiftly deliver the correct sentiment analysis result for any input provided.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "52f03cd6fae86bf345b012eb6e8104646314dca0cb941f96b8fcda08b3931ff2"
+ },
+ {
+  "prompt_id": "F05_v3",
+  "family": "F05",
+  "variant": "v3",
+  "instruction_text": "Label Sentiment Analysis Instruction: Provide a classification for the sentiment expressed in the short text based on predefined positive/negative/neutral labels. This instruction clearly delineates the process of determining the sentiment of a given text snippet within the specified categories - positive, negative, or neutral. By providing such an instruction, the system can swiftly deliver the correct sentiment analysis result for any input provided.",
+  "demos": [
+   [
+    "\"Erdogan is trying to achieve the result he failed to in the June 7 election in a political coup\"",
+    "negative"
+   ],
+   [
+    "anyone else down for IHOP with paige and I tomorrow?",
+    "neutral"
+   ],
+   [
+    "Here comes the new Apple TV! And the iPad Pro.",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_16210",
+   "tw_train_07948",
+   "tw_train_19990"
+  ],
+  "prompt_hash": "3b0924337f01e215db5d7a4c5cdec6ffbd39565001fa7fbf886edea93b64548b"
+ },
+ {
+  "prompt_id": "F05_v6",
+  "family": "F05",
+  "variant": "v6",
+  "instruction_text": "Label Sentiment Analysis Instruction: Provide a classification for the sentiment expressed in the short text based on predefined positive/negative/neutral labels. This instruction clearly delineates the process of determining the sentiment of a given text snippet within the specified categories - positive, negative, or neutral. By providing such an instruction, the system can swiftly deliver the correct sentiment analysis result for any input provided.",
+  "demos": [
+   [
+    "The sun look more hurt about zerries break up than zayn and Perrie",
+    "negative"
+   ],
+   [
+    "@user @user the UN may recognise it Israel doesn't therefore disputed its that simple",
+    "neutral"
+   ],
+   [
+    "@user @user ... see you on FHV at 6pm ..... And hope to see you at Westfield Parramatta on Sunday at 1pm :-)",
+    "positive"
+   ],
+   [
+    "@user @user Dana White said the Bellagio had to freeze payouts for an hour  Sat because they lost all the money in their safe.",
+    "negative"
+   ],
+   [
+    "Your Sunday read. MT @user @user on why Bill Maher isn't the only one who misunderstands religion.",
+    "neutral"
+   ],
+   [
+    "Gotta get my copy of the Rolling Stone issue tomorrow and get Dez to sign it... I gotta frame it",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_16123",
+   "tw_train_34668",
+   "tw_train_26666",
+   "tw_train_15479",
+   "tw_train_01093",
+   "tw_train_23481"
+  ],
+  "prompt_hash": "9b0f62c7cb2fbe516565ea497542199e47b835a27abc7f14107b7d13ff878057"
+ },
+ {
+  "prompt_id": "F06_v0",
+  "family": "F06",
+  "variant": "v0",
+  "instruction_text": "Compose a sentence that expresses your opinion on the text's sentiment. Neutral if there is no clear emotion expressed within the first few words. Positive if the text contains a strong positive statement or phrase. Negative if the text conveys a strongly negative message, such as criticism or negativity.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "6abbcb5be9cdafa9a68aa8a5ee0eb40f996d95a1f6f078ec520976eef4730da2"
+ },
+ {
+  "prompt_id": "F06_v3",
+  "family": "F06",
+  "variant": "v3",
+  "instruction_text": "Compose a sentence that expresses your opinion on the text's sentiment. Neutral if there is no clear emotion expressed within the first few words. Positive if the text contains a strong positive statement or phrase. Negative if the text conveys a strongly negative message, such as criticism or negativity.",
+  "demos": [
+   [
+    "@user @user I haven't seen any evidence? On the 16th of October you pinned f#ck Israel? You sir are racist.",
+    "negative"
+   ],
+   [
+    "At the Vitali Klitschko party UDAR meeting in Odessa\\u002c near Potemkin Stairs. 27 Sep 2012",
+    "neutral"
+   ],
+   [
+    "\"Another local Derby saturday, We travel the short trip to Welbeck for a 3 pm kick off   #Uptheceltic\"",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_18183",
+   "tw_train_05507",
+   "tw_train_38609"
+  ],
+  "prompt_hash": "f824f260e6cb7f2c309550d4b01d83ea093f8af0d7e97f4f4f3feae392ccd4d9"
+ },
+ {
+  "prompt_id": "F06_v6",
+  "family": "F06",
+  "variant": "v6",
+  "instruction_text": "Compose a sentence that expresses your opinion on the text's sentiment. Neutral if there is no clear emotion expressed within the first few words. Positive if the text contains a strong positive statement or phrase. Negative if the text conveys a strongly negative message, such as criticism or negativity.",
+  "demos": [
+   [
+    "Watched The Vow for the 5th time and I\\u2019m still tearing. What\\u2019s wrong with this movie. It\\u2019s tooo... omg i can\\u2019t even.",
+    "negative"
+   ],
+   [
+    "\"Trump to skip Miss USA pageant: Donald Trump won't be at the Miss USA Pageant taking place in Baton Rouge, Louisiana, on Sunday night...\"",
+    "neutral"
+   ],
+   [
+    "Tomorrow is 80s day and I don't wanna be the basic Madonna but iTS ALL I HAVE. WHY THE 80S WHY NOT 70S.",
+    "positive"
+   ],
+   [
+    "Caitlyn Jenner's February car crash: Sheriff says she violated manslaughter law   Put he / she in a kennel.",
+    "negative"
+   ],
+   [
+    "Me & Amanda going to New Orleans in February for Mardis Gras <3333",
+    "neutral"
+   ],
+   [
+    "Watching Napoleon Dynamite with @user = best Friday night ever! #throwback",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_18545",
+   "tw_train_34690",
+   "tw_train_44840",
+   "tw_train_31878",
+   "tw_train_34676",
+   "tw_train_20501"
+  ],
+  "prompt_hash": "7f113ebcacdc82c7e1c9db1c159c54e7d7e8fcb5cb3cceb26146cff6c51b73ed"
+ },
+ {
+  "prompt_id": "F07_v0",
+  "family": "F07",
+  "variant": "v0",
+  "instruction_text": "Compose a sentence indicating the sentiment of the short text based on its content, using appropriate phrases to convey the user's request for an instruction to label the sentiment of the short text as either negative, neutral, or positive.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "8a8f45f5b4e0a39f6f064a0544385943b279d633373e1d6653e34ea37d6ff014"
+ },
+ {
+  "prompt_id": "F07_v3",
+  "family": "F07",
+  "variant": "v3",
+  "instruction_text": "Compose a sentence indicating the sentiment of the short text based on its content, using appropriate phrases to convey the user's request for an instruction to label the sentiment of the short text as either negative, neutral, or positive.",
+  "demos": [
+   [
+    "\"If Spurs sell VDV, plus Modric leaves, they may as well save us the wait n just join the Championship.\"",
+    "negative"
+   ],
+   [
+    "Aaron Sanchez replaces David Price on the mound in the bottom of the 7th inning.",
+    "neutral"
+   ],
+   [
+    "Looking forward to kicking off the weekend with a Taste of Nia in Chester-le-Street tomorrow at 6",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_07303",
+   "tw_train_37423",
+   "tw_train_28764"
+  ],
+  "prompt_hash": "25398356ee1c6266f89fb58187cb5f81c6406d9196bf9fa14c47b04cd89aad54"
+ },
+ {
+  "prompt_id": "F07_v6",
+  "family": "F07",
+  "variant": "v6",
+  "instruction_text": "Compose a sentence indicating the sentiment of the short text based on its content, using appropriate phrases to convey the user's request for an instruction to label the sentiment of the short text as either negative, neutral, or positive.",
+  "demos": [
+   [
+    "Went to try soloing warship in ICC 25man for the 15th time today. Still very glitchy and they kill my ship in literally 5 hits :(",
+    "negative"
+   ],
+   [
+    "@user @user April, sure seems he is heading in that direction after meeting with Obama and Muslims.\"",
+    "neutral"
+   ],
+   [
+    "\"i know it's in january, but i can't wait for Winter Jam !\"",
+    "positive"
+   ],
+   [
+    "No one is going to march any Christians to a gas chamber over #KimDavis or any other #LGBTQ issue you jackass! #MathewStaver @user",
+    "negative"
+   ],
+   [
+    "Going to a bulls game with Aaliyah & hope next Thursday",
+    "neutral"
+   ],
+   [
+    "\"All of a sudden, my whole weekend filled up with fun!  Going rafting in the Cascades tomorrow :)\"",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_24649",
+   "tw_train_36268",
+   "tw_train_19740",
+   "tw_train_03687",
+   "tw_train_13401",
+   "tw_train_43965"
+  ],
+  "prompt_hash": "c875a5396c407e5e7984d74e137a053b4559df54b803fabf1244b8772e6dd312"
+ },
+ {
+  "prompt_id": "F08_v0",
+  "family": "F08",
+  "variant": "v0",
+  "instruction_text": "For texts that are likely to be negative, provide a brief explanation why the sentiment is likely negative. For texts that may be neutral but could reasonably be interpreted negatively, give reasons why this interpretation might apply. Finally, indicate where the text should ideally fall on the polarity spectrum between neutral and positive.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "eb4443b76c01c63c937ec2203004ac32e5228bf3a0688554f7047cbe2af4438b"
+ },
+ {
+  "prompt_id": "F08_v3",
+  "family": "F08",
+  "variant": "v3",
+  "instruction_text": "For texts that are likely to be negative, provide a brief explanation why the sentiment is likely negative. For texts that may be neutral but could reasonably be interpreted negatively, give reasons why this interpretation might apply. Finally, indicate where the text should ideally fall on the polarity spectrum between neutral and positive.",
+  "demos": [
+   [
+    "@user @user All the Beverly Hillbilly Cast, Granny Hillary, Jeb bush, jethro boehner, eli may ?,  banker Barak.",
+    "negative"
+   ],
+   [
+    "@user @user @user If I may ask what are the Boko Haram fighting for? even they don't know.",
+    "neutral"
+   ],
+   [
+    "i can literally feel my vision improving because of nicki and kanye!! tomorrow i will be such a good day!!",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_20396",
+   "tw_train_28253",
+   "tw_train_06387"
+  ],
+  "prompt_hash": "7635fad99797c14aa3983bff02f400457942fb0f8fa70f534fc1029fdcdb0ab3"
+ },
+ {
+  "prompt_id": "F08_v6",
+  "family": "F08",
+  "variant": "v6",
+  "instruction_text": "For texts that are likely to be negative, provide a brief explanation why the sentiment is likely negative. For texts that may be neutral but could reasonably be interpreted negatively, give reasons why this interpretation might apply. Finally, indicate where the text should ideally fall on the polarity spectrum between neutral and positive.",
+  "demos": [
+   [
+    "I went to class with no paper on Monday so I had to write the notes inside my book.. That's why there shouldn't be class on Labor Day",
+    "negative"
+   ],
+   [
+    "Check me out on Dancing with the Stars Monday nights at 8pm on ABC. See my new Music Video:",
+    "neutral"
+   ],
+   [
+    "may or may not have just signed up to do morning yoga at the sleeping beauty castle hehe",
+    "positive"
+   ],
+   [
+    "@user  Judge rules that he can NOT issue a divorce for Same Sex Couple because of SCOTUS decision.",
+    "negative"
+   ],
+   [
+    "Did you hear?  The Fr. 15 program tomorrow night has been MOVED TO CME!  See you upstairs at the CME tomorrow night at 7:00pm!",
+    "neutral"
+   ],
+   [
+    "somebody go to this bernie sanders rally at winthrop this Saturday with me??",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_20387",
+   "tw_train_03231",
+   "tw_train_43284",
+   "tw_train_34355",
+   "tw_train_38635",
+   "tw_train_10562"
+  ],
+  "prompt_hash": "5a0bba413c3405b3048e4a7d73a61affdd261200b4442ee03e7c0d301a09d3ca"
+ },
+ {
+  "prompt_id": "F09_v0",
+  "family": "F09",
+  "variant": "v0",
+  "instruction_text": "Label a short text based on its sentiment. Use a single sentence that describes the sentiment level of the text, such as \"positive,\" \"neutral,\" or \"negative.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "8752b4e9bfa05491d753fc01b9d51ba8fa6a20b0356623efe818ed3d0600083f"
+ },
+ {
+  "prompt_id": "F09_v3",
+  "family": "F09",
+  "variant": "v3",
+  "instruction_text": "Label a short text based on its sentiment. Use a single sentence that describes the sentiment level of the text, such as \"positive,\" \"neutral,\" or \"negative.",
+  "demos": [
+   [
+    "Rest of the children's table is made of wood, except rick perry, who seems to have matured like a college student btw 1st and 2nd semesters",
+    "negative"
+   ],
+   [
+    "\"Friday is cenation day you have to wear a john cena tshirt, cargo shirts, an the wwe championship as your outfit\"",
+    "neutral"
+   ],
+   [
+    "AJ has the best 3rd-party commentary on Kpop.",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_34636",
+   "tw_train_25219",
+   "tw_train_15790"
+  ],
+  "prompt_hash": "37d31f590d3396ec845c097755dfa0c9cff56d7b63a007e291d6193d0adad580"
+ },
+ {
+  "prompt_id": "F09_v6",
+  "family": "F09",
+  "variant": "v6",
+  "instruction_text": "Label a short text based on its sentiment. Use a single sentence that describes the sentiment level of the text, such as \"positive,\" \"neutral,\" or \"negative.",
+  "demos": [
+   [
+    "\"By that same logic, ISIS, Boko Haram or the MenInGreen could've done it. Right?",
+    "negative"
+   ],
+   [
+    "Mayweather congratulates and insults Rousey at the same time:  Floyd Mayweather may know who... #AndroidPortfolio",
+    "neutral"
+   ],
+   [
+    "if anyone wants to take me to the Jason Aldean concert either August 28th or 29th please feel free!!",
+    "positive"
+   ],
+   [
+    "WATCH: Algerian troops march singing 'kill the Jews' | The Times of Israel",
+    "negative"
+   ],
+   [
+    "RT @user Lady Gaga attending The Femme Fatale - Britney Spears concert in New Jersey tonight",
+    "neutral"
+   ],
+   [
+    "\"Im actually excited to record AW on Ps4 tomorrow, it been a while\"",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_24900",
+   "tw_train_21839",
+   "tw_train_13369",
+   "tw_train_04235",
+   "tw_train_23521",
+   "tw_train_35537"
+  ],
+  "prompt_hash": "15418759ddb2f3e02b077154d264bdf2aed6b8a81660005431f1290c60ad6017"
+ },
+ {
+  "prompt_id": "F10_v0",
+  "family": "F10",
+  "variant": "v0",
+  "instruction_text": "For a new short text labeled as negative, provide a brief explanation explaining why the label was chosen. For a new short text labeled as neutral, state that no further analysis is needed. For a new short text labeled as positive, inform the user about the nature of the label and offer additional context if available.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "f20917cf8f0fef9e682eb1449a89a620b2db3e71267d9ab14383cfdd38753d01"
+ },
+ {
+  "prompt_id": "F10_v3",
+  "family": "F10",
+  "variant": "v3",
+  "instruction_text": "For a new short text labeled as negative, provide a brief explanation explaining why the label was chosen. For a new short text labeled as neutral, state that no further analysis is needed. For a new short text labeled as positive, inform the user about the nature of the label and offer additional context if available.",
+  "demos": [
+   [
+    "@user I gave Verlander a slight edge over CC, but after today against Boston, he is no Cy Young material.\"",
+    "negative"
+   ],
+   [
+    "Dustin Johnson about to be off the wagon after another Sunday in a major.",
+    "neutral"
+   ],
+   [
+    "\"Wow, you really know a lot about that movie Thor, Claire!",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_29157",
+   "tw_train_05259",
+   "tw_train_08044"
+  ],
+  "prompt_hash": "95789f3a9f476a01bd8388a7e527ded96bc503fc885675f2924b4cdc1556137d"
+ },
+ {
+  "prompt_id": "F10_v6",
+  "family": "F10",
+  "variant": "v6",
+  "instruction_text": "For a new short text labeled as negative, provide a brief explanation explaining why the label was chosen. For a new short text labeled as neutral, state that no further analysis is needed. For a new short text labeled as positive, inform the user about the nature of the label and offer additional context if available.",
+  "demos": [
+   [
+    "\"as AFs ID may be wrong. And he can't move towards MAINE, as that's where I've guided Putin in, if required, to cut the Boko Haram alibi bull\"",
+    "negative"
+   ],
+   [
+    "@user Hey zz are you going to watch Monday night raw? Are you looking forward to see John Cena to return are Undertaker and Brock Lesnar",
+    "neutral"
+   ],
+   [
+    "Can Silicon Valley Re-Charge Solar Energy?: Silicon Valley innovators Apple and Google may be the best hope left...",
+    "positive"
+   ],
+   [
+    "Who is Kim Davis? Don't you fucking retards know that Tom Brady is playing football tomorrow and is most likely getting laid right now.",
+    "negative"
+   ],
+   [
+    "At the Vitali Klitschko party UDAR meeting in Odessa\\u002c near Potemkin Stairs. 27 Sep 2012",
+    "neutral"
+   ],
+   [
+    "Wishing it was October so I can see Sam Smith already.",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_03029",
+   "tw_train_45399",
+   "tw_train_40039",
+   "tw_train_27917",
+   "tw_train_05507",
+   "tw_train_43567"
+  ],
+  "prompt_hash": "64e919091a6d54acec8d442cff6be6267e2b241bd35e29c78015a2bbf72a7e0b"
+ },
+ {
+  "prompt_id": "F11_v0",
+  "family": "F11",
+  "variant": "v0",
+  "instruction_text": "Compose a sentence using the following structure: \"Create an instruction that describes how to label the sentiment of a new short text as either negative, neutral, or positive.\" For example: \"Use the instruction below to label the sentiment of the text as positive.\" Example Instruction: \"Compose a sentence that explains how to label the sentiment of a new short text as positive.",
+  "demos": [],
+  "demo_ids": [],
+  "prompt_hash": "fe5186df6388c889c9152733fef619b4b6a11da468a5b12296cc51d7adb88672"
+ },
+ {
+  "prompt_id": "F11_v3",
+  "family": "F11",
+  "variant": "v3",
+  "instruction_text": "Compose a sentence using the following structure: \"Create an instruction that describes how to label the sentiment of a new short text as either negative, neutral, or positive.\" For example: \"Use the instruction below to label the sentiment of the text as positive.\" Example Instruction: \"Compose a sentence that explains how to label the sentiment of a new short text as positive.",
+  "demos": [
+   [
+    "@user journey to ISIS. Harper is a dangerous man. For all our sake I hope he goes. Ours is early Nov but I can vote during ++",
+    "negative"
+   ],
+   [
+    "\"Not getting a good run with frees for, another goal to Murray from a free kick 16 points up midway through 2nd\"",
+    "neutral"
+   ],
+   [
+    "Great to see Sun Girl in Last Days of Ant-Man. Be great if she survived Secret Wars! Do the right thing @user =)",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_32360",
+   "tw_train_24189",
+   "tw_train_27940"
+  ],
+  "prompt_hash": "6fefb81a6c59cfe6ac47c31714d24bcbe2cc6bd1d6dcd71cf26c36f4ae43b3c6"
+ },
+ {
+  "prompt_id": "F11_v6",
+  "family": "F11",
+  "variant": "v6",
+  "instruction_text": "Compose a sentence using the following structure: \"Create an instruction that describes how to label the sentiment of a new short text as either negative, neutral, or positive.\" For example: \"Use the instruction below to label the sentiment of the text as positive.\" Example Instruction: \"Compose a sentence that explains how to label the sentiment of a new short text as positive.",
+  "demos": [
+   [
+    "@user I think St patrick would be disapointed if you didnt get a snake up there for the next paddys day..think its on a thurs too?",
+    "negative"
+   ],
+   [
+    "\"Before the first year, nobody gave it a chance. Now, 36 years later, everybody knows Monday Night Football. Frank Gifford\"",
+    "neutral"
+   ],
+   [
+    "@user Ima ask for the day off! Im not gonna miss watching Breaking Dawn for our 10th month anniversary!(:",
+    "positive"
+   ],
+   [
+    "\"GC Event Update: Friday's event Fire in the Ashes, with Jonathan Kozol &amp; Brian Jones, has been cancelled.\"",
+    "negative"
+   ],
+   [
+    "@user getting them today giving to Shawn later to give to you tomorrow",
+    "neutral"
+   ],
+   [
+    "PUMPED! MT @user Tina Fey & Amy Poehler will host the 70th Golden Globe Awards in Jan &\\u002c for once\\u002c I may care about an awards show!",
+    "positive"
+   ]
+  ],
+  "demo_ids": [
+   "tw_train_07356",
+   "tw_train_24084",
+   "tw_train_24854",
+   "tw_train_37145",
+   "tw_train_08765",
+   "tw_train_16580"
+  ],
+  "prompt_hash": "cb40a00edd1dfc7a54faa8954dfb0d88ccbc8f242668a5744c2ed409a72f5791"
+ }
+]

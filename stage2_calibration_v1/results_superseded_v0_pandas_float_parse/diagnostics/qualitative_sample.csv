@@ -1,0 +1,168 @@
+condition,dataset,category_flag,status,id,gold,pred,text
+A,source_test,negation,correct,tw_test_11721,negative,negative,Omg i'm watching legally blonde too n it's about animal testing i don't fuckin want this
+A,source_test,negation,correct,tw_test_07748,negative,negative,"Donald Trump, Chuck Todd Agree: No Trust of Feds' Handling Ebola Because of Obama Admin Scandals"
+A,source_test,negation,correct,tw_test_11625,negative,negative,@user #hamas No way this Scottsman is a Jew for what it is worth does not matter president elect Trump repr…
+A,source_test,negation,correct,tw_test_08547,negative,negative,@user Romney is a JOKE.  I hope he's not in Trump's cabinet anytime soon
+A,source_test,negation,incorrect,tw_test_01050,positive,neutral,Don't really want this to end but here goes... — watching Westworld
+A,source_test,negation,incorrect,tw_test_02826,neutral,negative,"@user I'll tell you what, any woman who has had an abortion has done so with the utmost regret. Regret. Not shame."
+A,source_test,negation,incorrect,tw_test_03739,neutral,positive,They remixing all of Usher's classics. And I don't mind. #ThankYouObama
+A,source_test,negation,incorrect,tw_test_03729,neutral,negative,I really can fucking not with ep. 4 #ScreamQueens 😂😂😂😥 this is nuts!!
+A,source_test,mixed_sentiment,correct,tw_test_09204,negative,negative,"@user You wealthy like to complain about pay these three things but even the Social Security office state no one paid over $115,000"
+A,source_test,mixed_sentiment,correct,tw_test_01045,positive,positive,"Grayson Allen & Luke Kennard carry this team, But more importantly, they carry eachother. They are the keys to this team."
+A,source_test,mixed_sentiment,correct,tw_test_09023,negative,negative,"@user I know the concept is foreign to you (or as you would say bad, bigly bad hombres but even fake sincerity should appear real"
+A,source_test,mixed_sentiment,correct,tw_test_05313,negative,negative,@user Rudys security company clients are bad hombres but biz is biz! Probably Wouldn't get confirmed! 😪
+A,source_test,mixed_sentiment,incorrect,tw_test_08238,neutral,negative,"We must catch the moments while we're young and quick, for soon we will be old and slow. #ThisIsUs"
+A,source_test,mixed_sentiment,incorrect,tw_test_03801,negative,positive,So #media nonstop about #Taiwan protocol but nonissue with #cuba embargo lift #ransom #iransanctions lift? @user fascinating!!!
+A,source_test,mixed_sentiment,incorrect,tw_test_11489,neutral,negative,Donald Trump Ran on Protecting Social Security But Transition Team Includes Privatizershttps://t.co/ANstkkEIJj#socialsecurityTrump
+A,source_test,mixed_sentiment,incorrect,tw_test_04962,neutral,positive,@user bought this at the theater 1st time I saw #FantasticBeasts. Wore it to theater 2nd time (But should the…
+A,source_test,tweet_specific,correct,tw_test_05698,negative,negative,Stop sucking our gas out of Australia #auspol #CSG #fracking
+A,source_test,tweet_specific,correct,tw_test_05992,negative,negative,Breaking: President Elect Trump Stuffs Cabinet Full of CFR War Hawks #ATS
+A,source_test,tweet_specific,correct,tw_test_06723,negative,negative,@user @user this all coming down from the scum media and lib leftists .
+A,source_test,tweet_specific,correct,tw_test_07300,negative,negative,#ApartheidIsrael only understands threat of force or loss of #US #cash & #arms. It refuses 2 follow #ruleoflaw or…
+A,source_test,tweet_specific,incorrect,tw_test_07600,neutral,positive,"Now this is a #Tesla that Trump might like, view here: $tsla #teslamodels #teslamotors #teslamodelx #teslamodel3 #EV"
+A,source_test,tweet_specific,incorrect,tw_test_09944,neutral,negative,What? Randall's heart was broken on Thanksgiving??? Why?!!! 😩😢😭 #ThisIsUs
+A,source_test,tweet_specific,incorrect,tw_test_08561,negative,positive,@user @user @user See! I knew I read that wrong. Yay gun control!
+A,source_test,tweet_specific,incorrect,tw_test_04236,neutral,negative,Tesla wants to swap your current vehicle with a Model S for a week in Europe #DrivetoBelieve
+A,source_test,financial_terms,correct,tw_test_05611,positive,positive,Leonard Cohen's Son Shares Tribute to Late Father
+A,source_test,financial_terms,correct,tw_test_09764,negative,negative,Hillary won the popular vote by over 3 million votes... But people still ask me why I'm not even registered to vote... Cause it don't matter
+A,source_test,financial_terms,correct,tw_test_10625,positive,positive,According to @user the figure for #Selfdriving cars will reach 22 million by 2025. This is promising #ITS
+A,source_test,financial_terms,correct,tw_test_06065,negative,negative,A million dollars a day? How the hell are we okay with this.
+A,source_test,financial_terms,incorrect,tw_test_02633,neutral,negative,"""Deep Learning Students worth 5 million to 10 million""- Wall Street Journal #goals"
+A,source_test,financial_terms,incorrect,tw_test_10928,negative,positive,#Wikileaks Releases Yemen Files: Evidence of Hillary Obama admin funding a Coup that displaced 3.15 million people.…
+A,source_test,financial_terms,incorrect,tw_test_09716,neutral,positive,@user to face Rosengård Women (Sweden) for the quarter-finals of the Women's Champions League. #FCBFemeni…
+A,source_test,financial_terms,incorrect,tw_test_09696,neutral,positive,"@user @user Hillary still leads by 2 million in the popular vote, you do realize they add up all the votes  state by state right?"
+A,target,negation,correct,fpb_02242,negative,negative,Finnish meat company Atria can no longer promise a sufficient amount of domestic beef to its customers .
+A,target,negation,correct,fpb_02031,negative,negative,"Nordic banks have already had to write off sizable loans in Latvia , with Swedbank , Nordea , DnB NOR and SEB reporting combined losses in excess of $ 1.35 billion in the period 2007 to 2010 against a backdrop of near economic meltdown in Latvia ."
+A,target,negation,correct,fpb_02261,negative,negative,LONDON MarketWatch -- Share prices ended lower in London Monday as a rebound in bank stocks failed to offset broader weakness for the FTSE 100 .
+A,target,negation,correct,fpb_02083,negative,negative,Ruukki Group calculates that it has lost EUR 4mn in the failed project .
+A,target,negation,incorrect,fpb_00910,neutral,negative,`` There is no room to modify the share component as we have already indicated . ''
+A,target,negation,incorrect,fpb_01925,neutral,negative,"The copying , republication or redistribution of AFX News Content , including by framing or similar means , is expressly prohibited without the prior written consent of AFX News ."
+A,target,negation,incorrect,fpb_00493,neutral,negative,"CapMan Plc Press Release 31 March 2008 Jukka Ruuska , President of the OMX Nordic Exchanges and the Stockholm Stock Exchange , will transfer to CapMan effective no later than September 2008 ."
+A,target,negation,incorrect,fpb_01108,neutral,negative,"The sale of Savcor FACE to Cencorp will result in a profit or loss which can not yet be determined , owing to factors including the valuation of the consideration shares to be received and prevailing exchange rates ."
+A,target,mixed_sentiment,correct,fpb_02191,negative,negative,"However , the company saw its net profit for the third quarter down to EUR 1.4 million from EUR 1.5 million for the corresponding period of 2009 ."
+A,target,mixed_sentiment,correct,fpb_00294,negative,negative,"However , the growth margin slowed down due to the financial crisis ."
+A,target,mixed_sentiment,correct,fpb_02193,negative,negative,"However , the net sales declined to EUR 803.6 million from EUR 1.2 billion ."
+A,target,mixed_sentiment,correct,fpb_00017,positive,positive,"Operating profit for the three-month period increased from EUR1 .2 m , while revenue increased from EUR20 .2 m , as compared to the corresponding period in 2005 ."
+A,target,mixed_sentiment,incorrect,fpb_01676,neutral,negative,"Most of the raw materials come from Europe and the US and are paid in euros or US dollars , while sales take place in rubles ."
+A,target,mixed_sentiment,incorrect,fpb_01141,neutral,negative,"A coker crane will be supplied to Tesoro Corporation 's Golden Eagle Refinery in Martinez , California , while a similar crane will be delivered to BP 's Castell refinery in Spain ."
+A,target,mixed_sentiment,incorrect,fpb_00483,neutral,positive,"Once your plants are in the ground they will continue to grow , but the success of any garden lies in how well it 's maintained ."
+A,target,mixed_sentiment,incorrect,fpb_01291,neutral,positive,"Luna took fifth place on six-under 207 , a shot behind Spain 's Beatriz Recari and Germany 's Martina Eberl , while Welsh player Becky Brewerton was the highest-placed British finisher , sharing seventh place on three-under 210 after shooting 71 ."
+A,target,financial_terms,correct,fpb_02158,negative,negative,"Net sales of Kyro 's main business area , Glaston Technologies , a manufacturer of glass processing machines , decreased to EUR 161.5 mn from EUR 164.1 mn in January-September 2005 ."
+A,target,financial_terms,correct,fpb_00125,positive,positive,First quarter underlying operating profit rose to 41 mln eur from 33 mln a year earlier .
+A,target,financial_terms,correct,fpb_00461,positive,positive,"However , sales volumes in the food industry are expected to remain at relatively good levels in Finland and in Scandinavia , Atria said ."
+A,target,financial_terms,correct,fpb_02214,negative,negative,"Profit for the period was EUR 10.9 mn , down from EUR 14.3 mn in 2009 ."
+A,target,financial_terms,incorrect,fpb_01646,neutral,negative,"In 2008 , AVC Systemhaus had net sales of EUR 10 million USD 7.1 m ."
+A,target,financial_terms,incorrect,fpb_01204,neutral,positive,Danske Bank is Denmark 's largest bank with 3.5 million customers .
+A,target,financial_terms,incorrect,fpb_00705,neutral,negative,"The prerequisite for inclusion in the program and for receipt of any gains is that key employees acquire Aspo shares to the amount determined by the Board in advance , in the maximum ."
+A,target,financial_terms,incorrect,fpb_00338,positive,negative,20 October 2010 - Finnish metal products company Componenta Oyj HEL : CTH1V said yesterday that its net loss narrowed to EUR7m for the first nine months of 2010 from EUR23 .3 m for the same period of 2009 .
+B,source_test,negation,correct,tw_test_05165,negative,negative,"Say, Whaaaaaat? Sorry, but pedophiles cannot be rehabilitated, so why should they get anything less the death pena…"
+B,source_test,negation,correct,tw_test_07682,negative,negative,@user @user @user wonder how they would feel if Kim Jong-un was the one helping Trump? i.e. Not a white guy
+B,source_test,negation,correct,tw_test_10650,negative,negative,.@potus @user 50 yrs of embargo?  Didn't do a thing. TY for trying to change Cuba 4 the better.  #endembargo #endtheembargo
+B,source_test,negation,correct,tw_test_08553,negative,negative,#BoycottDelta-- no deplorables tolerated
+B,source_test,negation,incorrect,tw_test_06487,positive,neutral,I wanna see some memes with Donald Trump and Mike Pence.Donald: youre doin such a BRILLIANT job cmon lemme give ya a kissMike: haha no...
+B,source_test,negation,incorrect,tw_test_03786,neutral,negative,Y'all. I just watched two David Blaine specials on Netflix. I. Don't. It's real. It's all real. I don't understand. It's. Wut. Sum1. Halp.☠️
+B,source_test,negation,incorrect,tw_test_01050,positive,neutral,Don't really want this to end but here goes... — watching Westworld
+B,source_test,negation,incorrect,tw_test_07239,neutral,positive,"Nick Jonas' Performance at the MTV Video Music Awards Isn't Complete Without Ashley Graham and ""Bacon""…"
+B,source_test,mixed_sentiment,correct,tw_test_09088,neutral,neutral,This google earth VR thing seems cool but whats the point? we live on the earth.
+B,source_test,mixed_sentiment,correct,tw_test_05119,negative,negative,"One year on- #Libya 's #UN & #US "" sponsored political agreement"" produced NOTHING but more bloodshed-- It is time to bury that dead horse ?"
+B,source_test,mixed_sentiment,correct,tw_test_12149,negative,negative,I'm not going to sack Tony romo but I will sack dak
+B,source_test,mixed_sentiment,correct,tw_test_05165,negative,negative,"Say, Whaaaaaat? Sorry, but pedophiles cannot be rehabilitated, so why should they get anything less the death pena…"
+B,source_test,mixed_sentiment,incorrect,tw_test_05727,negative,neutral,@user @user he's always been a weird gold standard/bitcoin guy but in 2008 he was all for Obama
+B,source_test,mixed_sentiment,incorrect,tw_test_05148,neutral,positive,We love our green vehicles (@Tesla Model S and @user Mirai) but sometimes lack of infrastructure makes the V8-pow…
+B,source_test,mixed_sentiment,incorrect,tw_test_04999,negative,positive,"NOT OVER YET.  If Germans had resisted Hitler's rise to power, millions would not have died. Trump wants $$, not re…"
+B,source_test,mixed_sentiment,incorrect,tw_test_06726,neutral,negative,Fell asleep while watching persona 5 walkthrough. Again. Gosh....
+B,source_test,tweet_specific,correct,tw_test_05498,neutral,neutral,@user play google earth VR
+B,source_test,tweet_specific,correct,tw_test_06895,negative,negative,Donald Trump doesn't need to build a wall. Just put a load of lads from New Zealand on the Mexican border. #IREvNZL
+B,source_test,tweet_specific,correct,tw_test_11793,neutral,neutral,"EU’s Syria Plan B: Assad stays, and Brussels pays for it – Times #Syria #assad #Aleppo"
+B,source_test,tweet_specific,correct,tw_test_02374,negative,negative,@user @user meow! When did this catfight get so bad?
+B,source_test,tweet_specific,incorrect,tw_test_10370,positive,neutral,Tony Romo would have hit him nice lol
+B,source_test,tweet_specific,incorrect,tw_test_04671,negative,positive,"@user @user @user Just explaining why I'm pro death penalty. You kill, you should get the same."
+B,source_test,tweet_specific,incorrect,tw_test_01223,neutral,positive,Sergio Busquets is better than Zinedine Zidane #fcblive
+B,source_test,tweet_specific,incorrect,tw_test_04859,neutral,positive,Supermodel @user is proving she's in the business of making history and shattering barriers:…
+B,source_test,financial_terms,correct,tw_test_05611,positive,positive,Leonard Cohen's Son Shares Tribute to Late Father
+B,source_test,financial_terms,correct,tw_test_05081,neutral,neutral,Controversy Swirls Over Net Worth Of Potential Trump Cabinet Members The Kelly File: via @user
+B,source_test,financial_terms,correct,tw_test_09764,negative,negative,Hillary won the popular vote by over 3 million votes... But people still ask me why I'm not even registered to vote... Cause it don't matter
+B,source_test,financial_terms,correct,tw_test_06065,negative,negative,A million dollars a day? How the hell are we okay with this.
+B,source_test,financial_terms,incorrect,tw_test_09163,negative,neutral,#Fires around #Jerusalem! #Terror Molotov cocktail  the cause. 20 aircraft  operating. Friends in #Nataf evacuated.…
+B,source_test,financial_terms,incorrect,tw_test_02633,neutral,positive,"""Deep Learning Students worth 5 million to 10 million""- Wall Street Journal #goals"
+B,source_test,financial_terms,incorrect,tw_test_09716,neutral,positive,@user to face Rosengård Women (Sweden) for the quarter-finals of the Women's Champions League. #FCBFemeni…
+B,source_test,financial_terms,incorrect,tw_test_10928,negative,positive,#Wikileaks Releases Yemen Files: Evidence of Hillary Obama admin funding a Coup that displaced 3.15 million people.…
+B,target,negation,correct,fpb_01870,negative,negative,"In Finland , the city of Forssa has said it will not pay compensation to food industry companies HK Ruokatalo and Atria for the lye leak into tap water that occurred in March 2008 ."
+B,target,negation,correct,fpb_02261,negative,negative,LONDON MarketWatch -- Share prices ended lower in London Monday as a rebound in bank stocks failed to offset broader weakness for the FTSE 100 .
+B,target,negation,correct,fpb_02031,negative,negative,"Nordic banks have already had to write off sizable loans in Latvia , with Swedbank , Nordea , DnB NOR and SEB reporting combined losses in excess of $ 1.35 billion in the period 2007 to 2010 against a backdrop of near economic meltdown in Latvia ."
+B,target,negation,correct,fpb_02242,negative,negative,Finnish meat company Atria can no longer promise a sufficient amount of domestic beef to its customers .
+B,target,negation,incorrect,fpb_01500,neutral,negative,The sale price was not disclosed .
+B,target,negation,incorrect,fpb_01844,neutral,negative,There have not been previous share subscriptions with 2004 stock options .
+B,target,negation,incorrect,fpb_01100,neutral,negative,"The parties have agreed not to disclose the price of the deal , the group said in a press release ."
+B,target,negation,incorrect,fpb_01336,neutral,positive,"Prior to the transaction , whose financial terms have not been disclosed , Alma Media owned 40 % of Kotikokki net ."
+B,target,mixed_sentiment,correct,fpb_00034,positive,positive,"Shares of Standard Chartered ( STAN ) rose 1.2 % in the FTSE 100 , while Royal Bank of Scotland ( RBS ) shares rose 2 % and Barclays shares ( BARC ) ( BCS ) were up 1.7 % ."
+B,target,mixed_sentiment,correct,fpb_02263,negative,negative,"Sales in Finland decreased by 10.5 % in January , while sales outside Finland dropped by 17 % ."
+B,target,mixed_sentiment,correct,fpb_00393,positive,positive,"9 September 2010 - Finnish stationery and gift retailer Tiimari HEL : TII1V said today its net sales rose by 2 % year-on-year to EUR5 .7 m in August 2010 , driven by growth in Finland , while demand in the Baltics remained weak ."
+B,target,mixed_sentiment,correct,fpb_02203,negative,negative,"Operating profit decreased to nearly EUR 1.7 mn , however ."
+B,target,mixed_sentiment,incorrect,fpb_01997,neutral,negative,"However , the brokers ' ratings on the stock differ ."
+B,target,mixed_sentiment,incorrect,fpb_00909,neutral,negative,"` Nordea 's definitely too big for Sampo to acquire , ' said an analyst ` But Sampo would appear to have an agenda for Nordea ahead of the privatisation ."
+B,target,mixed_sentiment,incorrect,fpb_00950,neutral,negative,"Currently the Terminator lures are produced in a subcontract facility in Mexico but the manufacturing will be transferred to Rapala 's factory in Shenzhen , China ."
+B,target,mixed_sentiment,incorrect,fpb_00282,neutral,positive,"The broad-based WIG index ended Thursday 's session 0.1 pct up at 65,003.34 pts , while the blue-chip WIG20 was 1.13 down at 3,687.15 pts ."
+B,target,financial_terms,correct,fpb_00024,positive,positive,"Commission income increased by 22 % to EUR 4.4 mn , and lending volume rose by 13.5 % ."
+B,target,financial_terms,correct,fpb_00803,positive,positive,"in Q1 '10 19 April 2010 - Finnish forest machinery and equipment maker Ponsse Oyj HEL : PON1V said today that it expects to swing to a net profit of some EUR6 .3 m in the first quarter of 2010 , from an EUR9 .6 m loss a year earlier ."
+B,target,financial_terms,correct,fpb_02172,negative,negative,SRV lowered its net sales estimate for the whole of 2008 due to uncertainties in housing sales .
+B,target,financial_terms,correct,fpb_02235,negative,negative,"Finnish Suominen Corporation that makes wipes , nonwovens , and flexible packaging , expects changes in the market situation to reduce sales of Suominen 's nonwovens and wet wipes from the previously estimated volumes ."
+B,target,financial_terms,incorrect,fpb_01187,neutral,positive,"CapMan 's first real estate fund , which had a total investment capacity of ( EURO ) 500 million and closed in June 2005 , invested in commercial properties in the Helsinki metropolitan area ."
+B,target,financial_terms,incorrect,fpb_00871,positive,negative,"ADP News - Feb 25 , 2009 - Finnish printed circuit board PCB maker Aspocomp Group Oyj HEL : ACG1V said today it swung to a net profit of EUR 300,000 USD 385,000 for 2008 versus a net loss of EUR 65.3 million"
+B,target,financial_terms,incorrect,fpb_01659,neutral,positive,"In the third quarter of 2007 , net sales totaled EUR 25.95 mn , and operating profit EUR 3.88 mn ."
+B,target,financial_terms,incorrect,fpb_01230,neutral,positive,For the new shares subscribed with stock options all shareholder rights commence from the date on which they are entered into the Trade Register .
+D_seed0,source_test,negation,correct,tw_test_11721,negative,negative,Omg i'm watching legally blonde too n it's about animal testing i don't fuckin want this
+D_seed0,source_test,negation,correct,tw_test_00559,negative,negative,"i fell sorry for the land of #Palestine who's burning, why everybody say #israelisburning? , say #ZionistAreBurning without white phosphorus"
+D_seed0,source_test,negation,correct,tw_test_09366,negative,negative,@user Seems like Reddit has never hired a single adult. Just crybaby liberals with ZERO logic or rational.
+D_seed0,source_test,negation,correct,tw_test_04692,negative,negative,@user yes though being the cynical bastard I am wondering whether this isn't a ploy: look at these gullible liberals RTing our bullshit
+D_seed0,source_test,negation,incorrect,tw_test_08597,neutral,negative,"@user You see, gun control is a grand issue in this nation but we can't just simply ban guns. That'd be a violation of the 2nd..."
+D_seed0,source_test,negation,incorrect,tw_test_04749,neutral,negative,"Republicans, Conservatives, and Non-Bigoted Trump supporters exist. Some you watch on TV. You might not be. Move on. #GH"
+D_seed0,source_test,negation,incorrect,tw_test_07829,neutral,negative,"Read this > No, Trump, We Can’t Just Get Along #wipolitics #wiunion #UniteBlue #tcot #MAGA"
+D_seed0,source_test,negation,incorrect,tw_test_01267,neutral,positive,#vegetarianism for #meatlovers V important mission - many get the #ethics but can't give up the #taste Well done!
+D_seed0,source_test,mixed_sentiment,correct,tw_test_00569,positive,positive,"thankful that @user / @user exists. not even my state senator, but she's amazing."
+D_seed0,source_test,mixed_sentiment,correct,tw_test_07650,positive,positive,"Steve Bannon is my Favorite Trump -Pick Yet, Breitbart is a threat to media🎉coming from a fellow Jew, Trump will ha…"
+D_seed0,source_test,mixed_sentiment,correct,tw_test_09088,neutral,neutral,This google earth VR thing seems cool but whats the point? we live on the earth.
+D_seed0,source_test,mixed_sentiment,correct,tw_test_04962,neutral,neutral,@user bought this at the theater 1st time I saw #FantasticBeasts. Wore it to theater 2nd time (But should the…
+D_seed0,source_test,mixed_sentiment,incorrect,tw_test_10232,neutral,negative,@user I'm totally looking forward to Yakuza 0 and Persona 5! But after XIII I'm not sure I can ever love again
+D_seed0,source_test,mixed_sentiment,incorrect,tw_test_03778,positive,neutral,"So I'm gonna finish the revival later, but for now let's get my sister up to speed on #ThisIsUs ❤️"
+D_seed0,source_test,mixed_sentiment,incorrect,tw_test_05756,positive,negative,I hear this is the last of #westworld for a while. I'm going to miss the #themesong the most.  It's quiet inspirational.
+D_seed0,source_test,mixed_sentiment,incorrect,tw_test_11147,neutral,negative,"Nuclear explosions lead to nuclear winter, a man caused effect to be sure, but not warming. Warming caused by burni…"
+D_seed0,source_test,tweet_specific,correct,tw_test_12073,neutral,neutral,@user @user found one more.
+D_seed0,source_test,tweet_specific,correct,tw_test_02237,negative,negative,@user @user Canadian site is flooded with fake reviews on #SettleForMore !
+D_seed0,source_test,tweet_specific,correct,tw_test_11223,neutral,neutral,"#Aleppo #standwithaleppo, where is @user"
+D_seed0,source_test,tweet_specific,correct,tw_test_05240,negative,negative,@user @user @user I would make him FBI Director and turn him loose to purge the crooked leftists
+D_seed0,source_test,tweet_specific,incorrect,tw_test_10235,neutral,negative,Why is Trump Filling His Cabinet With Council on Foreign Relations War H... via @user
+D_seed0,source_test,tweet_specific,incorrect,tw_test_09262,negative,positive,"#Bahrain's courts uphold the death penalty agnst falsely accused tortured detainees Ali AlSingace, Abbas AlSameea &…"
+D_seed0,source_test,tweet_specific,incorrect,tw_test_06794,neutral,negative,More Dems voted @user than Repubs. It's courtesy of the Electoral College and state Repub voter suppression that we have💩 Trump.
+D_seed0,source_test,tweet_specific,incorrect,tw_test_09008,negative,positive,There are children that only know a black man as POTUS...my God! #ThankYouObama
+D_seed0,source_test,financial_terms,correct,tw_test_10928,negative,negative,#Wikileaks Releases Yemen Files: Evidence of Hillary Obama admin funding a Coup that displaced 3.15 million people.…
+D_seed0,source_test,financial_terms,correct,tw_test_09764,negative,negative,Hillary won the popular vote by over 3 million votes... But people still ask me why I'm not even registered to vote... Cause it don't matter
+D_seed0,source_test,financial_terms,correct,tw_test_10625,positive,positive,According to @user the figure for #Selfdriving cars will reach 22 million by 2025. This is promising #ITS
+D_seed0,source_test,financial_terms,correct,tw_test_06065,negative,negative,A million dollars a day? How the hell are we okay with this.
+D_seed0,source_test,financial_terms,incorrect,tw_test_02633,neutral,positive,"""Deep Learning Students worth 5 million to 10 million""- Wall Street Journal #goals"
+D_seed0,source_test,financial_terms,incorrect,tw_test_05081,neutral,negative,Controversy Swirls Over Net Worth Of Potential Trump Cabinet Members The Kelly File: via @user
+D_seed0,source_test,financial_terms,incorrect,tw_test_09716,neutral,positive,@user to face Rosengård Women (Sweden) for the quarter-finals of the Women's Champions League. #FCBFemeni…
+D_seed0,target,negation,correct,fpb_01116,neutral,neutral,This release is not an offer of securities for sale into the United States or elsewhere .
+D_seed0,target,negation,correct,fpb_01467,neutral,neutral,The new location is n't the only change Wellmont has in store for its air transport service .
+D_seed0,target,negation,correct,fpb_02247,neutral,neutral,"Besides , as there is no depositor preference in Finland , senior debt and deposits rank on a par , which is also taken into consideration , the agency added ."
+D_seed0,target,negation,correct,fpb_00612,neutral,neutral,The Extraordinary General Meeting is expected to take place no later than 18 February 2011 .
+D_seed0,target,negation,incorrect,fpb_01003,neutral,negative,Officials did not disclose the contract value .
+D_seed0,target,negation,incorrect,fpb_01267,neutral,negative,Investments are not disclosed .
+D_seed0,target,negation,incorrect,fpb_01173,neutral,positive,Aspo 's Group structure and business operations are continually developed without any predefined schedules .
+D_seed0,target,negation,incorrect,fpb_00966,neutral,negative,"FinancialWire tm is not a press release service , and receives no compensation for its news , opinions or distributions ."
+D_seed0,target,mixed_sentiment,correct,fpb_01248,neutral,neutral,"In 2008 , the steel industry accounted for 64 percent of the cargo volumes transported , whereas the energy industry accounted for 28 percent and other industries for 8 percent ."
+D_seed0,target,mixed_sentiment,correct,fpb_02248,negative,negative,"Operating margin , however , slipped to 14.4 % from 15.1 % , dragged down by a poor performance in enterprise solutions ."
+D_seed0,target,mixed_sentiment,correct,fpb_00498,neutral,neutral,Halonen 's office acknowledged receiving the letter but declined comment .
+D_seed0,target,mixed_sentiment,correct,fpb_01912,positive,positive,"Having a China based operation will not only enable us to fully leverage our resources and expertise in wireless solutions , but also strengthen our capability to offer industry-leading products for our customers in China . ''"
+D_seed0,target,mixed_sentiment,incorrect,fpb_00809,positive,neutral,"The price of raw material aluminium went up at the end of 2005 , but the company considers its outlook for 2006 favourable ."
+D_seed0,target,mixed_sentiment,incorrect,fpb_00432,positive,negative,"However , the broker gave an `` outperform '' recommendation on the stock ."
+D_seed0,target,mixed_sentiment,incorrect,fpb_01927,neutral,positive,The extracted filtrates are very high in clarity while the dried filter cakes meet required transport moisture limits (TMLs)for their ore grades .
+D_seed0,target,mixed_sentiment,incorrect,fpb_02263,negative,neutral,"Sales in Finland decreased by 10.5 % in January , while sales outside Finland dropped by 17 % ."
+D_seed0,target,financial_terms,correct,fpb_02201,negative,negative,"Nokia shares hit 13.21 euros on Friday , down 50 percent from the start of the year in part because of the slow introduction of touch-screen models ."
+D_seed0,target,financial_terms,correct,fpb_00457,positive,positive,"Earnings per share for the quarter were also higher year-on-year at 0.33 eur versus 0.27 , and above market expectations of 0.28 eur ."
+D_seed0,target,financial_terms,correct,fpb_02153,negative,negative,"Net profit in the three months through March 31 fell to (  x20ac ) 103 million ( US$ 165 million ) from (  x20ac ) 131 million a year earlier , the Finnish company said ."
+D_seed0,target,financial_terms,correct,fpb_02260,negative,negative,"HELSINKI Thomson Financial - Shares in Cargotec fell sharply in early afternoon trade after the cargo handling group posted a surprise drop in April-June profits , which overshadowed the large number of new orders received during the three months ."
+D_seed0,target,financial_terms,incorrect,fpb_01528,neutral,positive,The value of the order is EUR 4mn .
+D_seed0,target,financial_terms,incorrect,fpb_01682,neutral,positive,Mr. Koistinen joins from Nokia Siemens Networks where he has held various senior sales management and business development positions since 1997 .
+D_seed0,target,financial_terms,incorrect,fpb_02020,negative,positive,"During the strike , Finnair estimates to incur a net loss of between EUR2m and EUR2 .5 m per day ."
+D_seed0,target,financial_terms,incorrect,fpb_02198,negative,positive,"In September alone , the market declined by 10.2 percent year-on-year to 19.28 million liters ."

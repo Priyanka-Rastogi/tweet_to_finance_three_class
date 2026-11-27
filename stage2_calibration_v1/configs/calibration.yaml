@@ -1,0 +1,12 @@
+# Stage 2 / calib-v1 -- FROZEN before any new evaluation (see docs/PROTOCOL_STAGE2.md). No parameter is searched or tuned.
+version: calib-v1
+content_free_inputs: ["N/A", "[MASK]", ""]   # Zhao et al. 2021, section 5 "Implementation Details"
+epsilon: 1.0e-8                                # calibrated_score[y] = s[y] - strength * log(max(q[y], epsilon))
+strength: 1.0                                  # fixed; no search
+original_results_dir: results/main            # read-only inputs (frozen manifest, predictions)
+manifest_sha256: 53397fc6ca6204b9f710f3955e689e793f9abd2c5d25a5404993510d98b80673
+stage_dir: stage2_calibration_v1
+cache_subdir: cache                            # independent cache (never cache/main)
+smoke: {cache_subdir: cache_smoke, results_subdir: results_smoke, n_per_class: 10}
+bootstrap: {n: 2000, seed: 1234}
+qualitative: {seed: 7, n_per_cell: 4}          # diagnostic sample of ORIGINAL predictions only

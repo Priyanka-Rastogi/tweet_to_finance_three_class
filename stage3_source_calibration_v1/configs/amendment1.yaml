@@ -1,0 +1,4 @@
+amendment: 1
+applies_to: configs/calibration_stage3.yaml
+c1_prior_match: {converged_if: "finite AND max_y |mean_i softmax(z_i + b)_y - pi_y| <= 1e-6   (solver status recorded, not decisive)"}
+c2_vector_scale: {converged_if: "finite AND projected-gradient max-norm <= 1.0e-6   (solver status recorded, not decisive)"}

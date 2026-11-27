@@ -1,0 +1,73 @@
+# Verification report
+
+All checks pass: **True** (69 checks). Max |recomputed - saved| metric difference: 2.22e-16
+
+- [x] frozen manifest hash matches recorded hash 
+- [x] all demonstration ids are source-pool ids 
+- [x] demos disjoint from test/target ids 
+- [x] D_seed0/source_test: ids unique, complete, none extra 30 vs 30
+- [x] D_seed0/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] D_seed0/source_test: recomputed metrics/confusion/support equal saved 
+- [x] D_seed0/target: ids unique, complete, none extra 30 vs 30
+- [x] D_seed0/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] D_seed0/target: recomputed metrics/confusion/support equal saved 
+- [x] E_seed0/source_test: ids unique, complete, none extra 30 vs 30
+- [x] E_seed0/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] E_seed0/source_test: recomputed metrics/confusion/support equal saved 
+- [x] E_seed0/target: ids unique, complete, none extra 30 vs 30
+- [x] E_seed0/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] E_seed0/target: recomputed metrics/confusion/support equal saved 
+- [x] C_seed0/source_test: ids unique, complete, none extra 30 vs 30
+- [x] C_seed0/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] C_seed0/source_test: recomputed metrics/confusion/support equal saved 
+- [x] C_seed0/target: ids unique, complete, none extra 30 vs 30
+- [x] C_seed0/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] C_seed0/target: recomputed metrics/confusion/support equal saved 
+- [x] D_seed1/source_test: ids unique, complete, none extra 30 vs 30
+- [x] D_seed1/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] D_seed1/source_test: recomputed metrics/confusion/support equal saved 
+- [x] D_seed1/target: ids unique, complete, none extra 30 vs 30
+- [x] D_seed1/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] D_seed1/target: recomputed metrics/confusion/support equal saved 
+- [x] E_seed1/source_test: ids unique, complete, none extra 30 vs 30
+- [x] E_seed1/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] E_seed1/source_test: recomputed metrics/confusion/support equal saved 
+- [x] E_seed1/target: ids unique, complete, none extra 30 vs 30
+- [x] E_seed1/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] E_seed1/target: recomputed metrics/confusion/support equal saved 
+- [x] C_seed1/source_test: ids unique, complete, none extra 30 vs 30
+- [x] C_seed1/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] C_seed1/source_test: recomputed metrics/confusion/support equal saved 
+- [x] C_seed1/target: ids unique, complete, none extra 30 vs 30
+- [x] C_seed1/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] C_seed1/target: recomputed metrics/confusion/support equal saved 
+- [x] D_seed2/source_test: ids unique, complete, none extra 30 vs 30
+- [x] D_seed2/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] D_seed2/source_test: recomputed metrics/confusion/support equal saved 
+- [x] D_seed2/target: ids unique, complete, none extra 30 vs 30
+- [x] D_seed2/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] D_seed2/target: recomputed metrics/confusion/support equal saved 
+- [x] E_seed2/source_test: ids unique, complete, none extra 30 vs 30
+- [x] E_seed2/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] E_seed2/source_test: recomputed metrics/confusion/support equal saved 
+- [x] E_seed2/target: ids unique, complete, none extra 30 vs 30
+- [x] E_seed2/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] E_seed2/target: recomputed metrics/confusion/support equal saved 
+- [x] C_seed2/source_test: ids unique, complete, none extra 30 vs 30
+- [x] C_seed2/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] C_seed2/source_test: recomputed metrics/confusion/support equal saved 
+- [x] C_seed2/target: ids unique, complete, none extra 30 vs 30
+- [x] C_seed2/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] C_seed2/target: recomputed metrics/confusion/support equal saved 
+- [x] A/source_test: ids unique, complete, none extra 30 vs 30
+- [x] A/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] A/source_test: recomputed metrics/confusion/support equal saved 
+- [x] A/target: ids unique, complete, none extra 30 vs 30
+- [x] A/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] A/target: recomputed metrics/confusion/support equal saved 
+- [x] B/source_test: ids unique, complete, none extra 30 vs 30
+- [x] B/source_test: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] B/source_test: recomputed metrics/confusion/support equal saved 
+- [x] B/target: ids unique, complete, none extra 30 vs 30
+- [x] B/target: saved pred == argmax(saved log-probs) with lowest-index tie rule 
+- [x] B/target: recomputed metrics/confusion/support equal saved 

@@ -1,0 +1,19 @@
+seed: 42
+label_names: [negative, neutral, positive]   # normalized 0,1,2
+tweet_eval:
+  repo: cardiffnlp/tweet_eval
+  revision: b3a375baf0f409c77e6bc7aa35102b7b3534f8be
+  config: sentiment
+phrasebank:
+  repo: takala/financial_phrasebank
+  revision: 8d3fe0c36d5feec6b3cc5e455b0fcb4820fb9964
+  config: sentences_allagree
+  archive: data/FinancialPhraseBank-v1.0.zip
+  member: FinancialPhraseBank-v1.0/Sentences_AllAgree.txt
+  encoding: iso-8859-1
+sizes:            # per class
+  source_pool: 300        # official train
+  source_refine: 100      # official validation
+  source_select: 100      # official validation (disjoint from refine)
+  source_test: 300        # official test
+out_dir: data

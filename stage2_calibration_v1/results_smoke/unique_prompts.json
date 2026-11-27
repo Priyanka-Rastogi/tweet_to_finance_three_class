@@ -1,0 +1,96 @@
+{
+  "unique_prompts": {
+    "P00": {
+      "conditions": [
+        "D_seed0"
+      ],
+      "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+      "demo_ids": [
+        "tw_train_32316",
+        "tw_train_30493",
+        "tw_train_24854"
+      ]
+    },
+    "P01": {
+      "conditions": [
+        "E_seed0"
+      ],
+      "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+      "demo_ids": [
+        "tw_train_13817",
+        "tw_train_37095",
+        "tw_train_28764"
+      ]
+    },
+    "P02": {
+      "conditions": [
+        "C_seed0"
+      ],
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demo_ids": [
+        "tw_train_42638",
+        "tw_train_32657",
+        "tw_train_18478",
+        "tw_train_24900",
+        "tw_train_37095",
+        "tw_train_40039"
+      ]
+    },
+    "P03": {
+      "conditions": [
+        "D_seed1",
+        "E_seed1",
+        "D_seed2",
+        "B"
+      ],
+      "instruction_text": "Sentence 1: Analyze the text and determine if it expresses any particular emotion or sentiment. Sentence 2: Identify whether there is an explicit statement that directly corresponds to the desired label (positive, negative, or neutral). Sentence 3: Once you have identified the appropriate label, provide the final result as a single word indicating the overall sentiment of the text.",
+      "demo_ids": []
+    },
+    "P04": {
+      "conditions": [
+        "C_seed1"
+      ],
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demo_ids": [
+        "tw_train_04368",
+        "tw_train_35151",
+        "tw_train_15525",
+        "tw_train_01860",
+        "tw_train_38284",
+        "tw_train_38634"
+      ]
+    },
+    "P05": {
+      "conditions": [
+        "E_seed2"
+      ],
+      "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+      "demo_ids": [
+        "tw_train_19986",
+        "tw_train_37095",
+        "tw_train_07785"
+      ]
+    },
+    "P06": {
+      "conditions": [
+        "C_seed2"
+      ],
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demo_ids": [
+        "tw_train_29523",
+        "tw_train_11169",
+        "tw_train_35154",
+        "tw_train_10030",
+        "tw_train_27901",
+        "tw_train_19878"
+      ]
+    },
+    "P07": {
+      "conditions": [
+        "A"
+      ],
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demo_ids": []
+    }
+  }
+}

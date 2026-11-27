@@ -1,0 +1,98 @@
+# Results summary (auto-generated from saved files)
+
+
+## source_test  (n=900; class-balanced 300/300/300)
+
+| Cond | Seeds (acc / macro-F1) | Mean acc ± sd | Mean macro-F1 ± sd |
+|---|---|---|---|
+| A | 0.576/0.463 | 0.5756 ± n/a (deterministic, single run) | 0.4626 ± n/a (deterministic, single run) |
+| B | 0.599/0.584 | 0.5989 ± n/a (deterministic, single run) | 0.5841 ± n/a (deterministic, single run) |
+| C | 0.558/0.488; 0.547/0.462; 0.539/0.466 | 0.5478 ± 0.0095 | 0.4720 ± 0.0138 |
+| D | 0.570/0.556; 0.599/0.584; 0.599/0.584 | 0.5893 ± 0.0167 | 0.5749 ± 0.0160 |
+| E | 0.589/0.557; 0.599/0.584; 0.573/0.567 | 0.5870 ± 0.0129 | 0.5695 ± 0.0136 |
+
+**Per-class P / R / F1 / support and confusion matrices** (rows = gold, cols = predicted; order negative, neutral, positive)
+
+
+`A` — per class (neg/neu/pos): P=[0.538, 0.0, 0.631] R=[0.917, 0.0, 0.81] F1=[0.678, 0.0, 0.709] support=[300, 300, 300]
+
+| gold \ pred | negative | neutral | positive |
+|---|---|---|---|
+| **negative** | 275 | 0 | 25 |
+| **neutral** | 183 | 0 | 117 |
+| **positive** | 53 | 4 | 243 |
+
+`B` — per class (neg/neu/pos): P=[0.657, 0.531, 0.583] R=[0.71, 0.34, 0.747] F1=[0.683, 0.415, 0.655] support=[300, 300, 300]
+
+| gold \ pred | negative | neutral | positive |
+|---|---|---|---|
+| **negative** | 213 | 39 | 48 |
+| **neutral** | 86 | 102 | 112 |
+| **positive** | 25 | 51 | 224 |
+
+`C_seed0` — per class (neg/neu/pos): P=[0.612, 0.343, 0.541] R=[0.82, 0.077, 0.777] F1=[0.701, 0.125, 0.637] support=[300, 300, 300]
+
+| gold \ pred | negative | neutral | positive |
+|---|---|---|---|
+| **negative** | 246 | 10 | 44 |
+| **neutral** | 123 | 23 | 154 |
+| **positive** | 33 | 34 | 233 |
+
+`C_seed1` — per class (neg/neu/pos): P=[0.673, 0.565, 0.478] R=[0.687, 0.043, 0.91] F1=[0.68, 0.08, 0.627] support=[300, 300, 300]
+
+| gold \ pred | negative | neutral | positive |
+|---|---|---|---|
+| **negative** | 206 | 3 | 91 |
+| **neutral** | 80 | 13 | 207 |
+| **positive** | 20 | 7 | 273 |
+
+`C_seed2` — per class (neg/neu/pos): P=[0.703, 0.474, 0.465] R=[0.653, 0.06, 0.903] F1=[0.677, 0.107, 0.614] support=[300, 300, 300]
+
+| gold \ pred | negative | neutral | positive |
+|---|---|---|---|
+| **negative** | 196 | 7 | 97 |
+| **neutral** | 67 | 18 | 215 |
+| **positive** | 16 | 13 | 271 |
+
+`D_seed0` — per class (neg/neu/pos): P=[0.645, 0.43, 0.586] R=[0.817, 0.337, 0.557] F1=[0.721, 0.378, 0.571] support=[300, 300, 300]
+
+| gold \ pred | negative | neutral | positive |
+|---|---|---|---|
+| **negative** | 245 | 27 | 28 |
+| **neutral** | 109 | 101 | 90 |
+| **positive** | 26 | 107 | 167 |
+
+`D_seed1` — per class (neg/neu/pos): P=[0.657, 0.531, 0.583] R=[0.71, 0.34, 0.747] F1=[0.683, 0.415, 0.655] support=[300, 300, 300]
+
+| gold \ pred | negative | neutral | positive |
+|---|---|---|---|
+| **negative** | 213 | 39 | 48 |
+| **neutral** | 86 | 102 | 112 |
+| **positive** | 25 | 51 | 224 |
+
+`D_seed2` — per class (neg/neu/pos): P=[0.657, 0.531, 0.583] R=[0.71, 0.34, 0.747] F1=[0.683, 0.415, 0.655] support=[300, 300, 300]
+
+| gold \ pred | negative | neutral | positive |
+|---|---|---|---|
+| **negative** | 213 | 39 | 48 |
+| **neutral** | 86 | 102 | 112 |
+| **positive** | 25 | 51 | 224 |
+
+`E_seed0` — per class (neg/neu/pos): P=[0.629, 0.464, 0.597] R=[0.837, 0.233, 0.697] F1=[0.718, 0.31, 0.643] support=[300, 300, 300]
+
+| gold \ pred | negative | neutral | positive |
+|---|---|---|---|
+| **negative** | 251 | 18 | 31 |
+| **neutral** | 120 | 70 | 110 |
+| **positive** | 28 | 63 | 209 |
+
+`E_seed1` — per class (neg/neu/pos): P=[0.657, 0.531, 0.583] R=[0.71, 0.34, 0.747] F1=[0.683, 0.415, 0.655] support=[300, 300, 300]
+
+| gold \ pred | negative | neutral | positive |
+|---|---|---|---|
+| **negative** | 213 | 39 | 48 |
+| **neutral** | 86 | 102 | 112 |
+| **positive** | 25 | 51 | 224 |
+
+`E_seed2` — per class (neg/neu/pos): P=[0.68, 0.44, 0.572] R=[0.737, 0.377, 0.607] F1=[0.707, 0.406, 0.589] support=[300, 300, 300]
+

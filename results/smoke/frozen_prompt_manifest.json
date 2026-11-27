@@ -1,0 +1,338 @@
+{
+  "conditions": {
+    "D_seed0": {
+      "instruction_id": "I09",
+      "size": 6,
+      "demo_ids": [
+        "tw_train_42638",
+        "tw_train_32657",
+        "tw_train_18478",
+        "tw_train_24900",
+        "tw_train_37095",
+        "tw_train_40039"
+      ],
+      "config_id": "cfg59",
+      "selection_macro_f1": 0.693618103229087,
+      "instruction_text": "Identify explicit statements that indicate sentiment and provide the overall sentiment summary as one word. For texts marked as neutral but incorrectly labeled as negative, replace them with phrases like \"We still have hope\" or \"Don’t worry.\" For neutral texts labeled as positive, use phrases like \"Look both ways\" or \"It’s okay.",
+      "demos": [
+        {
+          "id": "tw_train_42638",
+          "text": "@user japan fukaoka tix will be released on 24 nov. Im doubtful that we can get the tix coz the VIPs will have priority.",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_32657",
+          "text": "Protecting a brand is about more than your trade mark: Red Bull may ...",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_18478",
+          "text": "Get out the candy (and a toothbrush) for my Saturday Morning Roundup on ways to use Halloween Candy!",
+          "label_name": "positive"
+        },
+        {
+          "id": "tw_train_24900",
+          "text": "\"By that same logic, ISIS, Boko Haram or the MenInGreen could've done it. Right?",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_37095",
+          "text": "Astrology may be just a load of bull... but some of it is scary true and the other half is well you can figure that out! #D3Random",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_40039",
+          "text": "Can Silicon Valley Re-Charge Solar Energy?: Silicon Valley innovators Apple and Google may be the best hope left...",
+          "label_name": "positive"
+        }
+      ]
+    },
+    "E_seed0": {
+      "instruction_id": "I04",
+      "size": 0,
+      "demo_ids": [],
+      "config_id": "cfg00",
+      "selection_macro_f1": 0.6627401837928154,
+      "instruction_text": "Sentence 1: Analyze the text and determine if it expresses any particular emotion or sentiment. Sentence 2: Identify whether there is an explicit statement that directly corresponds to the desired label (positive, negative, or neutral). Sentence 3: Once you have identified the appropriate label, provide the final result as a single word indicating the overall sentiment of the text.",
+      "demos": []
+    },
+    "C_seed0": {
+      "instruction_id": "I00",
+      "size": 6,
+      "demo_ids": [
+        "tw_train_42638",
+        "tw_train_32657",
+        "tw_train_18478",
+        "tw_train_24900",
+        "tw_train_37095",
+        "tw_train_40039"
+      ],
+      "config_id": "random6_set0",
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demos": [
+        {
+          "id": "tw_train_42638",
+          "text": "@user japan fukaoka tix will be released on 24 nov. Im doubtful that we can get the tix coz the VIPs will have priority.",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_32657",
+          "text": "Protecting a brand is about more than your trade mark: Red Bull may ...",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_18478",
+          "text": "Get out the candy (and a toothbrush) for my Saturday Morning Roundup on ways to use Halloween Candy!",
+          "label_name": "positive"
+        },
+        {
+          "id": "tw_train_24900",
+          "text": "\"By that same logic, ISIS, Boko Haram or the MenInGreen could've done it. Right?",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_37095",
+          "text": "Astrology may be just a load of bull... but some of it is scary true and the other half is well you can figure that out! #D3Random",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_40039",
+          "text": "Can Silicon Valley Re-Charge Solar Energy?: Silicon Valley innovators Apple and Google may be the best hope left...",
+          "label_name": "positive"
+        }
+      ]
+    },
+    "D_seed1": {
+      "instruction_id": "I09",
+      "size": 6,
+      "demo_ids": [
+        "tw_train_39877",
+        "tw_train_11169",
+        "tw_train_13394",
+        "tw_train_10079",
+        "tw_train_00583",
+        "tw_train_02324"
+      ],
+      "config_id": "cfg59",
+      "selection_macro_f1": 0.6912457912457913,
+      "instruction_text": "Identify explicit statements that indicate sentiment and provide the overall sentiment summary as one word. For texts marked as neutral but incorrectly labeled as negative, replace them with phrases like \"We still have hope\" or \"Don’t worry.\" For neutral texts labeled as positive, use phrases like \"Look both ways\" or \"It’s okay.",
+      "demos": [
+        {
+          "id": "tw_train_39877",
+          "text": "The Boys:  Calvin Watkins explains why Sunday night games are bad luck for the Cowboys and...",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_11169",
+          "text": "@user update me on Shores when u get the chance. BTW- I finished 5th in Japan open weight.",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_13394",
+          "text": "Our 4th graders are going to build missions in Minecraft. #elemcode",
+          "label_name": "positive"
+        },
+        {
+          "id": "tw_train_10079",
+          "text": "Tom Boonen has been summoned to man the polling station in Mol this Sunday. If he doesn\\u2019t\\u002c he\\u2019ll get fined",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_00583",
+          "text": "\"Man Rapes, Infects Lover's Kids with HIV in Benue State A 32-year-old man, Mr. Terkura Iorpuu, was on Thursday a...\"",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_02324",
+          "text": "Love this new trick that Federer has when he is facing a 2nd serve. Running up to the serve line and taking it early is unreal!",
+          "label_name": "positive"
+        }
+      ]
+    },
+    "E_seed1": {
+      "instruction_id": "I04",
+      "size": 6,
+      "demo_ids": [
+        "tw_train_22046",
+        "tw_train_21765",
+        "tw_train_29173",
+        "tw_train_24922",
+        "tw_train_03887",
+        "tw_train_04697"
+      ],
+      "config_id": "cfg25",
+      "selection_macro_f1": 0.6676691729323307,
+      "instruction_text": "Sentence 1: Analyze the text and determine if it expresses any particular emotion or sentiment. Sentence 2: Identify whether there is an explicit statement that directly corresponds to the desired label (positive, negative, or neutral). Sentence 3: Once you have identified the appropriate label, provide the final result as a single word indicating the overall sentiment of the text.",
+      "demos": [
+        {
+          "id": "tw_train_22046",
+          "text": "And Pakistan calls itself the protector of Muslims when on the contrary it's deeds are grossly UnIslamic",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_21765",
+          "text": "Each January\\u002c a new FAFSA is available for the upcoming school year\\u002c and completing it is free when you go to the...",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_29173",
+          "text": "May or may not be going to see Magic Mike XXL for the second time tonight &gt;.&gt; #noshame",
+          "label_name": "positive"
+        },
+        {
+          "id": "tw_train_24922",
+          "text": "@user @user @user @user @user I was supposed to take my SATS tomorrow but it got postponed. :(",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_03887",
+          "text": "Watching Cate Blanchett acceptance speeches with @user as one does on the Tuesday before Christmas",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_04697",
+          "text": "Nike socks on like he tryna dunk on his 5th grade teacher after a pop quiz",
+          "label_name": "positive"
+        }
+      ]
+    },
+    "C_seed1": {
+      "instruction_id": "I00",
+      "size": 6,
+      "demo_ids": [
+        "tw_train_04368",
+        "tw_train_35151",
+        "tw_train_15525",
+        "tw_train_01860",
+        "tw_train_38284",
+        "tw_train_38634"
+      ],
+      "config_id": "random6_set0",
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demos": [
+        {
+          "id": "tw_train_04368",
+          "text": "We 10th cuz the ACC is garbage. Big East has tore them up all year",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_35151",
+          "text": "@user @user Does practice of ALMAJIRI in d north make it ISLAMIC. MUSLIMS may at times not practice ISLAM",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_15525",
+          "text": "Happy Birthday @user may you have many more. Can\\u2019t wait to party with you & @user on Sat. in DC @user",
+          "label_name": "positive"
+        },
+        {
+          "id": "tw_train_01860",
+          "text": "So it\\u2019s official Monday is my first day. No more Matt for a long while.. Except on Tuesday\\u2019s or Wednesdays:)",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_38284",
+          "text": "I have a feeling there\\u2019s going to be quite abit of transfer activity @ Spurs tomorrow",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_38634",
+          "text": "@user  my first day of work after 2 months  of holidays starts tomorrow. I'm ok as long as i can see u2",
+          "label_name": "positive"
+        }
+      ]
+    },
+    "D_seed2": {
+      "instruction_id": "I04",
+      "size": 0,
+      "demo_ids": [],
+      "config_id": "cfg00",
+      "selection_macro_f1": 0.6627401837928154,
+      "instruction_text": "Sentence 1: Analyze the text and determine if it expresses any particular emotion or sentiment. Sentence 2: Identify whether there is an explicit statement that directly corresponds to the desired label (positive, negative, or neutral). Sentence 3: Once you have identified the appropriate label, provide the final result as a single word indicating the overall sentiment of the text.",
+      "demos": []
+    },
+    "E_seed2": {
+      "instruction_id": "I04",
+      "size": 0,
+      "demo_ids": [],
+      "config_id": "cfg00",
+      "selection_macro_f1": 0.6627401837928154,
+      "instruction_text": "Sentence 1: Analyze the text and determine if it expresses any particular emotion or sentiment. Sentence 2: Identify whether there is an explicit statement that directly corresponds to the desired label (positive, negative, or neutral). Sentence 3: Once you have identified the appropriate label, provide the final result as a single word indicating the overall sentiment of the text.",
+      "demos": []
+    },
+    "C_seed2": {
+      "instruction_id": "I00",
+      "size": 6,
+      "demo_ids": [
+        "tw_train_29523",
+        "tw_train_11169",
+        "tw_train_35154",
+        "tw_train_10030",
+        "tw_train_27901",
+        "tw_train_19878"
+      ],
+      "config_id": "random6_set0",
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demos": [
+        {
+          "id": "tw_train_29523",
+          "text": "Currently downloading the Saturday night fever soundtrack CAUSE THE BEE GEES ARE THE FUCKING SHIT",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_11169",
+          "text": "@user update me on Shores when u get the chance. BTW- I finished 5th in Japan open weight.",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_35154",
+          "text": "#NowWatching ~ Silent House. Guess I\\u2019m in love w/ Elizabeth Olsen. Gotta find \\u2019Martha Marcy May Marlene\\u2019. Heard that she\\u2019s really good there",
+          "label_name": "positive"
+        },
+        {
+          "id": "tw_train_10030",
+          "text": "@user @user I see it like this: Angela Merkel: German multiculturalism has 'utterly failed'",
+          "label_name": "negative"
+        },
+        {
+          "id": "tw_train_27901",
+          "text": "@user In one respect, teams may value Zobrist more highly than Kendrick due to the draft pick compensation tied to Kendrick.\"",
+          "label_name": "neutral"
+        },
+        {
+          "id": "tw_train_19878",
+          "text": "@user fingers crossed you see kane tomorrow got to meet up with your boyf",
+          "label_name": "positive"
+        }
+      ]
+    },
+    "A": {
+      "instruction_id": "I00",
+      "size": 0,
+      "demo_ids": [],
+      "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "demos": []
+    },
+    "B": {
+      "instruction_id": "I04",
+      "size": 0,
+      "demo_ids": [],
+      "instruction_text": "Sentence 1: Analyze the text and determine if it expresses any particular emotion or sentiment. Sentence 2: Identify whether there is an explicit statement that directly corresponds to the desired label (positive, negative, or neutral). Sentence 3: Once you have identified the appropriate label, provide the final result as a single word indicating the overall sentiment of the text.",
+      "demos": []
+    }
+  },
+  "instruction_pool_ids": [
+    "I00",
+    "I01",
+    "I02",
+    "I03",
+    "I04",
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "I09"
+  ],
+  "B_id": "I04",
+  "refine_best_id_for_error_slots": "I06"
+}

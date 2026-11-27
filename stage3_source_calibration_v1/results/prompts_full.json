@@ -1,0 +1,240 @@
+[
+ {
+  "prompt_id": "P00",
+  "prompt_hash": "136621ee0fc930bdbd320174254c9992dc514953c855b5f04983e7d088216d11",
+  "instruction_id": "I07",
+  "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+  "demo_ids": [
+   "tw_train_32316",
+   "tw_train_30493",
+   "tw_train_24854"
+  ],
+  "demos": [
+   [
+    "I think Nig &amp; Chad specifically need 2 coordinate info release about Boko Haram. Contradictions may hamper MNJTF operations @user",
+    "negative"
+   ],
+   [
+    "I wish my old phone still worked bc it has videos on it from my 1st Shawn concert &amp;all u can hear is me screaming &amp; crying in the background",
+    "neutral"
+   ],
+   [
+    "@user Ima ask for the day off! Im not gonna miss watching Breaking Dawn for our 10th month anniversary!(:",
+    "positive"
+   ]
+  ],
+  "conditions": [
+   "D_seed0"
+  ]
+ },
+ {
+  "prompt_id": "P01",
+  "prompt_hash": "42d1693b405171f46364cd2066b365a9993d1bd444df3d08b519f4eaa12b3c3d",
+  "instruction_id": "I07",
+  "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+  "demo_ids": [
+   "tw_train_13817",
+   "tw_train_37095",
+   "tw_train_28764"
+  ],
+  "demos": [
+   [
+    "@user I hope you get kidnapped tomorrow and shipped in a box to West Africa where you are taken by a bunch of Muslims and get Ebola",
+    "negative"
+   ],
+   [
+    "Astrology may be just a load of bull... but some of it is scary true and the other half is well you can figure that out! #D3Random",
+    "neutral"
+   ],
+   [
+    "Looking forward to kicking off the weekend with a Taste of Nia in Chester-le-Street tomorrow at 6",
+    "positive"
+   ]
+  ],
+  "conditions": [
+   "E_seed0"
+  ]
+ },
+ {
+  "prompt_id": "P02",
+  "prompt_hash": "4a5a0e32a3f46ac00c94eeaad40c2c4367950931cbc4960568d4052326ca378a",
+  "instruction_id": "I00",
+  "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+  "demo_ids": [
+   "tw_train_42638",
+   "tw_train_32657",
+   "tw_train_18478",
+   "tw_train_24900",
+   "tw_train_37095",
+   "tw_train_40039"
+  ],
+  "demos": [
+   [
+    "@user japan fukaoka tix will be released on 24 nov. Im doubtful that we can get the tix coz the VIPs will have priority.",
+    "negative"
+   ],
+   [
+    "Protecting a brand is about more than your trade mark: Red Bull may ...",
+    "neutral"
+   ],
+   [
+    "Get out the candy (and a toothbrush) for my Saturday Morning Roundup on ways to use Halloween Candy!",
+    "positive"
+   ],
+   [
+    "\"By that same logic, ISIS, Boko Haram or the MenInGreen could've done it. Right?",
+    "negative"
+   ],
+   [
+    "Astrology may be just a load of bull... but some of it is scary true and the other half is well you can figure that out! #D3Random",
+    "neutral"
+   ],
+   [
+    "Can Silicon Valley Re-Charge Solar Energy?: Silicon Valley innovators Apple and Google may be the best hope left...",
+    "positive"
+   ]
+  ],
+  "conditions": [
+   "C_seed0"
+  ]
+ },
+ {
+  "prompt_id": "P03",
+  "prompt_hash": "6446bedecd0f3262dd86aa84113b93066af29f4307ab588d896cef7875b1ea70",
+  "instruction_id": "I04",
+  "instruction_text": "Sentence 1: Analyze the text and determine if it expresses any particular emotion or sentiment. Sentence 2: Identify whether there is an explicit statement that directly corresponds to the desired label (positive, negative, or neutral). Sentence 3: Once you have identified the appropriate label, provide the final result as a single word indicating the overall sentiment of the text.",
+  "demo_ids": [],
+  "demos": [],
+  "conditions": [
+   "D_seed1",
+   "E_seed1",
+   "D_seed2",
+   "B"
+  ]
+ },
+ {
+  "prompt_id": "P04",
+  "prompt_hash": "5394f69f29252d0d77aa69d3ce50a81d77eca4391f041bc15795b49a18573bde",
+  "instruction_id": "I00",
+  "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+  "demo_ids": [
+   "tw_train_04368",
+   "tw_train_35151",
+   "tw_train_15525",
+   "tw_train_01860",
+   "tw_train_38284",
+   "tw_train_38634"
+  ],
+  "demos": [
+   [
+    "We 10th cuz the ACC is garbage. Big East has tore them up all year",
+    "negative"
+   ],
+   [
+    "@user @user Does practice of ALMAJIRI in d north make it ISLAMIC. MUSLIMS may at times not practice ISLAM",
+    "neutral"
+   ],
+   [
+    "Happy Birthday @user may you have many more. Can\\u2019t wait to party with you & @user on Sat. in DC @user",
+    "positive"
+   ],
+   [
+    "So it\\u2019s official Monday is my first day. No more Matt for a long while.. Except on Tuesday\\u2019s or Wednesdays:)",
+    "negative"
+   ],
+   [
+    "I have a feeling there\\u2019s going to be quite abit of transfer activity @ Spurs tomorrow",
+    "neutral"
+   ],
+   [
+    "@user  my first day of work after 2 months  of holidays starts tomorrow. I'm ok as long as i can see u2",
+    "positive"
+   ]
+  ],
+  "conditions": [
+   "C_seed1"
+  ]
+ },
+ {
+  "prompt_id": "P05",
+  "prompt_hash": "fe613a7b588021d04e60fa9262ea2166ff1210d5a453c9b64e77aec1818d4419",
+  "instruction_id": "I07",
+  "instruction_text": "Please identify if the text contains any explicit statements that correspond to one of the following labels: negative, neutral, or positive. Then, summarize your analysis into a single word indicating the overall sentiment of the text.",
+  "demo_ids": [
+   "tw_train_19986",
+   "tw_train_37095",
+   "tw_train_07785"
+  ],
+  "demos": [
+   [
+    "@user haha \"\"the thing is good sir, tomorrow Caitlyn Jenner will be a woman, but you will still be an idiot.\"\"",
+    "negative"
+   ],
+   [
+    "Astrology may be just a load of bull... but some of it is scary true and the other half is well you can figure that out! #D3Random",
+    "neutral"
+   ],
+   [
+    "Thank you snow for cancelling classes today. Now you may stop snowing\\u002c so that I can drive to Chapel Hill tomorrow. I\\u2019d really appreciate it",
+    "positive"
+   ]
+  ],
+  "conditions": [
+   "E_seed2"
+  ]
+ },
+ {
+  "prompt_id": "P06",
+  "prompt_hash": "7b7c488f9c9ce0741acd2b9373723a647c391e9caa33981300633d8cd3949bc4",
+  "instruction_id": "I00",
+  "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+  "demo_ids": [
+   "tw_train_29523",
+   "tw_train_11169",
+   "tw_train_35154",
+   "tw_train_10030",
+   "tw_train_27901",
+   "tw_train_19878"
+  ],
+  "demos": [
+   [
+    "Currently downloading the Saturday night fever soundtrack CAUSE THE BEE GEES ARE THE FUCKING SHIT",
+    "negative"
+   ],
+   [
+    "@user update me on Shores when u get the chance. BTW- I finished 5th in Japan open weight.",
+    "neutral"
+   ],
+   [
+    "#NowWatching ~ Silent House. Guess I\\u2019m in love w/ Elizabeth Olsen. Gotta find \\u2019Martha Marcy May Marlene\\u2019. Heard that she\\u2019s really good there",
+    "positive"
+   ],
+   [
+    "@user @user I see it like this: Angela Merkel: German multiculturalism has 'utterly failed'",
+    "negative"
+   ],
+   [
+    "@user In one respect, teams may value Zobrist more highly than Kendrick due to the draft pick compensation tied to Kendrick.\"",
+    "neutral"
+   ],
+   [
+    "@user fingers crossed you see kane tomorrow got to meet up with your boyf",
+    "positive"
+   ]
+  ],
+  "conditions": [
+   "C_seed2"
+  ]
+ },
+ {
+  "prompt_id": "P07",
+  "prompt_hash": "b69a48af89bda049fa711c20a115ad4223510a51aad32ff212053d396ba5b229",
+  "instruction_id": "I00",
+  "instruction_text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+  "demo_ids": [],
+  "demos": [],
+  "conditions": [
+   "A"
+  ]
+ }
+]

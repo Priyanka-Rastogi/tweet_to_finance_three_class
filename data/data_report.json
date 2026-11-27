@@ -1,0 +1,99 @@
+{
+  "tweet_eval_dedup": {
+    "raw_rows": 59899,
+    "missing_text": 0,
+    "dropped_cross_split_or_label_conflict_hashes": 6,
+    "dropped_within_split_duplicates": 27,
+    "kept_rows": 59859
+  },
+  "tweet_eval_available": {
+    "train": {
+      "neutral": 20653,
+      "positive": 17838,
+      "negative": 7091
+    },
+    "validation": {
+      "neutral": 869,
+      "positive": 819,
+      "negative": 312
+    },
+    "test": {
+      "neutral": 5934,
+      "negative": 3968,
+      "positive": 2375
+    }
+  },
+  "phrasebank_dedup": {
+    "raw_rows": 2264,
+    "missing_text": 0,
+    "dropped_cross_split_or_label_conflict_hashes": 0,
+    "dropped_within_split_duplicates": 5,
+    "kept_rows": 2259
+  },
+  "hf_label_names": {
+    "tweet_eval": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive"
+    },
+    "phrasebank": {
+      "0": "negative",
+      "1": "neutral",
+      "2": "positive"
+    }
+  },
+  "files": {
+    "source_pool.csv": {
+      "n": 900,
+      "class_counts": {
+        "negative": 300,
+        "neutral": 300,
+        "positive": 300
+      }
+    },
+    "source_refine.csv": {
+      "n": 300,
+      "class_counts": {
+        "negative": 100,
+        "neutral": 100,
+        "positive": 100
+      }
+    },
+    "source_select.csv": {
+      "n": 300,
+      "class_counts": {
+        "negative": 100,
+        "neutral": 100,
+        "positive": 100
+      }
+    },
+    "source_test.csv": {
+      "n": 900,
+      "class_counts": {
+        "negative": 300,
+        "neutral": 300,
+        "positive": 300
+      }
+    },
+    "target_financial_phrasebank.csv": {
+      "n": 2259,
+      "class_counts": {
+        "negative": 303,
+        "neutral": 1386,
+        "positive": 570
+      }
+    }
+  },
+  "pairwise_text_overlap": {
+    "source_pool.csv|source_refine.csv": 0,
+    "source_pool.csv|source_select.csv": 0,
+    "source_pool.csv|source_test.csv": 0,
+    "source_pool.csv|target_financial_phrasebank.csv": 0,
+    "source_refine.csv|source_select.csv": 0,
+    "source_refine.csv|source_test.csv": 0,
+    "source_refine.csv|target_financial_phrasebank.csv": 0,
+    "source_select.csv|source_test.csv": 0,
+    "source_select.csv|target_financial_phrasebank.csv": 0,
+    "source_test.csv|target_financial_phrasebank.csv": 0
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "tweet_eval_dedup": {
+    "raw_rows": 59899,
+    "missing_text": 0,
+    "dropped_cross_split_or_label_conflict_hashes": 6,
+    "dropped_within_split_duplicates": 27,
+    "kept_rows": 59859
+  },
+  "train_available_after_exclusions": {
+    "neutral": 20353,
+    "positive": 17538,
+    "negative": 6791
+  },
+  "files": {
+    "calib_fit": {
+      "n": 1500,
+      "class_counts": {
+        "negative": 500,
+        "neutral": 500,
+        "positive": 500
+      }
+    },
+    "calib_dev": {
+      "n": 900,
+      "class_counts": {
+        "negative": 300,
+        "neutral": 300,
+        "positive": 300
+      }
+    },
+    "source_holdout_v2": {
+      "n": 900,
+      "class_counts": {
+        "negative": 300,
+        "neutral": 300,
+        "positive": 300
+      }
+    }
+  },
+  "pairwise_overlap_checked": 18
+}

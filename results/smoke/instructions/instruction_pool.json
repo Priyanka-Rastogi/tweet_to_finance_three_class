@@ -1,0 +1,76 @@
+{
+  "instructions": [
+    {
+      "id": "I00",
+      "text": "Classify the sentiment of the text as exactly one of: negative, neutral, positive.",
+      "origin": "baseline",
+      "round": 0,
+      "prompt_tokens": 37
+    },
+    {
+      "id": "I01",
+      "text": "Enter a text and choose from three available labeling options: negative, neutral, or positive.",
+      "origin": "initial_attempt_5",
+      "round": 0,
+      "prompt_tokens": 37
+    },
+    {
+      "id": "I02",
+      "text": "Label the sentiment of the text as either negative, neutral, or positive based on its content.",
+      "origin": "initial_attempt_7",
+      "round": 0,
+      "prompt_tokens": 38
+    },
+    {
+      "id": "I03",
+      "text": "Tell the classifier to classify the sentiment of the text based on the content and tone of the message. Label each category accordingly: negative, neutral, or positive.",
+      "origin": "initial_attempt_9",
+      "round": 0,
+      "prompt_tokens": 51
+    },
+    {
+      "id": "I04",
+      "text": "Sentence 1: Analyze the text and determine if it expresses any particular emotion or sentiment. Sentence 2: Identify whether there is an explicit statement that directly corresponds to the desired label (positive, negative, or neutral). Sentence 3: Once you have identified the appropriate label, provide the final result as a single word indicating the overall sentiment of the text.",
+      "origin": "initial_attempt_13",
+      "round": 0,
+      "prompt_tokens": 92
+    },
+    {
+      "id": "I05",
+      "text": "The instruction to label the sentiment of a new short text should include instructions on which sentiment classification to assign based on the content of the text. For example: \"For this task, provide an instruction for labeling the sentiment of a short text as negative, neutral, or positive. The instruction should indicate which sentiment classification to assign based on the content of the text.",
+      "origin": "initial_attempt_15",
+      "round": 0,
+      "prompt_tokens": 91
+    },
+    {
+      "id": "I06",
+      "text": "Texts should be analyzed to determine their emotional tone; subsequently, explicit statements that directly correspond to either positive, negative, or neutral sentiments are identified; finally, the overall sentiment of the text is determined through its labeling strategy.",
+      "origin": "refine_round1_from_I04",
+      "round": 1,
+      "prompt_tokens": 64
+    },
+    {
+      "id": "I07",
+      "text": "Label the text based on the following criteria: 1. Identify explicit statements that match each label (\"negative\", \"neutral\", or \"positive\"). 2. Provide the most accurate overall sentiment summary as one word indicating the text's overall sentiment.",
+      "origin": "refine_round1_from_I04",
+      "round": 1,
+      "prompt_tokens": 68
+    },
+    {
+      "id": "I08",
+      "text": "Identify explicit statements that clearly indicate a given sentiment. Summarize overall sentiment as a single word. Improved Instruction: Label the text based on explicit statements that align with the provided labels (\"negative\", \"neutral\", or \"positive\") and summarize the overall sentiment as a single word. Avoid labeling neutral text as either negative or positive unless explicitly stated.",
+      "origin": "refine_round2_from_I07",
+      "round": 2,
+      "prompt_tokens": 89
+    },
+    {
+      "id": "I09",
+      "text": "Identify explicit statements that indicate sentiment and provide the overall sentiment summary as one word. For texts marked as neutral but incorrectly labeled as negative, replace them with phrases like \"We still have hope\" or \"Don’t worry.\" For neutral texts labeled as positive, use phrases like \"Look both ways\" or \"It’s okay.",
+      "origin": "refine_round2_from_I07",
+      "round": 2,
+      "prompt_tokens": 85
+    }
+  ],
+  "B_id": "I04",
+  "baseline_id": "I00"
+}

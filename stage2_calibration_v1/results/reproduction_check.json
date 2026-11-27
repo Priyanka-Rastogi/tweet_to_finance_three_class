@@ -1,0 +1,114 @@
+{
+  "P00__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P00__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P01__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P01__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P02__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P02__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P03__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P03__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P04__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P04__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P05__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P05__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P06__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P06__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P07__source_test": {
+    "n": 900,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  },
+  "P07__target": {
+    "n": 2259,
+    "max_abs_diff_logprob": 0.0,
+    "mean_abs_diff_logprob": 0.0,
+    "uncalibrated_prediction_flips_vs_original": 0,
+    "calibrated_prediction_flips_recomputed_vs_saved_lp": 0
+  }
+}

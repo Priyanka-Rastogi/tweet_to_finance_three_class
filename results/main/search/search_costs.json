@@ -1,0 +1,80 @@
+{
+  "seeds": {
+    "D_random_seed0": {
+      "forward_examples": 17700,
+      "cache_hits": 300,
+      "tokens": 4314863,
+      "forward_seconds": 293.99356842041016,
+      "batches": 177,
+      "nominal_examples": 18000,
+      "nominal_tokens": 4351020,
+      "wall_seconds": 306.5870566368103
+    },
+    "E_diverse_seed0": {
+      "forward_examples": 17700,
+      "cache_hits": 300,
+      "tokens": 4259963,
+      "forward_seconds": 289.69173216819763,
+      "batches": 177,
+      "nominal_examples": 18000,
+      "nominal_tokens": 4296120,
+      "wall_seconds": 301.98157000541687
+    },
+    "diversity_preprocessing_seed0": {
+      "preprocess_seconds": 1.2914378643035889,
+      "tfidf_vocab": 2831,
+      "total_seconds_incl_selection": 1.291609287261963
+    },
+    "D_random_seed1": {
+      "forward_examples": 17700,
+      "cache_hits": 300,
+      "tokens": 4214063,
+      "forward_seconds": 300.68772149086,
+      "batches": 177,
+      "nominal_examples": 18000,
+      "nominal_tokens": 4250220,
+      "wall_seconds": 313.035258769989
+    },
+    "E_diverse_seed1": {
+      "forward_examples": 15300,
+      "cache_hits": 2700,
+      "tokens": 3767907,
+      "forward_seconds": 256.48893904685974,
+      "batches": 153,
+      "nominal_examples": 18000,
+      "nominal_tokens": 4242720,
+      "wall_seconds": 268.6804964542389
+    },
+    "diversity_preprocessing_seed1": {
+      "preprocess_seconds": 1.2028942108154297,
+      "tfidf_vocab": 2831,
+      "total_seconds_incl_selection": 1.2031042575836182
+    },
+    "D_random_seed2": {
+      "forward_examples": 17700,
+      "cache_hits": 300,
+      "tokens": 4355363,
+      "forward_seconds": 296.2547640800476,
+      "batches": 177,
+      "nominal_examples": 18000,
+      "nominal_tokens": 4391520,
+      "wall_seconds": 309.13552737236023
+    },
+    "E_diverse_seed2": {
+      "forward_examples": 12900,
+      "cache_hits": 5100,
+      "tokens": 3310351,
+      "forward_seconds": 225.11432123184204,
+      "batches": 129,
+      "nominal_examples": 18000,
+      "nominal_tokens": 4254420,
+      "wall_seconds": 237.3145546913147
+    },
+    "diversity_preprocessing_seed2": {
+      "preprocess_seconds": 1.334648609161377,
+      "tfidf_vocab": 2831,
+      "total_seconds_incl_selection": 1.334850549697876
+    }
+  },
+  "torch_peak_mem_gb": 5.929925632
+}

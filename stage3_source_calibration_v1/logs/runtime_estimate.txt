@@ -1,0 +1,1 @@
+estimate: fit+dev 19200 forwards ~3.9M tokens ~5 min @ ~12.9k tok/s (smoke-measured); holdout 7200 forwards ~2 min
